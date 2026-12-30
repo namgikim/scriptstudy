@@ -229,16 +229,22 @@
       voices: []
     };
 
-    // 전역 참조 (크롬에서 SpeechSynthesisUtterance 가비지 컬렉션으로 인한 재생 중단 방지)
+    // 크롬 GC 방지용 활성 발화 참조
     let activeUtterance = null;
 
-    // 커스텀 알림 함수
-    function showAlert(msg) {
-      document.getElementById('alertMessage').textContent = msg;
+    // 커스텀 알림 모달 (alert 대체)
+    function showAlert(message) {
+      document.getElementById('alertMessage').textContent = message;
       document.getElementById('alertModal').classList.remove('hidden');
     }
+
     document.getElementById('btnCloseAlert').addEventListener('click', () => {
       document.getElementById('alertModal').classList.add('hidden');
+    });
+    document.getElementById('alertModal').addEventListener('click', (e) => {
+      if (e.target.id === 'alertModal') {
+        document.getElementById('alertModal').classList.add('hidden');
+      }
     });
 
     // 유틸: localStorage 키
@@ -351,7 +357,7 @@
       setTtsUi(false);
     }
 
-    // 크롬/사파리 공통 최소 TTS 재생 (오류 발생 시 조용히 종료)
+    // 크롬/사파리 공통 TTS 재생 (크롬 cancel-speak 타이밍 버그 및 paused 상태 대응)
     function playTts() {
       if (!('speechSynthesis' in window)) {
         showAlert('이 브라우저는 음성 합성을 지원하지 않습니다.');
@@ -364,24 +370,36 @@
       if (!text) return;
 
       const synth = window.speechSynthesis;
-      synth.cancel();
+      const wasBusy = synth.speaking || synth.pending;
 
-      const utter = new SpeechSynthesisUtterance(text);
-      utter.lang = 'en-US';
-      utter.rate = state.ttsRate;
+      const startSpeak = () => {
+        if (synth.paused) {
+          synth.resume();
+        }
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = 'en-US';
+        utter.rate = state.ttsRate;
 
-      utter.onstart = () => setTtsUi(true);
-      utter.onend = () => {
-        activeUtterance = null;
-        setTtsUi(false);
+        utter.onstart = () => setTtsUi(true);
+        utter.onend = () => {
+          activeUtterance = null;
+          setTtsUi(false);
+        };
+        utter.onerror = () => {
+          activeUtterance = null;
+          setTtsUi(false);
+        };
+
+        activeUtterance = utter;
+        synth.speak(utter);
       };
-      utter.onerror = () => {
-        activeUtterance = null;
-        setTtsUi(false);
-      };
 
-      activeUtterance = utter;
-      synth.speak(utter);
+      if (wasBusy) {
+        synth.cancel();
+        setTimeout(startSpeak, 60);
+      } else {
+        startSpeak();
+      }
     }
 
     document.getElementById('btnTtsPlay').addEventListener('click', () => {
