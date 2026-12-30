@@ -351,42 +351,6 @@
       setTtsUi(false);
     }
 
-    // 크롬 TTS 재생 안정화 버전
-    function playTts() {
-      if (!('speechSynthesis' in window)) {
-        showAlert('이 브라우저는 음성 합성을 지원하지 않습니다.');
-        return;
-      }
-      const line = state.flatLines[state.currentIndex];
-      if (!line) return;
-
-      const text = stripSlashes(line.en);
-      if (!text) return;
-
-      const synth = window.speechSynthesis;
-      const wasSpeaking = synth.speaking || synth.pending;
-
-      // 기존 재생 취소 및 크롬 pause 버그 해제
-      synth.cancel();
-      if (synth.paused) synth.resume();
-
-      const speakNow = (useFallback = false) => {
-        const utter = new SpeechSynthesisUtterance(text);
-        utter.lang = 'en-US';
-        utter.rate = state.ttsRate;
-        utter.volume = 1;
-        utter.pitch = 1;
-
-        // 폴백이 아닐 때만 로컬(OS 내장) 영어 음성 우선 선택 (크롬 원격 음성 오류 방지)
-        if (!useFallback) {
-          const voices = synth.getVoices();
-          const selectedVoice =
-            voices.find(v => v.lang === 'en-US' && v.localService) ||
-            voices.find(v => v.lang && v.lang.startsWith('en') && v.localService) ||
-            voices.find(v => v.lang === 'en-US') ||
-            voices.find(v => v.lang && v.lang.startsWith('en'));
-
-          if (selectedVoice) {
     // 크롬/사파리 공통 최소 TTS 재생 (오류 발생 시 조용히 종료)
     function playTts() {
       if (!('speechSynthesis' in window)) {
