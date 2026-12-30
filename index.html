@@ -119,60 +119,69 @@
         <div id="studyProgressBar" class="h-full bg-brand-500 transition-all duration-300" style="width: 0%"></div>
       </div>
 
-      <!-- 학습 카드 -->
-      <div id="studyCard" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-8 shadow-sm space-y-6 select-text">
-        <div class="flex items-center justify-between gap-2">
-          <span id="lineSpeaker" class="inline-flex items-center px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-semibold text-sm"></span>
-          <button id="btnMastered" class="text-xs sm:text-sm font-semibold px-3 py-1.5 rounded-full border transition">
-            외웠어요
-          </button>
+      <!-- 본문(원문/해석/단어) + 우측 컨트롤 바 레이아웃 -->
+      <div class="flex flex-col-reverse sm:flex-row items-stretch sm:items-start gap-3">
+        <!-- 학습 카드: 원문, 해석, 단어 설명에 집중 -->
+        <div id="studyCard" class="flex-1 min-w-0 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-8 shadow-sm space-y-6 select-text">
+          <div class="flex items-center justify-between gap-2">
+            <span id="lineSpeaker" class="inline-flex items-center px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-semibold text-sm"></span>
+            <button id="btnMastered" class="text-xs sm:text-sm font-semibold px-3 py-1.5 rounded-full border transition">
+              외웠어요
+            </button>
+          </div>
+
+          <!-- 영어 원문 -->
+          <div id="lineEn" class="text-xl sm:text-2xl lg:text-3xl font-semibold leading-relaxed tracking-tight text-slate-900 dark:text-white break-words"></div>
+
+          <!-- 한글 직독직해 -->
+          <div id="koBox" class="bg-slate-50 dark:bg-slate-800/60 rounded-xl p-4 text-base sm:text-lg leading-relaxed text-slate-700 dark:text-slate-200"></div>
+
+          <!-- 단어장 -->
+          <div id="vocabBox" class="space-y-2.5 hidden">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">주요 표현 & 단어</h3>
+            <div id="vocabList" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+          </div>
         </div>
 
-        <!-- 영어 원문 -->
-        <div id="lineEn" class="text-xl sm:text-2xl lg:text-3xl font-semibold leading-relaxed tracking-tight text-slate-900 dark:text-white break-words"></div>
-
-        <!-- TTS 컨트롤 바 -->
-        <div class="flex flex-wrap items-center gap-2 pt-1">
-          <button id="btnTtsPlay" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold transition shadow-sm">
-            <span id="ttsIcon">🔊</span>
+        <!-- 우측 고정 컨트롤 바 (듣기 / 배속 / 폰트 / 해석 / 슬래시 / 퀴즈) -->
+        <aside aria-label="학습 도구 바" class="sm:sticky sm:top-20 shrink-0 self-end sm:self-start w-full sm:w-28 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-2 shadow-sm flex flex-row sm:flex-col items-center sm:items-stretch justify-end gap-1.5 flex-wrap sm:flex-nowrap">
+          <!-- 듣기 -->
+          <button id="btnTtsPlay" class="inline-flex sm:flex-col items-center justify-center gap-1 px-3 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-semibold transition shadow-sm">
+            <span id="ttsIcon" class="text-sm leading-none">🔊</span>
             <span id="ttsLabel">듣기</span>
           </button>
 
-          <div class="inline-flex rounded-xl bg-slate-100 dark:bg-slate-800 p-1">
-            <button data-rate="0.7" class="rate-btn px-2.5 py-1 rounded-lg text-xs font-semibold transition">0.7x</button>
-            <button data-rate="1.0" class="rate-btn px-2.5 py-1 rounded-lg text-xs font-semibold transition">1.0x</button>
-            <button data-rate="1.2" class="rate-btn px-2.5 py-1 rounded-lg text-xs font-semibold transition">1.2x</button>
+          <!-- 배속 -->
+          <div class="inline-flex sm:grid sm:grid-cols-3 rounded-xl bg-slate-100 dark:bg-slate-800 p-0.5 gap-0.5">
+            <button data-rate="0.7" class="rate-btn px-2 sm:px-0 py-1.5 rounded-lg text-[11px] font-semibold transition text-center">0.7</button>
+            <button data-rate="1.0" class="rate-btn px-2 sm:px-0 py-1.5 rounded-lg text-[11px] font-semibold transition text-center">1.0</button>
+            <button data-rate="1.2" class="rate-btn px-2 sm:px-0 py-1.5 rounded-lg text-[11px] font-semibold transition text-center">1.2</button>
           </div>
 
-          <!-- 영어 원문 폰트 크기 조절 -->
-          <div class="inline-flex items-center rounded-xl bg-slate-100 dark:bg-slate-800 p-1 sm:ml-auto" aria-label="영어 원문 글자 크기">
-            <button id="btnFontDec" type="button" class="px-2.5 py-1 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 hover:bg-white dark:hover:bg-slate-700 disabled:opacity-40 disabled:cursor-not-allowed transition" title="글자 작게">A-</button>
-            <span id="fontSizeLabel" class="px-1.5 text-xs font-semibold text-slate-500 dark:text-slate-400 min-w-[3.5rem] text-center">보통</span>
-            <button id="btnFontInc" type="button" class="px-2.5 py-1 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 hover:bg-white dark:hover:bg-slate-700 disabled:opacity-40 disabled:cursor-not-allowed transition" title="글자 크게">A+</button>
-          </div>
-        </div>
+          <div class="hidden sm:block h-px bg-slate-100 dark:bg-slate-800 my-0.5"></div>
 
-        <!-- 토글 버튼 바 -->
-        <div class="flex flex-wrap items-center gap-2 border-t border-slate-100 dark:border-slate-800 pt-4">
-          <button id="btnToggleKo" class="text-xs sm:text-sm font-medium px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 transition">
+          <!-- 폰트 크기 -->
+          <div class="inline-flex sm:flex-col items-center rounded-xl bg-slate-100 dark:bg-slate-800 p-0.5 gap-0.5" aria-label="영어 원문 글자 크기">
+            <div class="flex items-center sm:w-full">
+              <button id="btnFontDec" type="button" class="flex-1 px-2 py-1.5 rounded-lg text-[11px] font-bold text-slate-600 dark:text-slate-300 hover:bg-white dark:hover:bg-slate-700 disabled:opacity-40 disabled:cursor-not-allowed transition" title="글자 작게">A-</button>
+              <button id="btnFontInc" type="button" class="flex-1 px-2 py-1.5 rounded-lg text-[11px] font-bold text-slate-600 dark:text-slate-300 hover:bg-white dark:hover:bg-slate-700 disabled:opacity-40 disabled:cursor-not-allowed transition" title="글자 크게">A+</button>
+            </div>
+            <span id="fontSizeLabel" class="px-1.5 sm:pb-1 text-[10px] font-semibold text-slate-500 dark:text-slate-400 text-center whitespace-nowrap">보통</span>
+          </div>
+
+          <div class="hidden sm:block h-px bg-slate-100 dark:bg-slate-800 my-0.5"></div>
+
+          <!-- 해석 / 슬래시 / 퀴즈 토글 -->
+          <button id="btnToggleKo" class="text-[11px] font-medium px-2.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 transition text-center whitespace-nowrap">
             해석 숨기기
           </button>
-          <button id="btnToggleSlash" class="text-xs sm:text-sm font-medium px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 transition">
+          <button id="btnToggleSlash" class="text-[11px] font-medium px-2.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 transition text-center whitespace-nowrap">
             슬래시 ON
           </button>
-          <button id="btnToggleQuiz" class="text-xs sm:text-sm font-medium px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 transition">
-            단어 퀴즈 OFF
+          <button id="btnToggleQuiz" class="text-[11px] font-medium px-2.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 transition text-center whitespace-nowrap">
+            퀴즈 OFF
           </button>
-        </div>
-
-        <!-- 한글 직독직해 -->
-        <div id="koBox" class="bg-slate-50 dark:bg-slate-800/60 rounded-xl p-4 text-base sm:text-lg leading-relaxed text-slate-700 dark:text-slate-200"></div>
-
-        <!-- 단어장 -->
-        <div id="vocabBox" class="space-y-2.5 hidden">
-          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">주요 표현 & 단어</h3>
-          <div id="vocabList" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
-        </div>
+        </aside>
       </div>
     </section>
   </main>
@@ -459,7 +468,7 @@
     function updateRateButtons() {
       document.querySelectorAll('.rate-btn').forEach(btn => {
         const active = parseFloat(btn.dataset.rate) === state.ttsRate;
-        btn.className = `rate-btn px-2.5 py-1 rounded-lg text-xs font-semibold transition ${
+        btn.className = `rate-btn px-2 sm:px-0 py-1.5 rounded-lg text-[11px] font-semibold transition text-center ${
           active
             ? 'bg-white dark:bg-slate-700 text-brand-600 dark:text-brand-100 shadow-sm'
             : 'text-slate-600 dark:text-slate-300 hover:text-slate-900'
@@ -642,7 +651,7 @@
 
       document.getElementById('btnToggleKo').textContent = state.showKo ? '해석 숨기기' : '해석 보기';
       document.getElementById('btnToggleSlash').textContent = state.showSlash ? '슬래시 ON' : '슬래시 OFF';
-      document.getElementById('btnToggleQuiz').textContent = state.quizMode ? '단어 퀴즈 ON' : '단어 퀴즈 OFF';
+      document.getElementById('btnToggleQuiz').textContent = state.quizMode ? '퀴즈 ON' : '퀴즈 OFF';
 
       // 외웠어요 상태
       const masteredSet = getMasteredSet(state.currentScriptMeta.id, state.currentVolObj.vol);
