@@ -47,6 +47,10 @@
       filter: none;
       user-select: auto;
     }
+    /* iOS 홈 인디케이터 등 안전 영역 대응 */
+    .safe-bottom {
+      padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+    }
   </style>
 </head>
 <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen transition-colors duration-200">
@@ -79,7 +83,7 @@
       </div>
       <div id="scriptList" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
       <p class="text-xs text-slate-500 dark:text-slate-400 pt-2">
-        * <code>index.html</code>과 같은 폴더의 JSON 파일을 자동으로 불러옵니다. 로컬에서 직접 열면 브라우저 보안 정책으로 불러오기가 제한될 수 있으니 웹 서버에서 실행해 주세요.
+        - <code>index.html</code>과 같은 폴더의 JSON 파일을 자동으로 불러옵니다. 로컬에서 직접 열면 브라우저 보안 정책으로 불러오기가 제한될 수 있으니 웹 서버에서 실행해 주세요.
       </p>
     </section>
 
@@ -94,8 +98,8 @@
       <div id="volumeList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
     </section>
 
-    <!-- 3. 학습 화면 -->
-    <section id="viewStudy" class="hidden space-y-4">
+    <!-- 3. 학습 화면 (하단 고정 버튼 영역만큼 pb-24 여백 확보) -->
+    <section id="viewStudy" class="hidden space-y-4 pb-24">
       <!-- 상단 진행바 및 유틸리티 -->
       <div class="flex flex-wrap items-center justify-between gap-2 text-sm">
         <div class="flex items-center gap-2 min-w-0">
@@ -139,7 +143,6 @@
             <button data-rate="1.0" class="rate-btn px-2.5 py-1 rounded-lg text-xs font-semibold transition">1.0x</button>
             <button data-rate="1.2" class="rate-btn px-2.5 py-1 rounded-lg text-xs font-semibold transition">1.2x</button>
           </div>
-
         </div>
 
         <!-- 토글 버튼 바 -->
@@ -164,23 +167,20 @@
           <div id="vocabList" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
         </div>
       </div>
-
-      <!-- 이전 / 다음 네비게이션 -->
-      <div class="flex items-center justify-between gap-3 pt-1">
-        <button id="btnPrev" class="flex-1 py-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800 font-semibold text-sm sm:text-base transition disabled:opacity-40 disabled:cursor-not-allowed">
-          ← 이전 문장
-        </button>
-        <button id="btnNext" class="flex-1 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm sm:text-base transition shadow-sm disabled:opacity-40 disabled:cursor-not-allowed">
-          다음 문장 →
-        </button>
-      </div>
-
-      <!-- 단축키 안내 (PC) -->
-      <p class="hidden sm:block text-center text-xs text-slate-400 dark:text-slate-500 pt-1">
-        단축키: <strong>← / →</strong> 문장 이동 · <strong>Space</strong> 듣기/정지 · <strong>H</strong> 해석 토글 · <strong>S</strong> 슬래시 토글
-      </p>
     </section>
   </main>
+
+  <!-- 하단 고정 이전 / 다음 네비게이션 바 (학습 화면에서만 표시) -->
+  <nav id="studyBottomBar" class="hidden fixed bottom-0 left-0 right-0 z-30 bg-white/90 dark:bg-slate-900/90 backdrop-blur border-t border-slate-200 dark:border-slate-800 safe-bottom">
+    <div class="max-w-4xl mx-auto px-4 pt-3 flex items-center justify-between gap-3">
+      <button id="btnPrev" class="flex-1 py-3.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-900 dark:text-slate-100 font-semibold text-sm sm:text-base transition disabled:opacity-40 disabled:cursor-not-allowed">
+        ← 이전 문장
+      </button>
+      <button id="btnNext" class="flex-1 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm sm:text-base transition shadow-sm disabled:opacity-40 disabled:cursor-not-allowed">
+        다음 문장 →
+      </button>
+    </div>
+  </nav>
 
   <!-- Scene 빠른 이동 모달 -->
   <div id="sceneModal" class="hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-sm flex items-center justify-center p-4">
@@ -190,6 +190,16 @@
         <button id="btnCloseScenes" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500">✕</button>
       </div>
       <div id="sceneModalList" class="p-3 overflow-y-auto space-y-1.5"></div>
+    </div>
+  </div>
+
+  <!-- 커스텀 알림 모달 (alert 대체) -->
+  <div id="alertModal" class="hidden fixed inset-0 z-[60] bg-black/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl w-full max-w-sm p-5 shadow-xl space-y-4">
+      <p id="alertMessage" class="text-sm text-slate-700 dark:text-slate-200 whitespace-pre-line leading-relaxed"></p>
+      <div class="flex justify-end">
+        <button id="btnCloseAlert" class="px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold transition">확인</button>
+      </div>
     </div>
   </div>
 
@@ -218,6 +228,18 @@
       isSpeaking: false,
       voices: []
     };
+
+    // 전역 참조 (크롬에서 SpeechSynthesisUtterance 가비지 컬렉션으로 인한 재생 중단 방지)
+    let activeUtterance = null;
+
+    // 커스텀 알림 함수
+    function showAlert(msg) {
+      document.getElementById('alertMessage').textContent = msg;
+      document.getElementById('alertModal').classList.remove('hidden');
+    }
+    document.getElementById('btnCloseAlert').addEventListener('click', () => {
+      document.getElementById('alertModal').classList.add('hidden');
+    });
 
     // 유틸: localStorage 키
     const getMasteredKey = (scriptId, vol) => `study_mastered_${scriptId}_v${vol}`;
@@ -269,14 +291,12 @@
       const targetChunks = koLiteral ? koLiteral.split(/\s*\/\s*/).length : 1;
       if (targetChunks <= 1) return [en];
 
-      // 1차: 문장부호 / 주요 접속사 기준으로 분할 시도
       let parts = en.split(/(?<=[,.;:?!])\s+|\s+(?=(?:and|but|or|so|because|that|which|who|when|while|if|as|for|to|in|on|at|with|by)\b)/i)
         .map(s => s.trim())
         .filter(Boolean);
 
       if (parts.length <= 1) return [en];
 
-      // 목표 청크 수에 너무 많으면 인접한 짧은 청크 합치기
       while (parts.length > targetChunks && parts.length > 1) {
         let minIdx = 0;
         let minLen = Infinity;
@@ -306,6 +326,7 @@
         .join('<span class="slash-mark">/</span>');
     }
 
+    // 음성 목록 갱신
     function updateVoices() {
       if (!('speechSynthesis' in window)) return;
       state.voices = window.speechSynthesis.getVoices();
@@ -316,43 +337,78 @@
       window.speechSynthesis.onvoiceschanged = updateVoices;
     }
 
+    function setTtsUi(speaking) {
+      state.isSpeaking = speaking;
+      document.getElementById('ttsIcon').textContent = speaking ? '⏹' : '🔊';
+      document.getElementById('ttsLabel').textContent = speaking ? '정지' : '듣기';
+    }
+
     function stopTts() {
       if ('speechSynthesis' in window) {
         window.speechSynthesis.cancel();
       }
-      state.isSpeaking = false;
-      document.getElementById('ttsIcon').textContent = '🔊';
-      document.getElementById('ttsLabel').textContent = '듣기';
+      activeUtterance = null;
+      setTtsUi(false);
     }
 
+    // 크롬 TTS 재생 안정화 버전
     function playTts() {
       if (!('speechSynthesis' in window)) {
-        alert('이 브라우저는 음성 합성을 지원하지 않습니다.');
+        showAlert('이 브라우저는 음성 합성을 지원하지 않습니다.');
         return;
       }
       const line = state.flatLines[state.currentIndex];
       if (!line) return;
 
-      stopTts();
       const text = stripSlashes(line.en);
-      const utter = new SpeechSynthesisUtterance(text);
-      utter.lang = 'en-US';
-      utter.rate = state.ttsRate;
+      if (!text) return;
 
-      const voices = window.speechSynthesis.getVoices();
-      const googleUsEnglish = state.voices.find(v => v.name === 'Google US English')
-        || voices.find(v => v.name === 'Google US English');
-      if (googleUsEnglish) utter.voice = googleUsEnglish;
+      const synth = window.speechSynthesis;
+      const wasSpeaking = synth.speaking || synth.pending;
 
-      utter.onstart = () => {
-        state.isSpeaking = true;
-        document.getElementById('ttsIcon').textContent = '⏹';
-        document.getElementById('ttsLabel').textContent = '정지';
+      // 기존 재생 취소 및 크롬 pause 버그 해제
+      synth.cancel();
+      if (synth.paused) synth.resume();
+
+      const speakNow = () => {
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = 'en-US';
+        utter.rate = state.ttsRate;
+        utter.volume = 1;
+        utter.pitch = 1;
+
+        const voices = synth.getVoices();
+        const selectedVoice =
+          voices.find(v => v.name === 'Google US English') ||
+          voices.find(v => v.lang === 'en-US') ||
+          voices.find(v => v.lang && v.lang.startsWith('en'));
+
+        if (selectedVoice) {
+          utter.voice = selectedVoice;
+        }
+
+        utter.onstart = () => setTtsUi(true);
+        utter.onend = () => {
+          activeUtterance = null;
+          setTtsUi(false);
+        };
+        utter.onerror = (e) => {
+          console.error('TTS 오류:', e);
+          activeUtterance = null;
+          setTtsUi(false);
+        };
+
+        activeUtterance = utter;
+        setTtsUi(true);
+        synth.speak(utter);
       };
-      utter.onend = () => stopTts();
-      utter.onerror = () => stopTts();
 
-      window.speechSynthesis.speak(utter);
+      // 크롬에서 cancel() 직후 speak()를 동기 호출하면 무시되는 버그 방지
+      if (wasSpeaking) {
+        setTimeout(speakNow, 60);
+      } else {
+        speakNow();
+      }
     }
 
     document.getElementById('btnTtsPlay').addEventListener('click', () => {
@@ -379,7 +435,6 @@
         localStorage.setItem('study_ttsRate', String(state.ttsRate));
         updateRateButtons();
         if (state.isSpeaking) {
-          stopTts();
           playTts();
         }
       });
@@ -390,6 +445,9 @@
       ['viewScripts', 'viewVolumes', 'viewStudy'].forEach(id => {
         document.getElementById(id).classList.toggle('hidden', id !== viewId);
       });
+      // 학습 화면일 때만 하단 고정 네비게이션 바 표시
+      document.getElementById('studyBottomBar').classList.toggle('hidden', viewId !== 'viewStudy');
+
       const poster = document.getElementById('headerPoster');
       if (viewId === 'viewScripts' || !state.currentScriptMeta) {
         poster.classList.add('hidden');
@@ -450,7 +508,7 @@
         state.scriptData = data;
         renderVolumes();
       } catch (err) {
-        alert(`"${meta.file}" 파일을 불러오지 못했습니다.\nJSON 파일이 index.html과 같은 폴더에 있는지 확인하고, 웹 서버에서 실행해 주세요.`);
+        showAlert(`"${meta.file}" 파일을 불러오지 못했습니다.\nJSON 파일이 index.html과 같은 폴더에 있는지 확인하고, 웹 서버에서 실행해 주세요.`);
       }
     }
 
@@ -653,25 +711,6 @@
     document.getElementById('sceneModal').addEventListener('click', (e) => {
       if (e.target.id === 'sceneModal') {
         document.getElementById('sceneModal').classList.add('hidden');
-      }
-    });
-
-    // 키보드 단축키
-    document.addEventListener('keydown', (e) => {
-      if (document.getElementById('viewStudy').classList.contains('hidden')) return;
-      if (['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
-
-      if (e.code === 'ArrowLeft') {
-        document.getElementById('btnPrev').click();
-      } else if (e.code === 'ArrowRight') {
-        document.getElementById('btnNext').click();
-      } else if (e.code === 'Space') {
-        e.preventDefault();
-        document.getElementById('btnTtsPlay').click();
-      } else if (e.key.toLowerCase() === 'h') {
-        document.getElementById('btnToggleKo').click();
-      } else if (e.key.toLowerCase() === 's') {
-        document.getElementById('btnToggleSlash').click();
       }
     });
 
