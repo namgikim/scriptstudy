@@ -140,9 +140,6 @@
             <button data-rate="1.2" class="rate-btn px-2.5 py-1 rounded-lg text-xs font-semibold transition">1.2x</button>
           </div>
 
-          <select id="voiceSelect" class="max-w-[200px] sm:max-w-[240px] text-xs font-medium px-2.5 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-500">
-            <option value="">기본 영어 음성</option>
-          </select>
         </div>
 
         <!-- 토글 버튼 바 -->
@@ -218,7 +215,6 @@
       showSlash: JSON.parse(localStorage.getItem('study_showSlash') ?? 'true'),
       quizMode: false,
       ttsRate: parseFloat(localStorage.getItem('study_ttsRate') || '1.0'),
-      selectedVoiceURI: localStorage.getItem('study_voiceURI') || '',
       isSpeaking: false,
       voices: []
     };
@@ -310,88 +306,15 @@
         .join('<span class="slash-mark">/</span>');
     }
 
-    // TTS 목소리 필터링 및 자연스러운 음성 우선 선택
-    const NOVELTY_VOICES = [
-      'fred', 'albert', 'ralph', 'grandpa', 'grandma', 'bad news', 'bahh', 'bells',
-      'boing', 'bubbles', 'cellos', 'deranged', 'good news', 'hysterical', 'jester',
-      'junior', 'kathy', 'organ', 'superstar', 'trinoids', 'whisper', 'wobble', 'zarvox',
-      'eddy', 'flo', 'jacques', 'reed', 'rocko', 'sandy', 'shelley'
-    ];
-
-    function pickBestDefaultVoice(voices) {
-      const enVoices = voices.filter(v => v.lang && v.lang.toLowerCase().startsWith('en'));
-      if (!enVoices.length) return null;
-
-      const isNotNovelty = v => !NOVELTY_VOICES.some(bad => v.name.toLowerCase().includes(bad));
-      const cleanVoices = enVoices.filter(isNotNovelty);
-      const pool = cleanVoices.length ? cleanVoices : enVoices;
-
-      const checks = [
-        v => v.name === 'Google US English',
-        v => v.lang.toLowerCase() === 'en-us' && /premium|enhanced|natural/i.test(v.name),
-        v => /samantha/i.test(v.name) && v.lang.toLowerCase().startsWith('en-us'),
-        v => /^(aaron|nicky|alex|allison|ava|zoe|evan|nathan|karen|susan)/i.test(v.name),
-        v => v.lang.toLowerCase() === 'en-us'
-      ];
-      for (const fn of checks) {
-        const found = pool.find(fn);
-        if (found) return found;
-      }
-      return pool[0];
-    }
-
-    function populateVoices() {
+    function updateVoices() {
       if (!('speechSynthesis' in window)) return;
-      const allVoices = window.speechSynthesis.getVoices();
-      if (!allVoices.length) return;
-
-      const enVoices = allVoices.filter(v => v.lang && v.lang.toLowerCase().startsWith('en'));
-      // 자연스러운 en-US 우선 정렬
-      enVoices.sort((a, b) => {
-        const aNov = NOVELTY_VOICES.some(n => a.name.toLowerCase().includes(n)) ? 1 : 0;
-        const bNov = NOVELTY_VOICES.some(n => b.name.toLowerCase().includes(n)) ? 1 : 0;
-        if (aNov !== bNov) return aNov - bNov;
-        const aUS = a.lang.toLowerCase() === 'en-us' ? 0 : 1;
-        const bUS = b.lang.toLowerCase() === 'en-us' ? 0 : 1;
-        if (aUS !== bUS) return aUS - bUS;
-        return a.name.localeCompare(b.name);
-      });
-
-      state.voices = enVoices;
-      const select = document.getElementById('voiceSelect');
-      select.innerHTML = '';
-
-      enVoices.forEach(v => {
-        const opt = document.createElement('option');
-        opt.value = v.voiceURI;
-        opt.textContent = `${v.name} (${v.lang})`;
-        select.appendChild(opt);
-      });
-
-      let chosen = enVoices.find(v => v.voiceURI === state.selectedVoiceURI);
-      if (!chosen) {
-        chosen = pickBestDefaultVoice(allVoices);
-        if (chosen) {
-          state.selectedVoiceURI = chosen.voiceURI;
-          localStorage.setItem('study_voiceURI', chosen.voiceURI);
-        }
-      }
-      if (chosen) select.value = chosen.voiceURI;
+      state.voices = window.speechSynthesis.getVoices();
     }
 
     if ('speechSynthesis' in window) {
-      populateVoices();
-      window.speechSynthesis.onvoiceschanged = populateVoices;
+      updateVoices();
+      window.speechSynthesis.onvoiceschanged = updateVoices;
     }
-
-    document.getElementById('voiceSelect').addEventListener('change', (e) => {
-      state.selectedVoiceURI = e.target.value;
-      localStorage.setItem('study_voiceURI', state.selectedVoiceURI);
-      if (state.isSpeaking) {
-        stopTts();
-        playTts();
-      }
-    });
 
     function stopTts() {
       if ('speechSynthesis' in window) {
@@ -416,12 +339,10 @@
       utter.lang = 'en-US';
       utter.rate = state.ttsRate;
 
-      const selected = state.voices.find(v => v.voiceURI === state.selectedVoiceURI)
-        || pickBestDefaultVoice(window.speechSynthesis.getVoices());
-      if (selected) {
-        utter.voice = selected;
-        utter.lang = selected.lang;
-      }
+      const voices = window.speechSynthesis.getVoices();
+      const googleUsEnglish = state.voices.find(v => v.name === 'Google US English')
+        || voices.find(v => v.name === 'Google US English');
+      if (googleUsEnglish) utter.voice = googleUsEnglish;
 
       utter.onstart = () => {
         state.isSpeaking = true;
