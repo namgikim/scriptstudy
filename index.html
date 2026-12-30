@@ -61,10 +61,6 @@
         <h1 id="headerTitle" class="font-bold text-base sm:text-lg truncate">스크립트 영어 학습</h1>
       </div>
       <div class="flex items-center gap-1.5 shrink-0">
-        <label class="cursor-pointer text-xs sm:text-sm font-medium px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 transition">
-          JSON 파일 선택
-          <input id="fileInput" type="file" accept=".json,application/json" class="hidden" />
-        </label>
         <button id="btnTheme" class="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300" title="다크 모드 전환">
           <span id="themeIcon">🌙</span>
         </button>
@@ -82,7 +78,7 @@
       </div>
       <div id="scriptList" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
       <p class="text-xs text-slate-500 dark:text-slate-400 pt-2">
-        * <code>index.html</code>과 같은 폴더에 있는 JSON 파일을 자동으로 불러옵니다. 로컬에서 직접 열어 불러오기가 제한될 경우 우측 상단 <strong>JSON 파일 선택</strong> 버튼을 눌러주세요.
+        * <code>index.html</code>과 같은 폴더의 JSON 파일을 자동으로 불러옵니다. 로컬에서 직접 열면 브라우저 보안 정책으로 불러오기가 제한될 수 있으니 웹 서버에서 실행해 주세요.
       </p>
     </section>
 
@@ -515,32 +511,9 @@
         state.scriptData = data;
         renderVolumes();
       } catch (err) {
-        alert(`"${meta.file}" 파일을 자동으로 불러오지 못했습니다.\n우측 상단의 "JSON 파일 선택" 버튼으로 파일을 직접 선택해 주세요.`);
+        alert(`"${meta.file}" 파일을 불러오지 못했습니다.\nJSON 파일이 index.html과 같은 폴더에 있는지 확인하고, 웹 서버에서 실행해 주세요.`);
       }
     }
-
-    // 파일 직접 선택
-    document.getElementById('fileInput').addEventListener('change', (e) => {
-      const file = e.target.files?.[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = () => {
-        try {
-          const data = JSON.parse(String(reader.result));
-          state.currentScriptMeta = {
-            id: file.name.replace(/\.json$/i, ''),
-            title: data.title || file.name,
-            subtitle: file.name
-          };
-          state.scriptData = data;
-          renderVolumes();
-        } catch {
-          alert('올바른 JSON 형식이 아닙니다.');
-        }
-      };
-      reader.readAsText(file, 'utf-8');
-      e.target.value = '';
-    });
 
     // 2. Volume 목록 렌더링
     function renderVolumes() {
