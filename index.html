@@ -1,1 +1,784 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>영화 스크립트 영어 학습</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Segoe UI", Roboto, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .slash-mark {
+      color: #6366f1;
+      font-weight: 600;
+      margin: 0 0.22em;
+      opacity: 0.75;
+    }
+    .dark .slash-mark {
+      color: #818cf8;
+    }
+    .vocab-blur {
+      filter: blur(6px);
+      user-select: none;
+      transition: filter 0.2s ease;
+      cursor: pointer;
+    }
+    .vocab-blur.revealed {
+      filter: none;
+      user-select: auto;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen transition-colors duration-200">
 
+  <!-- 상단 헤더 -->
+  <header class="sticky top-0 z-30 bg-white/85 dark:bg-slate-900/85 backdrop-blur border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-4xl mx-auto px-4 h-14 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2 min-w-0">
+        <button id="btnBack" class="hidden p-2 -ml-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300" title="뒤로 가기">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+        </button>
+        <h1 id="headerTitle" class="font-bold text-base sm:text-lg truncate">스크립트 영어 학습</h1>
+      </div>
+      <div class="flex items-center gap-1.5 shrink-0">
+        <label class="cursor-pointer text-xs sm:text-sm font-medium px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 transition">
+          JSON 파일 선택
+          <input id="fileInput" type="file" accept=".json,application/json" class="hidden" />
+        </label>
+        <button id="btnTheme" class="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300" title="다크 모드 전환">
+          <span id="themeIcon">🌙</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 메인 컨테이너 -->
+  <main class="max-w-4xl mx-auto px-4 py-6">
+
+    <!-- 1. Script 선택 화면 -->
+    <section id="viewScripts" class="space-y-4">
+      <div class="flex items-center justify-between">
+        <h2 class="text-lg font-bold">학습할 스크립트 선택</h2>
+      </div>
+      <div id="scriptList" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+      <p class="text-xs text-slate-500 dark:text-slate-400 pt-2">
+        * <code>index.html</code>과 같은 폴더에 있는 JSON 파일을 자동으로 불러옵니다. 로컬에서 직접 열어 불러오기가 제한될 경우 우측 상단 <strong>JSON 파일 선택</strong> 버튼을 눌러주세요.
+      </p>
+    </section>
+
+    <!-- 2. Volume 목록 화면 -->
+    <section id="viewVolumes" class="hidden space-y-4">
+      <div class="flex items-center justify-between">
+        <div>
+          <h2 id="volScriptTitle" class="text-xl font-bold"></h2>
+          <p id="volScriptMeta" class="text-sm text-slate-500 dark:text-slate-400"></p>
+        </div>
+      </div>
+      <div id="volumeList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- 3. 학습 화면 -->
+    <section id="viewStudy" class="hidden space-y-4">
+      <!-- 상단 진행바 및 유틸리티 -->
+      <div class="flex flex-wrap items-center justify-between gap-2 text-sm">
+        <div class="flex items-center gap-2 min-w-0">
+          <span id="studySceneBadge" class="px-2.5 py-1 rounded-full bg-brand-50 text-brand-700 dark:bg-brand-500/20 dark:text-brand-100 font-semibold text-xs shrink-0"></span>
+          <span id="studySceneTitle" class="font-medium truncate text-slate-700 dark:text-slate-300"></span>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <span id="studyCounter" class="text-xs font-semibold text-slate-500 dark:text-slate-400"></span>
+          <button id="btnOpenScenes" class="text-xs font-medium px-2.5 py-1.5 rounded-lg bg-slate-200/70 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 transition">
+            Scene 이동
+          </button>
+        </div>
+      </div>
+
+      <!-- 진행률 바 -->
+      <div class="w-full h-1.5 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+        <div id="studyProgressBar" class="h-full bg-brand-500 transition-all duration-300" style="width: 0%"></div>
+      </div>
+
+      <!-- 학습 카드 -->
+      <div id="studyCard" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-8 shadow-sm space-y-6 select-text">
+        <div class="flex items-center justify-between gap-2">
+          <span id="lineSpeaker" class="inline-flex items-center px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-semibold text-sm"></span>
+          <button id="btnMastered" class="text-xs sm:text-sm font-semibold px-3 py-1.5 rounded-full border transition">
+            외웠어요
+          </button>
+        </div>
+
+        <!-- 영어 원문 -->
+        <div id="lineEn" class="text-xl sm:text-2xl lg:text-3xl font-semibold leading-relaxed tracking-tight text-slate-900 dark:text-white break-words"></div>
+
+        <!-- TTS 컨트롤 바 -->
+        <div class="flex flex-wrap items-center gap-2 pt-1">
+          <button id="btnTtsPlay" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold transition shadow-sm">
+            <span id="ttsIcon">🔊</span>
+            <span id="ttsLabel">듣기</span>
+          </button>
+
+          <div class="inline-flex rounded-xl bg-slate-100 dark:bg-slate-800 p-1">
+            <button data-rate="0.7" class="rate-btn px-2.5 py-1 rounded-lg text-xs font-semibold transition">0.7x</button>
+            <button data-rate="1.0" class="rate-btn px-2.5 py-1 rounded-lg text-xs font-semibold transition">1.0x</button>
+            <button data-rate="1.2" class="rate-btn px-2.5 py-1 rounded-lg text-xs font-semibold transition">1.2x</button>
+          </div>
+
+          <select id="voiceSelect" class="max-w-[200px] sm:max-w-[240px] text-xs font-medium px-2.5 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-500">
+            <option value="">기본 영어 음성</option>
+          </select>
+        </div>
+
+        <!-- 토글 버튼 바 -->
+        <div class="flex flex-wrap items-center gap-2 border-t border-slate-100 dark:border-slate-800 pt-4">
+          <button id="btnToggleKo" class="text-xs sm:text-sm font-medium px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 transition">
+            해석 숨기기
+          </button>
+          <button id="btnToggleSlash" class="text-xs sm:text-sm font-medium px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 transition">
+            슬래시 ON
+          </button>
+          <button id="btnToggleQuiz" class="text-xs sm:text-sm font-medium px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 transition">
+            단어 퀴즈 OFF
+          </button>
+        </div>
+
+        <!-- 한글 직독직해 -->
+        <div id="koBox" class="bg-slate-50 dark:bg-slate-800/60 rounded-xl p-4 text-base sm:text-lg leading-relaxed text-slate-700 dark:text-slate-200"></div>
+
+        <!-- 단어장 -->
+        <div id="vocabBox" class="space-y-2.5 hidden">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">주요 표현 & 단어</h3>
+          <div id="vocabList" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+        </div>
+      </div>
+
+      <!-- 이전 / 다음 네비게이션 -->
+      <div class="flex items-center justify-between gap-3 pt-1">
+        <button id="btnPrev" class="flex-1 py-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800 font-semibold text-sm sm:text-base transition disabled:opacity-40 disabled:cursor-not-allowed">
+          ← 이전 문장
+        </button>
+        <button id="btnNext" class="flex-1 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm sm:text-base transition shadow-sm disabled:opacity-40 disabled:cursor-not-allowed">
+          다음 문장 →
+        </button>
+      </div>
+
+      <!-- 단축키 안내 (PC) -->
+      <p class="hidden sm:block text-center text-xs text-slate-400 dark:text-slate-500 pt-1">
+        단축키: <strong>← / →</strong> 문장 이동 · <strong>Space</strong> 듣기/정지 · <strong>H</strong> 해석 토글 · <strong>S</strong> 슬래시 토글
+      </p>
+    </section>
+  </main>
+
+  <!-- Scene 빠른 이동 모달 -->
+  <div id="sceneModal" class="hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl w-full max-w-md max-h-[80vh] flex flex-col shadow-xl">
+      <div class="flex items-center justify-between px-5 py-4 border-b border-slate-100 dark:border-slate-800">
+        <h3 class="font-bold text-base">Scene 빠른 이동</h3>
+        <button id="btnCloseScenes" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500">✕</button>
+      </div>
+      <div id="sceneModalList" class="p-3 overflow-y-auto space-y-1.5"></div>
+    </div>
+  </div>
+
+  <script>
+    // 스크립트 목록 (추후 script-02.json 등 추가 가능)
+    const SCRIPT_CATALOG = [
+      {
+        id: 'script-01',
+        title: '영화 인턴',
+        subtitle: 'The Intern',
+        file: 'script-01.json'
+      }
+    ];
+
+    // 상태 관리
+    const state = {
+      currentScriptMeta: null,
+      scriptData: null,
+      currentVolObj: null,
+      flatLines: [],
+      currentIndex: 0,
+      showKo: JSON.parse(localStorage.getItem('study_showKo') ?? 'true'),
+      showSlash: JSON.parse(localStorage.getItem('study_showSlash') ?? 'true'),
+      quizMode: false,
+      ttsRate: parseFloat(localStorage.getItem('study_ttsRate') || '1.0'),
+      selectedVoiceURI: localStorage.getItem('study_voiceURI') || '',
+      isSpeaking: false,
+      voices: []
+    };
+
+    // 유틸: localStorage 키
+    const getMasteredKey = (scriptId, vol) => `study_mastered_${scriptId}_v${vol}`;
+    const getLastIdxKey = (scriptId, vol) => `study_lastIdx_${scriptId}_v${vol}`;
+
+    function getMasteredSet(scriptId, vol) {
+      try {
+        return new Set(JSON.parse(localStorage.getItem(getMasteredKey(scriptId, vol)) || '[]'));
+      } catch {
+        return new Set();
+      }
+    }
+
+    function saveMasteredSet(scriptId, vol, set) {
+      localStorage.setItem(getMasteredKey(scriptId, vol), JSON.stringify([...set]));
+    }
+
+    // 다크 모드 초기화
+    function applyTheme(isDark) {
+      document.documentElement.classList.toggle('dark', isDark);
+      document.getElementById('themeIcon').textContent = isDark ? '☀️' : '🌙';
+      localStorage.setItem('study_dark', isDark ? '1' : '0');
+    }
+    const savedTheme = localStorage.getItem('study_dark');
+    applyTheme(savedTheme === '1');
+    document.getElementById('btnTheme').addEventListener('click', () => {
+      applyTheme(!document.documentElement.classList.contains('dark'));
+    });
+
+    // HTML 이스케이프
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // 원문 텍스트에서 슬래시 제거 (TTS 및 OFF 모드용)
+    function stripSlashes(text) {
+      return String(text ?? '').replace(/\s*\/\s*/g, ' ').replace(/\s{2,}/g, ' ').trim();
+    }
+
+    // 원문 자동 청크 분할 (koLiteral 청크 수에 맞춤)
+    function splitEnglishToChunks(en, koLiteral) {
+      if (en.includes('/')) {
+        return en.split(/\s*\/\s*/).map(s => s.trim()).filter(Boolean);
+      }
+      const targetChunks = koLiteral ? koLiteral.split(/\s*\/\s*/).length : 1;
+      if (targetChunks <= 1) return [en];
+
+      // 1차: 문장부호 / 주요 접속사 기준으로 분할 시도
+      let parts = en.split(/(?<=[,.;:?!])\s+|\s+(?=(?:and|but|or|so|because|that|which|who|when|while|if|as|for|to|in|on|at|with|by)\b)/i)
+        .map(s => s.trim())
+        .filter(Boolean);
+
+      if (parts.length <= 1) return [en];
+
+      // 목표 청크 수에 너무 많으면 인접한 짧은 청크 합치기
+      while (parts.length > targetChunks && parts.length > 1) {
+        let minIdx = 0;
+        let minLen = Infinity;
+        for (let i = 0; i < parts.length - 1; i++) {
+          const combined = parts[i].length + parts[i + 1].length;
+          if (combined < minLen) {
+            minLen = combined;
+            minIdx = i;
+          }
+        }
+        parts[minIdx] = parts[minIdx] + ' ' + parts[minIdx + 1];
+        parts.splice(minIdx + 1, 1);
+      }
+      return parts;
+    }
+
+    function renderWithOptionalSlash(text, isEnglish, koLiteral) {
+      if (!state.showSlash) {
+        return escapeHtml(stripSlashes(text));
+      }
+      const chunks = isEnglish
+        ? splitEnglishToChunks(text, koLiteral)
+        : String(text ?? '').split(/\s*\/\s*/).map(s => s.trim()).filter(Boolean);
+
+      return chunks
+        .map(c => escapeHtml(c))
+        .join('<span class="slash-mark">/</span>');
+    }
+
+    // TTS 목소리 필터링 및 자연스러운 음성 우선 선택
+    const NOVELTY_VOICES = [
+      'fred', 'albert', 'ralph', 'grandpa', 'grandma', 'bad news', 'bahh', 'bells',
+      'boing', 'bubbles', 'cellos', 'deranged', 'good news', 'hysterical', 'jester',
+      'junior', 'kathy', 'organ', 'superstar', 'trinoids', 'whisper', 'wobble', 'zarvox',
+      'eddy', 'flo', 'jacques', 'reed', 'rocko', 'sandy', 'shelley'
+    ];
+
+    function pickBestDefaultVoice(voices) {
+      const enVoices = voices.filter(v => v.lang && v.lang.toLowerCase().startsWith('en'));
+      if (!enVoices.length) return null;
+
+      const isNotNovelty = v => !NOVELTY_VOICES.some(bad => v.name.toLowerCase().includes(bad));
+      const cleanVoices = enVoices.filter(isNotNovelty);
+      const pool = cleanVoices.length ? cleanVoices : enVoices;
+
+      const checks = [
+        v => v.name === 'Google US English',
+        v => v.lang.toLowerCase() === 'en-us' && /premium|enhanced|natural/i.test(v.name),
+        v => /samantha/i.test(v.name) && v.lang.toLowerCase().startsWith('en-us'),
+        v => /^(aaron|nicky|alex|allison|ava|zoe|evan|nathan|karen|susan)/i.test(v.name),
+        v => v.lang.toLowerCase() === 'en-us'
+      ];
+      for (const fn of checks) {
+        const found = pool.find(fn);
+        if (found) return found;
+      }
+      return pool[0];
+    }
+
+    function populateVoices() {
+      if (!('speechSynthesis' in window)) return;
+      const allVoices = window.speechSynthesis.getVoices();
+      if (!allVoices.length) return;
+
+      const enVoices = allVoices.filter(v => v.lang && v.lang.toLowerCase().startsWith('en'));
+      // 자연스러운 en-US 우선 정렬
+      enVoices.sort((a, b) => {
+        const aNov = NOVELTY_VOICES.some(n => a.name.toLowerCase().includes(n)) ? 1 : 0;
+        const bNov = NOVELTY_VOICES.some(n => b.name.toLowerCase().includes(n)) ? 1 : 0;
+        if (aNov !== bNov) return aNov - bNov;
+        const aUS = a.lang.toLowerCase() === 'en-us' ? 0 : 1;
+        const bUS = b.lang.toLowerCase() === 'en-us' ? 0 : 1;
+        if (aUS !== bUS) return aUS - bUS;
+        return a.name.localeCompare(b.name);
+      });
+
+      state.voices = enVoices;
+      const select = document.getElementById('voiceSelect');
+      select.innerHTML = '';
+
+      enVoices.forEach(v => {
+        const opt = document.createElement('option');
+        opt.value = v.voiceURI;
+        opt.textContent = `${v.name} (${v.lang})`;
+        select.appendChild(opt);
+      });
+
+      let chosen = enVoices.find(v => v.voiceURI === state.selectedVoiceURI);
+      if (!chosen) {
+        chosen = pickBestDefaultVoice(allVoices);
+        if (chosen) {
+          state.selectedVoiceURI = chosen.voiceURI;
+          localStorage.setItem('study_voiceURI', chosen.voiceURI);
+        }
+      }
+      if (chosen) select.value = chosen.voiceURI;
+    }
+
+    if ('speechSynthesis' in window) {
+      populateVoices();
+      window.speechSynthesis.onvoiceschanged = populateVoices;
+    }
+
+    document.getElementById('voiceSelect').addEventListener('change', (e) => {
+      state.selectedVoiceURI = e.target.value;
+      localStorage.setItem('study_voiceURI', state.selectedVoiceURI);
+      if (state.isSpeaking) {
+        stopTts();
+        playTts();
+      }
+    });
+
+    function stopTts() {
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+      }
+      state.isSpeaking = false;
+      document.getElementById('ttsIcon').textContent = '🔊';
+      document.getElementById('ttsLabel').textContent = '듣기';
+    }
+
+    function playTts() {
+      if (!('speechSynthesis' in window)) {
+        alert('이 브라우저는 음성 합성을 지원하지 않습니다.');
+        return;
+      }
+      const line = state.flatLines[state.currentIndex];
+      if (!line) return;
+
+      stopTts();
+      const text = stripSlashes(line.en);
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'en-US';
+      utter.rate = state.ttsRate;
+
+      const selected = state.voices.find(v => v.voiceURI === state.selectedVoiceURI)
+        || pickBestDefaultVoice(window.speechSynthesis.getVoices());
+      if (selected) {
+        utter.voice = selected;
+        utter.lang = selected.lang;
+      }
+
+      utter.onstart = () => {
+        state.isSpeaking = true;
+        document.getElementById('ttsIcon').textContent = '⏹';
+        document.getElementById('ttsLabel').textContent = '정지';
+      };
+      utter.onend = () => stopTts();
+      utter.onerror = () => stopTts();
+
+      window.speechSynthesis.speak(utter);
+    }
+
+    document.getElementById('btnTtsPlay').addEventListener('click', () => {
+      if (state.isSpeaking) stopTts();
+      else playTts();
+    });
+
+    // 속도 버튼
+    function updateRateButtons() {
+      document.querySelectorAll('.rate-btn').forEach(btn => {
+        const active = parseFloat(btn.dataset.rate) === state.ttsRate;
+        btn.className = `rate-btn px-2.5 py-1 rounded-lg text-xs font-semibold transition ${
+          active
+            ? 'bg-white dark:bg-slate-700 text-brand-600 dark:text-brand-100 shadow-sm'
+            : 'text-slate-600 dark:text-slate-300 hover:text-slate-900'
+        }`;
+      });
+    }
+    updateRateButtons();
+
+    document.querySelectorAll('.rate-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.ttsRate = parseFloat(btn.dataset.rate);
+        localStorage.setItem('study_ttsRate', String(state.ttsRate));
+        updateRateButtons();
+        if (state.isSpeaking) {
+          stopTts();
+          playTts();
+        }
+      });
+    });
+
+    // 화면 전환
+    function showView(viewId, title, showBack) {
+      ['viewScripts', 'viewVolumes', 'viewStudy'].forEach(id => {
+        document.getElementById(id).classList.toggle('hidden', id !== viewId);
+      });
+      document.getElementById('headerTitle').textContent = title;
+      document.getElementById('btnBack').classList.toggle('hidden', !showBack);
+      if (viewId !== 'viewStudy') stopTts();
+    }
+
+    document.getElementById('btnBack').addEventListener('click', () => {
+      if (!document.getElementById('viewStudy').classList.contains('hidden')) {
+        renderVolumes();
+      } else if (!document.getElementById('viewVolumes').classList.contains('hidden')) {
+        showView('viewScripts', '스크립트 영어 학습', false);
+      }
+    });
+
+    // 1. Script 목록 렌더링
+    function renderScriptList() {
+      const container = document.getElementById('scriptList');
+      container.innerHTML = '';
+      SCRIPT_CATALOG.forEach(item => {
+        const card = document.createElement('button');
+        card.className = 'text-left bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-brand-500 dark:hover:border-brand-500 rounded-2xl p-5 shadow-sm transition group';
+        card.innerHTML = `
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <h3 class="text-lg font-bold group-hover:text-brand-600 dark:group-hover:text-brand-400 transition">${escapeHtml(item.title)}</h3>
+              <p class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">${escapeHtml(item.subtitle)}</p>
+            </div>
+            <span class="text-xs px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">${escapeHtml(item.file)}</span>
+          </div>
+        `;
+        card.addEventListener('click', () => loadScriptFromFile(item));
+        container.appendChild(card);
+      });
+    }
+
+    async function loadScriptFromFile(meta) {
+      try {
+        const res = await fetch(meta.file);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        state.currentScriptMeta = meta;
+        state.scriptData = data;
+        renderVolumes();
+      } catch (err) {
+        alert(`"${meta.file}" 파일을 자동으로 불러오지 못했습니다.\n우측 상단의 "JSON 파일 선택" 버튼으로 파일을 직접 선택해 주세요.`);
+      }
+    }
+
+    // 파일 직접 선택
+    document.getElementById('fileInput').addEventListener('change', (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const data = JSON.parse(String(reader.result));
+          state.currentScriptMeta = {
+            id: file.name.replace(/\.json$/i, ''),
+            title: data.title || file.name,
+            subtitle: file.name
+          };
+          state.scriptData = data;
+          renderVolumes();
+        } catch {
+          alert('올바른 JSON 형식이 아닙니다.');
+        }
+      };
+      reader.readAsText(file, 'utf-8');
+      e.target.value = '';
+    });
+
+    // 2. Volume 목록 렌더링
+    function renderVolumes() {
+      const data = state.scriptData;
+      const meta = state.currentScriptMeta;
+      showView('viewVolumes', meta.title, true);
+
+      document.getElementById('volScriptTitle').textContent = meta.title;
+      const totalVols = data.volumes?.length || 0;
+      document.getElementById('volScriptMeta').textContent = `${data.title || ''} · 총 ${totalVols}개 Volume`;
+
+      const container = document.getElementById('volumeList');
+      container.innerHTML = '';
+
+      (data.volumes || []).forEach(v => {
+        const lineCount = (v.scenes || []).reduce((acc, sc) => acc + (sc.lines?.length || 0), 0);
+        const mastered = getMasteredSet(meta.id, v.vol).size;
+        const pct = lineCount ? Math.round((mastered / lineCount) * 100) : 0;
+
+        const btn = document.createElement('button');
+        btn.className = 'text-left bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-brand-500 rounded-2xl p-4 shadow-sm transition space-y-3';
+        btn.innerHTML = `
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-base">Vol. ${v.vol}</span>
+            <span class="text-xs font-semibold text-brand-600 dark:text-brand-400">${pct}%</span>
+          </div>
+          <div class="text-xs text-slate-500 dark:text-slate-400">
+            Scene ${(v.scenes || []).length}개 · 문장 ${lineCount}개 (완료 ${mastered})
+          </div>
+          <div class="w-full h-1.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+            <div class="h-full bg-brand-500 transition-all" style="width:${pct}%"></div>
+          </div>
+        `;
+        btn.addEventListener('click', () => openVolume(v));
+        container.appendChild(btn);
+      });
+    }
+
+    // 3. Volume 학습 시작
+    function openVolume(volObj) {
+      state.currentVolObj = volObj;
+      state.flatLines = [];
+      (volObj.scenes || []).forEach(sc => {
+        (sc.lines || []).forEach(line => {
+          state.flatLines.push({
+            ...line,
+            sceneId: sc.sceneId,
+            sceneTitle: sc.title
+          });
+        });
+      });
+
+      const savedIdx = parseInt(localStorage.getItem(getLastIdxKey(state.currentScriptMeta.id, volObj.vol)) || '0', 10);
+      state.currentIndex = Math.max(0, Math.min(savedIdx, Math.max(0, state.flatLines.length - 1)));
+
+      showView('viewStudy', `${state.currentScriptMeta.title} · Vol. ${volObj.vol}`, true);
+      renderLine();
+    }
+
+    function updateMasteredButton(isMastered) {
+      const btn = document.getElementById('btnMastered');
+      if (isMastered) {
+        btn.textContent = '✓ 외웠어요';
+        btn.className = 'text-xs sm:text-sm font-semibold px-3 py-1.5 rounded-full border border-emerald-500 bg-emerald-50 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-200 transition';
+      } else {
+        btn.textContent = '외웠어요';
+        btn.className = 'text-xs sm:text-sm font-semibold px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition';
+      }
+    }
+
+    function renderLine() {
+      const line = state.flatLines[state.currentIndex];
+      if (!line) return;
+
+      stopTts();
+      localStorage.setItem(getLastIdxKey(state.currentScriptMeta.id, state.currentVolObj.vol), String(state.currentIndex));
+
+      const total = state.flatLines.length;
+      document.getElementById('studySceneBadge').textContent = line.sceneId || '';
+      document.getElementById('studySceneTitle').textContent = line.sceneTitle || '';
+      document.getElementById('studyCounter').textContent = `${state.currentIndex + 1} / ${total}`;
+      document.getElementById('studyProgressBar').style.width = `${Math.round(((state.currentIndex + 1) / total) * 100)}%`;
+
+      document.getElementById('lineSpeaker').textContent = line.speaker || 'Speaker';
+      document.getElementById('lineEn').innerHTML = renderWithOptionalSlash(line.en, true, line.koLiteral);
+
+      const koBox = document.getElementById('koBox');
+      koBox.innerHTML = renderWithOptionalSlash(line.koLiteral || '', false);
+      koBox.classList.toggle('hidden', !state.showKo);
+
+      document.getElementById('btnToggleKo').textContent = state.showKo ? '해석 숨기기' : '해석 보기';
+      document.getElementById('btnToggleSlash').textContent = state.showSlash ? '슬래시 ON' : '슬래시 OFF';
+      document.getElementById('btnToggleQuiz').textContent = state.quizMode ? '단어 퀴즈 ON' : '단어 퀴즈 OFF';
+
+      // 외웠어요 상태
+      const masteredSet = getMasteredSet(state.currentScriptMeta.id, state.currentVolObj.vol);
+      const lineKey = `${line.sceneId}_${line.id}`;
+      updateMasteredButton(masteredSet.has(lineKey));
+
+      // 단어장
+      const vocabBox = document.getElementById('vocabBox');
+      const vocabList = document.getElementById('vocabList');
+      vocabList.innerHTML = '';
+      if (line.vocab && line.vocab.length > 0) {
+        vocabBox.classList.remove('hidden');
+        line.vocab.forEach(item => {
+          const card = document.createElement('div');
+          card.className = 'p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800 flex flex-col gap-1';
+          const meaningClass = state.quizMode ? 'text-sm text-slate-600 dark:text-slate-300 vocab-blur' : 'text-sm text-slate-600 dark:text-slate-300';
+          card.innerHTML = `
+            <span class="font-bold text-sm text-brand-700 dark:text-brand-300">${escapeHtml(item.term)}</span>
+            <span class="${meaningClass}">${escapeHtml(item.meaning)}</span>
+          `;
+          if (state.quizMode) {
+            card.addEventListener('click', () => {
+              card.querySelector('span:last-child').classList.toggle('revealed');
+            });
+          }
+          vocabList.appendChild(card);
+        });
+      } else {
+        vocabBox.classList.add('hidden');
+      }
+
+      document.getElementById('btnPrev').disabled = state.currentIndex <= 0;
+      document.getElementById('btnNext').disabled = state.currentIndex >= total - 1;
+    }
+
+    // 버튼 이벤트
+    document.getElementById('btnPrev').addEventListener('click', () => {
+      if (state.currentIndex > 0) {
+        state.currentIndex--;
+        renderLine();
+      }
+    });
+    document.getElementById('btnNext').addEventListener('click', () => {
+      if (state.currentIndex < state.flatLines.length - 1) {
+        state.currentIndex++;
+        renderLine();
+      }
+    });
+
+    document.getElementById('btnToggleKo').addEventListener('click', () => {
+      state.showKo = !state.showKo;
+      localStorage.setItem('study_showKo', JSON.stringify(state.showKo));
+      renderLine();
+    });
+
+    document.getElementById('btnToggleSlash').addEventListener('click', () => {
+      state.showSlash = !state.showSlash;
+      localStorage.setItem('study_showSlash', JSON.stringify(state.showSlash));
+      renderLine();
+    });
+
+    document.getElementById('btnToggleQuiz').addEventListener('click', () => {
+      state.quizMode = !state.quizMode;
+      renderLine();
+    });
+
+    document.getElementById('btnMastered').addEventListener('click', () => {
+      const line = state.flatLines[state.currentIndex];
+      if (!line) return;
+      const set = getMasteredSet(state.currentScriptMeta.id, state.currentVolObj.vol);
+      const lineKey = `${line.sceneId}_${line.id}`;
+      if (set.has(lineKey)) set.delete(lineKey);
+      else set.add(lineKey);
+      saveMasteredSet(state.currentScriptMeta.id, state.currentVolObj.vol, set);
+      updateMasteredButton(set.has(lineKey));
+    });
+
+    // Scene 빠른 이동 모달
+    document.getElementById('btnOpenScenes').addEventListener('click', () => {
+      const modalList = document.getElementById('sceneModalList');
+      modalList.innerHTML = '';
+      const seen = new Set();
+      state.flatLines.forEach((line, idx) => {
+        if (seen.has(line.sceneId)) return;
+        seen.add(line.sceneId);
+        const btn = document.createElement('button');
+        btn.className = 'w-full text-left px-4 py-3 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center gap-3 transition';
+        btn.innerHTML = `
+          <span class="text-xs font-bold px-2 py-0.5 rounded bg-brand-50 text-brand-700 dark:bg-brand-500/20 dark:text-brand-200">${escapeHtml(line.sceneId)}</span>
+          <span class="text-sm font-medium truncate">${escapeHtml(line.sceneTitle)}</span>
+        `;
+        btn.addEventListener('click', () => {
+          state.currentIndex = idx;
+          document.getElementById('sceneModal').classList.add('hidden');
+          renderLine();
+        });
+        modalList.appendChild(btn);
+      });
+      document.getElementById('sceneModal').classList.remove('hidden');
+    });
+
+    document.getElementById('btnCloseScenes').addEventListener('click', () => {
+      document.getElementById('sceneModal').classList.add('hidden');
+    });
+    document.getElementById('sceneModal').addEventListener('click', (e) => {
+      if (e.target.id === 'sceneModal') {
+        document.getElementById('sceneModal').classList.add('hidden');
+      }
+    });
+
+    // 키보드 단축키
+    document.addEventListener('keydown', (e) => {
+      if (document.getElementById('viewStudy').classList.contains('hidden')) return;
+      if (['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
+
+      if (e.code === 'ArrowLeft') {
+        document.getElementById('btnPrev').click();
+      } else if (e.code === 'ArrowRight') {
+        document.getElementById('btnNext').click();
+      } else if (e.code === 'Space') {
+        e.preventDefault();
+        document.getElementById('btnTtsPlay').click();
+      } else if (e.key.toLowerCase() === 'h') {
+        document.getElementById('btnToggleKo').click();
+      } else if (e.key.toLowerCase() === 's') {
+        document.getElementById('btnToggleSlash').click();
+      }
+    });
+
+    // 모바일 스와이프
+    let touchStartX = 0;
+    const studyCard = document.getElementById('studyCard');
+    studyCard.addEventListener('touchstart', (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+    studyCard.addEventListener('touchend', (e) => {
+      const diff = e.changedTouches[0].screenX - touchStartX;
+      if (Math.abs(diff) > 65) {
+        if (diff > 0) document.getElementById('btnPrev').click();
+        else document.getElementById('btnNext').click();
+      }
+    }, { passive: true });
+
+    // 초기 실행
+    renderScriptList();
+  </script>
+</body>
+</html>
