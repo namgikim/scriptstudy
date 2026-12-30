@@ -5797,8 +5797,8 @@
             {
               "id": 3,
               "speaker": "Ben",
-              "en": "Not the word I would use, / but I was a little surprised / when I got the call. / Jules / I apologize / if I overstepped in some way.",
-              "koLiteral": "제가 쓸 단어는 아니지만 / 전화 받았을 때 조금 놀라긴 했어요 / 줄스, 어떤 식으로든 제가 선을 넘었다면 사과할게요.",
+              "en": "Not the word I would use, / but I was a little surprised / when I got the call. / Jules, I apologize / if I overstepped in some way.",
+              "koLiteral": "제가 쓸 단어는 아니지만 / 저는 조금 놀라긴 했어요 / 전화를 받았을 때 / 줄스, 사과할게요 / 만약 제가 어떤 식으로든 선을 넘었다면.",
               "vocab": [
                 {
                   "term": "overstep",
@@ -5809,8 +5809,8 @@
             {
               "id": 4,
               "speaker": "Jules",
-              "en": "No. / No, no, no, no. / Please don't apologize. / You have done nothing wrong. / Look / I have a lot going on, / and I'm a very private person. / And at first / I don't know / I thought maybe this wasn't gonna work, / but I was wrong. / Let me get one of those.",
-              "koLiteral": "아니요, 제발 사과하지 마세요 / 잘못하신 거 하나도 없어요 / 제가 요즘 일이 너무 많고 사생활을 중시하는 사람이에요 / 처음엔 이게 잘 안 될 것 같다고 생각했는데 제가 틀렸어요 / 그거 하나만 마실게요.",
+              "en": "No. No, no, no, no. / Please don't apologize. / You have done nothing wrong. / Look, I have a lot going on, / and I'm a very private person. / And at first, I don't know, / I thought maybe this wasn't gonna work, / but I was wrong. / Let me get one of those.",
+              "koLiteral": "아니요, 아니, 아니, 아니요 / 제발 사과하지 마세요 / 당신은 잘못한 게 아무것도 없어요 / 보세요, 저한테 일이 많이 있고 / 저는 사생활을 아주 중시하는 사람이에요 / 그리고 처음엔, 모르겠어요 / 저는 어쩌면 이게 잘 안 될 거라고 생각했어요 / 하지만 제가 틀렸어요 / 그거 하나 마시게 해줘요(마실게요).",
               "vocab": [
                 {
                   "term": "have a lot going on",
@@ -5826,7 +5826,7 @@
               "id": 5,
               "speaker": "Ben",
               "en": "No, no, no.",
-              "koLiteral": "안 돼요, 안 돼요.",
+              "koLiteral": "안 돼요, 안 돼요, 안 돼요.",
               "vocab": []
             },
             {
@@ -5840,14 +5840,14 @@
               "id": 7,
               "speaker": "Ben",
               "en": "Jules, no explanation necessary. / Please.",
-              "koLiteral": "줄스, 설명할 필요 없어요 / 괜찮습니다.",
+              "koLiteral": "줄스, 설명할 필요 없어요 / 제발요.",
               "vocab": []
             },
             {
               "id": 8,
               "speaker": "Jules",
-              "en": "No, actually, one is, / because I am usually better than this. / The truth is... / Something about you makes me feel calm or more centered or something. / And I could use that. / Obviously. / I hope you'll accept my apology and come back to work for me. / If you want... / And I'm not just saying this / because I screwed up this morning. / But I was thinking that I'd like to bring you up to my area, next to Becky. / I know you can handle more work. / If you'd like more. / I... / Oh, God / I can't tell you how much I hate that I jumped the gun / and I made you feel...",
-              "koLiteral": "아니요, 사실 설명이 필요해요 / 보통 이렇진 않거든요 / 사실은... 벤에게는 저를 차분하고 중심이 잡히게 만드는 무언가가 있어요 / 저한테 그게 필요하고요, 분명히요 / 사과를 받아주시고 다시 저와 일해 주셨으면 해요 / 원하신다면요... 오늘 아침에 제가 실수해서 그냥 하는 말이 아니에요 / 제 자리 쪽, 베키 옆으로 모시고 싶었어요 / 더 많은 일도 잘 해내실 거라 알거든요 / 원하신다면요 / 오, 세상에, 제가 성급하게 굴어서 그런 기분을 들게 했다는 게 너무 싫어요...",
+              "en": "No, actually, one is, / because I am usually better than this. / The truth is... / Something about you / makes me feel calm or more centered or something. / And I could use that. / Obviously. / I hope / you'll accept my apology / and come back to work for me. / If you want... / And I'm not just saying this / because I screwed up this morning. / But I was thinking / that I'd like to bring you up to my area, / next to Becky. / I know / you can handle more work. / If you'd like more. / I... Oh, God, I can't tell you / how much I hate / that I jumped the gun / and I made you feel...",
+              "koLiteral": "아니요, 사실 하나는(설명이) 필요해요 / 저는 보통 이것보다 나은 사람이거든요 / 사실은... / 당신에 대한 무언가가 / 저를 차분하거나 더 중심이 잡히거나 뭐 그렇게 느끼게 만들어요 / 그리고 저는 그게 필요해요 / 분명히요 / 저는 바라요 / 당신이 제 사과를 받아주길 / 그리고 저를 위해 일하러 돌아오길 / 원하신다면... / 그리고 제가 그냥 이 말을 하는 건 아니에요 / 오늘 아침에 제가 망쳐서(실수해서) / 하지만 저는 생각하고 있었어요 / 당신을 제 구역으로 모셔오고 싶다고 / 베키 옆으로요 / 저는 알아요 / 당신이 더 많은 일을 해낼 수 있다는 걸 / 더 원하신다면요 / 저는... 오, 세상에, 말로 다 할 수 없어요 / 제가 얼마나 싫은지 / 제가 성급하게 굴었다는 것과 / 당신을 그렇게 느끼게 만들었다는 게...",
               "vocab": [
                 {
                   "term": "centered",
@@ -5892,7 +5892,7 @@
             {
               "id": 12,
               "speaker": "Jules",
-              "en": "No. / Thanks. / Actually, do you mind driving? / I don't technically have a license.",
+              "en": "No. Thanks. / Actually, do you mind driving? / I don't technically have a license.",
               "koLiteral": "아니요, 고마워요 / 사실 운전 좀 해주시겠어요? / 엄밀히 말하면 제가 면허가 없어서요.",
               "vocab": [
                 {
@@ -5917,14 +5917,14 @@
             {
               "id": 1,
               "speaker": "Becky",
-              "en": "This is... / This is crazy, Ben. / Two desks are not gonna fit in here.",
-              "koLiteral": "이건... 말도 안 돼요, 벤 / 여기에 책상 두 개가 안 들어가요.",
+              "en": "This is... This is crazy, Ben. / Two desks are not gonna fit in here.",
+              "koLiteral": "이건... 이건 말도 안 돼요, 벤 / 여기에 책상 두 개가 안 들어가요.",
               "vocab": []
             },
             {
               "id": 2,
               "speaker": "Ben",
-              "en": "No / I promise / I'll stay out of your way.",
+              "en": "No, I promise, / I'll stay out of your way.",
               "koLiteral": "아니, 약속해요 / 방해 안 되게 있을게요.",
               "vocab": [
                 {
@@ -5937,14 +5937,14 @@
               "id": 3,
               "speaker": "Becky",
               "en": "But it's impossible / because now I don't have room for... / Jules, Hi.",
-              "koLiteral": "하지만 불가능해요, 이제 자리가 없는데... / 줄스, 안녕하세요.",
+              "koLiteral": "하지만 불가능해요 / 이제 제가 자리가 없으니까요... / 줄스, 안녕하세요.",
               "vocab": []
             },
             {
               "id": 4,
               "speaker": "Jules",
-              "en": "Hi. / This is good, right? / Yeah. / I like this arrangement. / Uh, Becky / I want you to let Ben give you a hand, okay? / And cc him on all my e-mails. / Did we get yesterday's numbers?",
-              "koLiteral": "안녕 / 여기 괜찮지? 응, 이 배치 마음에 드네 / 어 베키, 벤이 좀 도와주게 해줘, 알았지? / 그리고 내 모든 이메일에 참조 걸고 / 어제 실적 수치는 나왔어?",
+              "en": "Hi. / This is good, right? / Yeah. I like this arrangement. / Uh, Becky, I want you to let Ben give you a hand, okay? / And cc him on all my e-mails. / Did we get yesterday's numbers?",
+              "koLiteral": "안녕 / 여기 괜찮지? / 응, 이 배치 마음에 드네 / 어 베키, 벤이 너한테 손을 빌려주게(도와주게) 해줘, 알았지? / 그리고 내 모든 이메일에 그를 참조 걸고 / 어제 수치는 받았어?",
               "vocab": [
                 {
                   "term": "arrangement",
@@ -5963,15 +5963,15 @@
             {
               "id": 5,
               "speaker": "Becky",
-              "en": "Uh, yes / we did. / I saw them here. / Here you go.",
-              "koLiteral": "어 네, 나왔어요 / 여기 있는 거 봤는데 / 여기 있어요.",
+              "en": "Uh, yes, we did. / I saw them here. / Here you go.",
+              "koLiteral": "어 네, 받았어요 / 여기 있는 거 봤어요 / 여기 있어요.",
               "vocab": []
             },
             {
               "id": 6,
               "speaker": "Jules",
-              "en": "Thanks. / And I need to go over the data on customer purchase patterns. / Let Ben take a look at that, too. / Actually, let Ben take a look at that first.",
-              "koLiteral": "고마워 / 그리고 고객 구매 패턴 데이터 검토해야 해 / 벤도 그걸 보게 해줘 / 아니, 벤이 먼저 보게 해줘.",
+              "en": "Thanks. / And I need to go over the data / on customer purchase patterns. / Let Ben take a look at that, too. / Actually, let Ben take a look at that first.",
+              "koLiteral": "고마워 / 그리고 나는 데이터를 검토해야 해 / 고객 구매 패턴에 대한 / 벤도 그걸 보게 해줘 / 사실, 벤이 먼저 그걸 보게 해줘.",
               "vocab": [
                 {
                   "term": "go over",
@@ -5990,7 +5990,7 @@
               "id": 8,
               "speaker": "Jules",
               "en": "Don't worry, Becky. / Backup's good. / Ping me / when Cameron gets in.",
-              "koLiteral": "걱정 마, 베키 / 백업이 있는 건 좋은 거야 / 캐머런 오면 나한테 메시지 줘.",
+              "koLiteral": "걱정 마, 베키 / 백업은 좋은 거야 / 나한테 메시지 줘 / 캐머런이 들어오면.",
               "vocab": [
                 {
                   "term": "ping",
@@ -6015,8 +6015,8 @@
             {
               "id": 11,
               "speaker": "Becky",
-              "en": "I've been here nine months, Ben, / and she's never asked me to take a look at anything for her ever, okay?",
-              "koLiteral": "저 여기 온 지 9개월 됐어요, 벤 / 그런데 저한테 뭘 대신 봐달라고 한 적이 단 한 번도 없어요, 알아요?",
+              "en": "I've been here nine months, Ben, / and she's never asked me / to take a look at anything for her ever, okay?",
+              "koLiteral": "저 여기 온 지 9개월 됐어요, 벤 / 그런데 저한테 요청한 적이 단 한 번도 없어요 / 그녀를 위해 뭔가를 봐달라고, 알아요?",
               "vocab": []
             },
             {
@@ -6034,8 +6034,8 @@
             {
               "id": 13,
               "speaker": "Becky",
-              "en": "I mean, totally. / I graduated from Penn. / I have a business degree. / But I never seem to do anything right around here. / And you're, like, 50 years older than me / and you're deaf.",
-              "koLiteral": "완전요 / 저 펜실베이니아대 나왔어요 / 경영학 학위도 있다고요 / 그런데 여기선 뭘 해도 제대로 못 하는 것 같아요 / 게다가 벤은 저보다 50살은 많고 귀도 안 들리시잖아요.",
+              "en": "I mean, totally. / I graduated from Penn. / I have a business degree. / But I never seem to do anything right / around here. / And you're, like, 50 years older than me / and you're deaf.",
+              "koLiteral": "제 말은, 완전요 / 저 펜실베이니아대 졸업했어요 / 경영학 학위도 있다고요 / 그런데 뭘 제대로 하는 게 없는 것 같아요 / 이 근처에서는(여기서는) / 게다가 벤은 저보다 한 50살 많고 / 귀도 안 들리시잖아요.",
               "vocab": [
                 {
                   "term": "business degree",
@@ -6046,8 +6046,8 @@
             {
               "id": 14,
               "speaker": "Ben",
-              "en": "I happen to think you do a lot of things right. / You do so much.",
-              "koLiteral": "제 생각엔 베키가 정말 많은 일을 잘하고 있어요 / 정말 많은 일을 하잖아요.",
+              "en": "I happen to think / you do a lot of things right. / You do so much.",
+              "koLiteral": "제 생각엔 / 베키가 많은 일을 제대로 잘하고 있어요 / 정말 많은 일을 하잖아요.",
               "vocab": []
             },
             {
@@ -6067,8 +6067,8 @@
             {
               "id": 17,
               "speaker": "Becky",
-              "en": "But she doesn't. / I mean / I bust my ass for her 14 hours a day, / and she never notices. / Oh, my God. / I hate girls who cry at work.",
-              "koLiteral": "하지만 줄스는 몰라요 / 하루 14시간씩 죽어라 일하는데 알아주지도 않잖아요 / 오 맙소사 / 직장에서 우는 여자애들 진짜 싫은데.",
+              "en": "But she doesn't. / I mean, I bust my ass for her / 14 hours a day, / and she never notices. / Oh, my God. / I hate girls / who cry at work.",
+              "koLiteral": "하지만 줄스는 몰라요 / 제 말은, 제가 그녀를 위해 죽어라 일하는데 / 하루 14시간씩 / 그런데 한 번도 알아주지 않아요 / 오, 맙소사 / 전 여자애들이 싫어요 / 직장에서 우는.",
               "vocab": [
                 {
                   "term": "bust one's ass",
@@ -6079,8 +6079,8 @@
             {
               "id": 18,
               "speaker": "Ben",
-              "en": "How about / if you, just as an experiment, try letting me help you. / A lot of your stress is gonna be lifted / once you're out from under this mountain of worry. / And maybe you should consider leaving here at a normal hour / once in a / while. / See your friends. / Have a little fun.",
-              "koLiteral": "그냥 실험 삼아 제가 도와주게 해보는 건 어때요? / 이 걱정 더미에서 벗어나면 스트레스가 확 줄 거예요 / 가끔은 제시간에 퇴근하는 것도 생각해 봐요 / 친구들도 만나고 좀 즐기면서요.",
+              "en": "How about if you, just as an experiment, / try letting me help you. / A lot of your stress is gonna be lifted / once you're out from under this mountain of worry. / And maybe you should consider / leaving here at a normal hour / once in a while. / See your friends. / Have a little fun.",
+              "koLiteral": "그냥 실험 삼아 해보는 건 어때요 / 제가 도와주게 해보는 걸요 / 당신 스트레스의 많은 부분이 덜어질 거예요 / 이 걱정 더미 아래에서 벗어나고 나면 / 그리고 아마 고려해 봐야 할 거예요 / 여기를 평범한 시간에 떠나는 걸 / 가끔은요 / 친구들도 만나고요 / 좀 즐거움도 가지세요.",
               "vocab": [
                 {
                   "term": "once in a while",
@@ -6098,15 +6098,15 @@
             {
               "id": 20,
               "speaker": "Becky",
-              "en": "I just don't want her to think that I can't do my job and I need an intern to help me.",
-              "koLiteral": "그저 제가 일을 못해서 인턴 도움이 필요하다고 줄스가 생각하길 원치 않을 뿐이에요.",
+              "en": "I just don't want her to think / that I can't do my job and / I need an intern to help me.",
+              "koLiteral": "전 그냥 줄스가 생각하길 원치 않아요 / 제가 제 일을 못한다고 / 그리고 저를 도와줄 인턴이 필요하다고요.",
               "vocab": []
             },
             {
               "id": 21,
               "speaker": "Ben",
-              "en": "Okay / you're not gonna wanna hear this, / but I heard women who sleep less than seven hours a night gain 38% more weight than women who sleep more than seven hours a night.",
-              "koLiteral": "좋아요, 듣기 싫겠지만 / 밤에 7시간 미만으로 자는 여성이 7시간 이상 자는 여성보다 살이 38% 더 찐대요.",
+              "en": "Okay, you're not gonna wanna hear this, / but I heard / women who sleep less than seven hours a night / gain 38% more weight / than women who sleep more than seven hours a night.",
+              "koLiteral": "좋아요, 듣기 싫겠지만 / 제가 들었는데 / 밤에 7시간 미만으로 자는 여성이 / 살이 38% 더 찐대요 / 밤에 7시간 이상 자는 여성보다.",
               "vocab": [
                 {
                   "term": "gain weight",
@@ -6117,8 +6117,8 @@
             {
               "id": 22,
               "speaker": "Becky",
-              "en": "What? / I leave here at 11:00. / I get back at 7:00. / I sleep, like, five hours a night / and now I'm gonna get fat?",
-              "koLiteral": "뭐라고요? / 11시에 퇴근해서 7시에 출근하는데 / 하루에 5시간 자는데 이제 살까지 찐다고요?",
+              "en": "What? / I leave here at 11:00. / I get back at 7:00. / I sleep, like, five hours a night, / and now I'm gonna get fat?",
+              "koLiteral": "뭐라고요? / 전 11시에 여기서 퇴근해요 / 7시에 다시 오고요 / 밤에 한 5시간 자는데 / 이제 살까지 찐다고요?",
               "vocab": []
             },
             {
@@ -6140,8 +6140,8 @@
             {
               "id": 24,
               "speaker": "Jules",
-              "en": "I cannot believe how well that sweater is doing. / I'm so happy.",
-              "koLiteral": "저 스웨터가 그렇게 잘 팔리다니 믿기지가 않아 / 너무 행복해.",
+              "en": "I cannot believe / how well that sweater is doing. / I'm so happy.",
+              "koLiteral": "믿기지가 않아 / 저 스웨터가 얼마나 잘 팔리는지 / 너무 행복해.",
               "vocab": []
             },
             {
@@ -6154,15 +6154,15 @@
             {
               "id": 26,
               "speaker": "Jules",
-              "en": "Oh, look at Chicago! / She put the same boots in her cart as the woman from Houston.",
-              "koLiteral": "오, 시카고 봐봐! / 휴스턴 여자랑 똑같은 부츠를 장바구니에 담았어.",
+              "en": "Oh, look at Chicago! / She put the same boots in her cart / as the woman from Houston.",
+              "koLiteral": "오, 시카고 봐봐! / 같은 부츠를 장바구니에 담았어 / 휴스턴 여자와.",
               "vocab": []
             },
             {
               "id": 27,
               "speaker": "Cameron",
               "en": "Okay, let's see what she does at checkout. / She's not buying them either.",
-              "koLiteral": "좋아, 결제 단계에서 어떻게 하는지 보자 / 얘도 안 사네.",
+              "koLiteral": "좋아, 결제 단계에서 어떻게 하는지 보자 / 얘도 그것들을 안 사네.",
               "vocab": [
                 {
                   "term": "checkout",
@@ -6215,8 +6215,8 @@
             {
               "id": 34,
               "speaker": "Ben",
-              "en": "Well / I enlisted Becky's help. / It seems the most expensive place you're advertising is actually bringing you the customers who are spending the least. / And the channels you're least investing in are adding enormous value in segment that currently appear to have low value, / but actually have the highest spending potential. / That's what I could tell so far.",
-              "koLiteral": "음, 베키의 도움을 좀 받았어요 / 보아하니 가장 비싸게 광고하는 곳이 실제로는 돈을 가장 적게 쓰는 고객들을 데려오고 있어요 / 반대로 투자를 가장 적게 하는 채널들이 / 현재는 가치가 낮아 보이지만 사실 소비 잠재력이 가장 높은 고객층에서 엄청난 가치를 더하고 있고요 / 지금까지 파악한 건 여기까지예요.",
+              "en": "Well, I enlisted Becky's help. / It seems / the most expensive place you're advertising / is actually bringing you the customers / who are spending the least. / And the channels you're least investing in / are adding enormous value / in segment that currently appear to have low value, / but actually have the highest spending potential. / That's what I could tell so far.",
+              "koLiteral": "음, 베키의 도움을 받았어요 / 보아하니 / 당신이 가장 비싸게 광고하는 곳이 / 실제로는 고객들을 데려오고 있어요 / 돈을 가장 적게 쓰는 / 그리고 당신이 가장 적게 투자하는 채널들이 / 엄청난 가치를 더하고 있어요 / 현재는 가치가 낮아 보이는 계층에서 / 하지만 실제로는 가장 높은 소비 잠재력을 가진 / 그게 지금까지 제가 파악한 거예요.",
               "vocab": [
                 {
                   "term": "enlist",
@@ -6235,8 +6235,8 @@
             {
               "id": 35,
               "speaker": "Jules",
-              "en": "Oh, Ben! / Can you, like, deal with that for me? / Maybe come up with a better plan? / I mean, / if you have the time?",
-              "koLiteral": "오, 벤! / 그거 저 대신 좀 처리해 주실 수 있어요? / 더 나은 계획을 세워주신다든지요 / 시간 되신다면요?",
+              "en": "Oh, Ben! / Can you, like, deal with that for me? / Maybe come up with a better plan? / I mean, if you have the time?",
+              "koLiteral": "오, 벤! / 그거 저 대신 좀 처리해 주실 수 있어요? / 더 나은 계획을 세워주신다든지요 / 제 말은, 시간 되신다면요?",
               "vocab": [
                 {
                   "term": "come up with",
@@ -6268,14 +6268,14 @@
             {
               "id": 39,
               "speaker": "Ben",
-              "en": "And, Jules, Becky was a huge help in this. / You know / she has a business degree from Penn?",
-              "koLiteral": "그리고 줄스, 베키가 이번에 정말 큰 도움이 됐어요 / 펜실베이니아대 경영학 학위가 있더군요?",
+              "en": "And, Jules, Becky was a huge help in this. / You know, she has a business degree from Penn?",
+              "koLiteral": "그리고 줄스, 베키가 이번에 정말 큰 도움이 됐어요 / 아시죠, 그녀가 펜실베이니아대 경영학 학위가 있다는 거?",
               "vocab": []
             },
             {
               "id": 40,
               "speaker": "Jules",
-              "en": "I know. / I mean / I forgot, / but I know. / I'll say something to her.",
+              "en": "I know. / I mean, I forgot, but I know. / I'll say something to her.",
               "koLiteral": "알아요 / 아니, 잊고 있었지만 알아요 / 베키한테 말 좀 해야겠네요.",
               "vocab": []
             },
@@ -6310,7 +6310,7 @@
               "id": 3,
               "speaker": "Davis",
               "en": "No. / My two weeks are up. / I'm movin' in with my cousin.",
-              "koLiteral": "아뇨 / 2주가 다 끝나서요 / 사촌네로 들어가려고요.",
+              "koLiteral": "아뇨 / 제 2주가 다 끝났어요 / 사촌네로 들어가려고요.",
               "vocab": [
                 {
                   "term": "be up",
@@ -6343,7 +6343,7 @@
               "id": 7,
               "speaker": "Davis",
               "en": "What? / I'll get there by 11:00, leave at 5:00. / It's cool. / I can handle it.",
-              "koLiteral": "왜요? / 11시에 도착하고 5시에 출발하면 되죠 / 괜찮아요, 할 수 있어요.",
+              "koLiteral": "왜요? / 11시까지 거기 도착하고, 5시에 출발하면 되죠 / 괜찮아요 / 제가 감당할 수 있어요.",
               "vocab": []
             },
             {
@@ -6364,7 +6364,7 @@
               "id": 10,
               "speaker": "Ben",
               "en": "Because I'm gonna save your ass, / and I'm gonna put you up for a few weeks. / Obviously.",
-              "koLiteral": "왜냐하면 내가 너를 구해주고 / 몇 주 동안 우리 집에서 재워줄 거니까 / 당연하게도.",
+              "koLiteral": "왜냐하면 내가 너를 구해줄 거고 / 몇 주 동안 너를 재워줄 거니까 / 당연하게도.",
               "vocab": [
                 {
                   "term": "put someone up",
@@ -6376,13 +6376,13 @@
               "id": 11,
               "speaker": "Davis",
               "en": "Ben, thank you. / Thank you, thank you, thank you!",
-              "koLiteral": "벤, 감사합니다 / 정말정말 감사합니다!",
+              "koLiteral": "벤, 감사합니다 / 감사합니다, 감사합니다, 감사합니다!",
               "vocab": []
             },
             {
               "id": 12,
               "speaker": "Ben",
-              "en": "Okay. / Okay. / Easy, fella.",
+              "en": "Okay. Okay. / Easy, fella.",
               "koLiteral": "그래, 그래 / 진정해, 친구.",
               "vocab": [
                 {
@@ -6414,7 +6414,7 @@
               "id": 15,
               "speaker": "Davis",
               "en": "Mmm, Whoa! / Is this your closet? / Busy man about town. / What's in all these drawers?",
-              "koLiteral": "음, 우와! 여기가 벤의 옷장인가요? / 바쁜 멋쟁이 신사시네요 / 이 서랍들엔 뭐가 들어 있어요?",
+              "koLiteral": "음, 우와! / 여기가 벤의 옷장인가요? / 바쁜 멋쟁이 신사시네요 / 이 서랍들엔 뭐가 들어 있어요?",
               "vocab": [
                 {
                   "term": "man about town",
@@ -6438,14 +6438,14 @@
               "id": 17,
               "speaker": "Davis",
               "en": "Okay, what's the deal with the handkerchief? / That one I just don't get at all.",
-              "koLiteral": "좋아요, 손수건은 대체 왜 갖고 다니는 거예요? / 그건 정말 이해가 안 돼요.",
+              "koLiteral": "좋아요, 손수건은 대체 뭐예요(왜 갖고 다니는 거예요)? / 그건 정말 전혀 이해가 안 돼요.",
               "vocab": []
             },
             {
               "id": 18,
               "speaker": "Ben",
-              "en": "Okay. / It's essential. / That your generation doesn't know that is criminal. / The best reason to carry a handkerchief is to lend it. / Hmm. / Ask Jason about this. / Women cry, Davis. / We carry it for them. / One of the last vestiges of the chivalrous gent.",
-              "koLiteral": "자, 이건 필수품이야 / 너희 세대가 그걸 모른다는 건 죄악이지 / 손수건을 들고 다니는 가장 큰 이유는 빌려주기 위해서야 / 제이슨한테 물어봐 / 여자들은 울거든, 데이비스 / 우린 그녀들을 위해 들고 다니는 거야 / 기사도 정신을 가진 신사의 마지막 흔적 중 하나지.",
+              "en": "Okay. It's essential. / That your generation doesn't know that / is criminal. / The best reason to carry a handkerchief / is to lend it. / Hmm. Ask Jason about this. / Women cry, Davis. / We carry it for them. / One of the last vestiges / of the chivalrous gent.",
+              "koLiteral": "자, 이건 필수품이야 / 너희 세대가 그걸 모른다는 건 / 죄악이지 / 손수건을 들고 다니는 가장 큰 이유는 / 그걸 빌려주기 위해서야 / 음, 제이슨한테 이거 물어봐 / 여자들은 울거든, 데이비스 / 우린 그녀들을 위해 그걸 들고 다녀 / 마지막 흔적 중 하나지 / 기사도 정신 신사의.",
               "vocab": [
                 {
                   "term": "vestige",
@@ -6468,7 +6468,7 @@
               "id": 20,
               "speaker": "Ben",
               "en": "I know you wanna hang. / But I have to get some sleep, kid. / I'm pooped.",
-              "koLiteral": "너 더 어울리고 싶은 거 알지만 / 나 좀 자야겠다, 얘야 / 기진맥진했어.",
+              "koLiteral": "너 더 어울리고 싶은 거 알아 / 하지만 나 잠 좀 자야겠다, 얘야 / 기진맥진했어.",
               "vocab": [
                 {
                   "term": "pooped",
@@ -6479,8 +6479,8 @@
             {
               "id": 21,
               "speaker": "Davis",
-              "en": "Good night, Ben. / Thanks again. / Will you wake me in the morning, or is that too much to ask? / My parents always...",
-              "koLiteral": "안녕히 주무세요, 벤 / 다시 한번 감사해요 / 아침에 저 좀 깨워주실 수 있어요, 아니면 너무 무리한 부탁인가요? / 부모님이 늘...",
+              "en": "Good night, Ben. / Thanks again. / Will you wake me in the morning, / or is that too much to ask? / My parents always...",
+              "koLiteral": "안녕히 주무세요, 벤 / 다시 한번 감사해요 / 아침에 저 좀 깨워주실 수 있어요 / 아니면 너무 무리한 부탁인가요? / 부모님이 늘...",
               "vocab": []
             },
             {
@@ -6567,8 +6567,8 @@
             {
               "id": 6,
               "speaker": "Jules",
-              "en": "Oh, boy. / Okay, / so this really big CEO named Townsend, the one everyone said would never be interested in us / because we weren't big enough for him?",
-              "koLiteral": "오, 세상에 / 자, 타운젠드라는 아주 거물 CEO 있잖아 / 다들 우리 회사가 너무 작아서 그 사람이 절대 관심 안 가질 거라고 했던 사람?",
+              "en": "Oh, boy. / Okay, so this really big CEO named Townsend, / the one everyone said / would never be interested in us / because we weren't big enough for him?",
+              "koLiteral": "오, 세상에 / 자, 타운젠드라는 아주 거물 CEO 있잖아 / 다들 말했던 그 사람 / 우리한테 절대 관심 없을 거라고 / 우리가 그 사람한텐 충분히 크지 않아서?",
               "vocab": []
             },
             {
@@ -6588,8 +6588,8 @@
             {
               "id": 9,
               "speaker": "Jules",
-              "en": "Well, we just found out he's beyond interested.",
-              "koLiteral": "방금 알았는데 관심이 넘친대.",
+              "en": "Well, we just found out / he's beyond interested.",
+              "koLiteral": "음, 방금 알았는데 / 관심이 넘친대(관심 그 이상이래).",
               "vocab": [
                 {
                   "term": "beyond ~",
@@ -6607,8 +6607,8 @@
             {
               "id": 11,
               "speaker": "Jules",
-              "en": "Yeah. / Maybe. / Everyone's flipping out about it, / but you know I'm still on the fence at best. / Anyway, the only thing is / I have to go to San Francisco to meet him. / He can't come here.",
-              "koLiteral": "응, 그럴지도 / 다들 난리 났는데 나는 잘해봐야 아직 반반이야 / 어쨌든 문제는 그를 만나러 샌프란시스코에 가야 해 / 그가 여기 올 수 없대.",
+              "en": "Yeah. Maybe. / Everyone's flipping out about it, / but you know I'm still on the fence at best. / Anyway, the only thing is, / I have to go to San Francisco to meet him. / He can't come here.",
+              "koLiteral": "응, 그럴지도 / 다들 난리 났는데 / 알다시피 나는 잘해봐야 아직 망설이는(반반인) 중이야 / 어쨌든 유일한 문제는 / 그를 만나러 샌프란시스코에 가야 한다는 거야 / 그가 여기 올 수 없대.",
               "vocab": [
                 {
                   "term": "flip out",
@@ -6637,8 +6637,8 @@
             {
               "id": 14,
               "speaker": "Matt",
-              "en": "Oh / that sounds awesome. / Um... / Oh. / Thursday I can't. / Paige is snack leader at school / and I'm supposed to be in the class with her. / It's kind of a big deal.",
-              "koLiteral": "오, 정말 좋겠다 / 음... 오, 목요일엔 안 돼 / 페이지가 학교에서 간식 당번이라 내가 교실에 같이 가야 해 / 꽤 중요한 일이거든.",
+              "en": "Oh, that sounds awesome. / Um... Oh. Thursday I can't. / Paige is snack leader at school / and I'm supposed to be in the class with her. / It's kind of a big deal.",
+              "koLiteral": "오, 정말 좋겠다 / 음... 오, 목요일엔 안 돼 / 페이지가 학교에서 간식 당번이라 / 내가 교실에 그녀랑 같이 있어야 해 / 꽤 중요한 일이거든.",
               "vocab": [
                 {
                   "term": "be supposed to ~",
@@ -6656,8 +6656,8 @@
             {
               "id": 16,
               "speaker": "Paige",
-              "en": "Yeah / it's a really big deal. / No / I know, sweetie. / I'm sorry. / I forgot.",
-              "koLiteral": "응, 진짜 중요한 일이야 / 아니, 알아 아가, 미안해 깜빡했어.",
+              "en": "Yeah, it's a really big deal. / No, I know, sweetie. / I'm sorry. I forgot.",
+              "koLiteral": "응, 진짜 중요한 일이야 / 아니, 알아 아가 / 미안해, 깜빡했어.",
               "vocab": []
             },
             {
@@ -6684,8 +6684,8 @@
             {
               "id": 20,
               "speaker": "Ben",
-              "en": "Uh, not really. / Not one that takes me to San Francisco. / If you want the company / I'd love to go.",
-              "koLiteral": "어, 딱히 없어요 / 샌프란시스코에 갈 만한 일은요 / 말동무가 필요하시면 기꺼이 갈게요.",
+              "en": "Uh, not really. / Not one that takes me to San Francisco. / If you want the company, / I'd love to go.",
+              "koLiteral": "어, 딱히 없어요 / 저를 샌프란시스코에 데려다줄 만한 일은요 / 동행(말동무)을 원하시면 / 기꺼이 갈게요.",
               "vocab": [
                 {
                   "term": "company",
@@ -6725,7 +6725,7 @@
               "id": 25,
               "speaker": "Paige",
               "en": "Today, my dad's gonna be Ariel. / It's his turn.",
-              "koLiteral": "오늘은 아빠가 인어공주 에리얼 할 거예요 / 아빠 차례거든요.",
+              "koLiteral": "오늘은 아빠가 에리얼 할 거예요 / 아빠 차례거든요.",
               "vocab": []
             },
             {
@@ -6745,8 +6745,8 @@
             {
               "id": 28,
               "speaker": "Matt",
-              "en": "You guys think finding a CEO is a big deal? / Here, the big negotiation is who gets to be Ariel / when we're playing Little Mermaid. / And for the record / it's never been my turn. / Mmm-mmm. / So this is huge for me. / I'm excited. / I get to comb my hair with a fork... play with gadgets and gizmos aplenty.",
-              "koLiteral": "CEO 찾는 게 큰일이라고 생각하죠? / 여기선 인어공주 놀이할 때 누가 에리얼을 하느냐가 큰 협상이에요 / 참고로 제 차례였던 적이 단 한 번도 없었거든요 / 그래서 이건 저한테 엄청 큰일이에요 / 신나요 / 포크로 머리도 빗고... 수많은 신기한 물건들을 갖고 놀 수 있거든요.",
+              "en": "You guys think / finding a CEO is a big deal? / Here, the big negotiation is / who gets to be Ariel / when we're playing Little Mermaid. / And for the record, / it's never been my turn. / Mmm-mmm. / So this is huge for me. / I'm excited. / I get to comb my hair with a fork... / play with gadgets and gizmos aplenty.",
+              "koLiteral": "당신들은 생각하죠 / CEO 찾는 게 큰일이라고? / 여기선 큰 협상 거리가 / 누가 에리얼을 하게 되느냐예요 / 우리가 인어공주 놀이를 할 때 / 그리고 참고로 / 제 차례였던 적이 단 한 번도 없어요 / 음-음 / 그래서 이건 저한테 엄청 큰일이에요 / 신나요 / 포크로 내 머리를 빗을 수 있고... / 수많은 신기한 물건들을 갖고 놀 수 있거든요.",
               "vocab": [
                 {
                   "term": "for the record",
@@ -6779,8 +6779,8 @@
             {
               "id": 2,
               "speaker": "Jules",
-              "en": "This is Jules. / So, guys, how long till we get it fixed? / I mean, / if you can't zoom in / you probably won't buy.",
-              "koLiteral": "줄스예요 / 다들 고치는 데 얼마나 걸릴까요? / 확대(줌인)해서 못 보면 아마 안 살 거라고요.",
+              "en": "This is Jules. / So, guys, how long till we get it fixed? / I mean, if you can't zoom in, / you probably won't buy.",
+              "koLiteral": "줄스예요 / 다들 고치는 데 얼마나 걸릴까요? / 제 말은, 확대(줌인)해서 못 보면 / 아마 안 살 거라고요.",
               "vocab": [
                 {
                   "term": "zoom in",
@@ -6792,7 +6792,7 @@
               "id": 3,
               "speaker": "Cameron",
               "en": "Yeah, the first couple hours are already down 23%.",
-              "koLiteral": "네, 처음 몇 시간 동안 벌써 매출이 23% 떨어졌어요.",
+              "koLiteral": "네, 처음 몇 시간은 벌써 23% 떨어졌어요.",
               "vocab": []
             },
             {
@@ -6805,8 +6805,8 @@
             {
               "id": 5,
               "speaker": "Jules",
-              "en": "Okay. / Uh / I will be there in, like...",
-              "koLiteral": "알겠어요 / 어, 곧 갈게요...",
+              "en": "Okay. / Uh, I will be there in, like...",
+              "koLiteral": "알겠어요 / 어, 제가 거기 갈게요, 한...",
               "vocab": []
             },
             {
@@ -6839,7 +6839,7 @@
               "id": 9,
               "speaker": "Jules",
               "en": "Ben, do you have the info on Friends Shopping Together?",
-              "koLiteral": "벤, '함께 쇼핑하는 친구들' 기획안 정보 갖고 계세요?",
+              "koLiteral": "벤, '함께 쇼핑하는 친구들'에 대한 정보 갖고 계세요?",
               "vocab": []
             },
             {
@@ -6866,8 +6866,8 @@
             {
               "id": 13,
               "speaker": "Jules",
-              "en": "Oh, Mom, hi. / Um / I just found out that the zoom link, the button that you click on to zoom in on a photo, isn't working.",
-              "koLiteral": "오, 엄마, 안녕하세요 / 방금 알았는데 줌 링크, 사진 확대하려고 클릭하는 버튼이 작동 안 한대요.",
+              "en": "Oh, Mom, hi. / Um, I just found out / that the zoom link, / the button that you click on to zoom in on a photo, / isn't working.",
+              "koLiteral": "오, 엄마, 안녕하세요 / 음, 방금 알았는데 / 줌 링크가 / 사진을 확대하려고 클릭하는 그 버튼이 / 작동 안 한대요.",
               "vocab": []
             },
             {
@@ -6880,8 +6880,8 @@
             {
               "id": 15,
               "speaker": "Jules",
-              "en": "Well, actually / it is. / It's what people use to get a closer look at what... / Everybody zooms in.",
-              "koLiteral": "아니요, 사실 큰일이에요 / 사람들이 옷을 더 가까이 보려고 쓰는 거거든요 / 다들 줌인해서 봐요.",
+              "en": "Well, actually, it is. / It's what people use / to get a closer look at what... / Everybody zooms in.",
+              "koLiteral": "음, 사실 큰일이에요 / 그건 사람들이 사용하는 거예요 / 무언가를 더 가까이 보려고... / 다들 확대해서 봐요.",
               "vocab": [
                 {
                   "term": "get a closer look",
@@ -6892,15 +6892,15 @@
             {
               "id": 16,
               "speaker": "Jules's Mom",
-              "en": "I guess I don't go to your website enough to know that. / Mmm. / Typing and ringing.",
-              "koLiteral": "내가 네 웹사이트에 자주 안 들어가서 그걸 모르나 보네 / 음, 타자 소리랑 벨 소리가 들리네.",
+              "en": "I guess I don't go to your website enough / to know that. / Mmm. Typing and ringing.",
+              "koLiteral": "내가 네 웹사이트에 충분히 안 들어가나 보네 / 그걸 알 만큼 / 음, 타자 치는 소리와 벨 소리네.",
               "vocab": []
             },
             {
               "id": 17,
               "speaker": "Jules",
-              "en": "Yeah, sorry. / Oh / it's the warehouse. / Mom / I'm sorry. / Can I call you back?",
-              "koLiteral": "네, 죄송해요 / 오, 창고에서 전화 왔어요 / 엄마 죄송한데 나중에 다시 전화드려도 될까요?",
+              "en": "Yeah, sorry. / Oh, it's the warehouse. / Mom, I'm sorry. / Can I call you back?",
+              "koLiteral": "네, 죄송해요 / 오, 창고예요(창고에서 왔어요) / 엄마, 죄송해요 / 제가 다시 전화드려도 될까요?",
               "vocab": []
             },
             {
@@ -6941,15 +6941,15 @@
             {
               "id": 23,
               "speaker": "Alonzo",
-              "en": "Hi, Jules. / Hey. / Not good news.",
-              "koLiteral": "안녕하세요, 줄스 / 좋지 않은 소식이에요.",
+              "en": "Hi, Jules. / Hey. Not good news.",
+              "koLiteral": "안녕하세요, 줄스 / 어, 좋지 않은 소식이에요.",
               "vocab": []
             },
             {
               "id": 24,
               "speaker": "Jules",
-              "en": "What? Okay. Lay it on me.",
-              "koLiteral": "뭔데요? 좋아요, 말해봐요.",
+              "en": "What? / Okay. Lay it on me.",
+              "koLiteral": "뭔데요? / 좋아요, 말해봐요.",
               "vocab": [
                 {
                   "term": "lay it on me",
@@ -6960,8 +6960,8 @@
             {
               "id": 25,
               "speaker": "Alonzo",
-              "en": "In a routine check by the sanitation department, they found one bedbug.",
-              "koLiteral": "위생국 정기 점검에서 빈대 한 마리가 발견됐어요.",
+              "en": "In a routine check by the sanitation department, / they found one bedbug.",
+              "koLiteral": "위생국의 정기 점검에서 / 빈대 한 마리가 발견됐어요.",
               "vocab": [
                 {
                   "term": "routine check",
@@ -6987,8 +6987,8 @@
             {
               "id": 27,
               "speaker": "Alonzo",
-              "en": "Unfortunately, yes. / We sent out 4,800 boxes yesterday. / We have to get them all back, shut down the warehouse... spray for bedbugs, then we can start shipping again.",
-              "koLiteral": "안타깝게도 맞아요 / 어제 4,800박스를 발송했는데 / 전부 회수해서 창고를 폐쇄하고 / 방역한 뒤에야 다시 배송을 시작할 수 있어요.",
+              "en": "Unfortunately, yes. / We sent out 4,800 boxes yesterday. / We have to get them all back, / shut down the warehouse... / spray for bedbugs, / then we can start shipping again.",
+              "koLiteral": "안타깝게도 맞아요 / 어제 4,800박스를 발송했어요 / 그걸 전부 회수해야 하고 / 창고를 폐쇄하고... / 빈대 방역을 한 다음 / 그제야 다시 배송을 시작할 수 있어요.",
               "vocab": [
                 {
                   "term": "shut down",
@@ -7025,14 +7025,14 @@
               "id": 31,
               "speaker": "Jules",
               "en": "No! No. No, no, no...",
-              "koLiteral": "안 돼! 안 돼, 안 돼...",
+              "koLiteral": "안 돼! 안 돼, 안 돼, 안 돼, 안 돼...",
               "vocab": []
             },
             {
               "id": 32,
               "speaker": "Jules",
-              "en": "Hey, guys. / Thanks for coming. / I know the zoom is broken, / and I don't mean to pull anyone off of that, / but I need a favor. / I accidentally sent an e-mail to the wrong person, / and she's at work right now. / And I know she doesn't check her personal e-mail / until she gets home at 5:30. / So I have / until then to figure out how to delete it. / Because / if this person sees this e-mail / it'll be horrible. / And on top of that / she has a minor heart condition. / I think this could possibly be not good for that. / So I am counting on your good graces and brilliance to figure out a way to save my ass.",
-              "koLiteral": "얘들아, 와줘서 고마워 / 줌 기능 고장 난 거 알고 그 일에서 빼오려는 건 아닌데 / 부탁이 하나 있어 / 실수로 이메일을 잘못된 사람한테 보냈는데 지금 그분이 직장 계셔 / 5시 30분에 퇴근하기 전까진 개인 이메일을 안 확인하시거든 / 그때까지 이걸 지울 방법을 찾아야 해 / 만약 그분이 이걸 보게 되면 끔찍할 거야 / 게다가 가벼운 심장 질환도 있으셔 / 그게 안 좋을 수도 있다고 생각해 / 그러니까 너희의 호의와 천재성에 기대서 날 좀 구해줘.",
+              "en": "Hey, guys. Thanks for coming. / I know the zoom is broken, / and I don't mean to pull anyone off of that, / but I need a favor. / I accidentally sent an e-mail / to the wrong person, / and she's at work right now. / And I know she doesn't check her personal e-mail / until she gets home at 5:30. / So I have until then / to figure out how to delete it. / Because if this person sees this e-mail, / it'll be horrible. / And on top of that, / she has a minor heart condition. / I think / this could possibly be not good for that. / So I am counting on / your good graces and brilliance / to figure out a way to save my ass.",
+              "koLiteral": "얘들아, 와줘서 고마워 / 줌 기능 고장 난 거 알아 / 그리고 그 일에서 누군가를 빼오려는 건 아니야 / 하지만 부탁이 하나 있어 / 실수로 이메일을 보냈어 / 잘못된 사람한테 / 그리고 지금 그분이 직장에 계셔 / 그리고 알거든, 그분이 개인 이메일을 확인 안 한다는 걸 / 5시 30분에 집에 돌아올 때까지는 / 그래서 그때까지 시간이 있어 / 이걸 지울 방법을 알아낼 / 왜냐하면 만약 이분이 이 이메일을 본다면 / 끔찍할 거거든 / 그리고 게다가 / 가벼운 심장 질환도 있으셔 / 내 생각엔 / 이게 어쩌면 거기에 안 좋을 수도 있어 / 그래서 난 기대고 있어 / 너희의 호의와 천재성에 / 나를 구할 방법을 알아내기 위해.",
               "vocab": [
                 {
                   "term": "on top of that",
@@ -7051,8 +7051,8 @@
             {
               "id": 33,
               "speaker": "Tech Guy",
-              "en": "Truthfully, Jules / it's pretty impossible to hack into a server. / And you don't know her password?",
-              "koLiteral": "솔직히 줄스, 서버를 해킹하는 건 거의 불가능해요 / 그분 비밀번호도 모르세요?",
+              "en": "Truthfully, Jules, / it's pretty impossible to hack into a server. / And you don't know her password?",
+              "koLiteral": "솔직히 줄스 / 서버를 해킹하는 건 거의 불가능해요 / 그리고 그분 비밀번호를 모르세요?",
               "vocab": []
             },
             {
@@ -7078,15 +7078,15 @@
             {
               "id": 2,
               "speaker": "Jules",
-              "en": "What? Tell me. I'm dying.",
-              "koLiteral": "뭔데요? 말해봐요, 미치겠어요.",
+              "en": "What? Tell me. / I'm dying.",
+              "koLiteral": "뭔데요? 말해봐요 / 미치겠어요.",
               "vocab": []
             },
             {
               "id": 3,
               "speaker": "Ben",
-              "en": "Me / and the boys take off / we break into your mom's house, / and we steal her computer.",
-              "koLiteral": "저랑 애들이 출발해서 / 어머니 댁에 몰래 들어가 / 컴퓨터를 훔쳐오는 거예요.",
+              "en": "Me and the boys take off, / we break into your mom's house, / and we steal her computer.",
+              "koLiteral": "저랑 애들이 출발해서 / 어머니 댁에 몰래 들어가 / 그녀의 컴퓨터를 훔쳐오는 거예요.",
               "vocab": [
                 {
                   "term": "take off",
@@ -7161,7 +7161,7 @@
             {
               "id": 9,
               "speaker": "Ben",
-              "en": "Oh, relax, fellas. / This is gonna be a piece of cake. / The key is under a flowerpot. / We go in / we delete / we disappear.",
+              "en": "Oh, relax, fellas. / This is gonna be a piece of cake. / The key is under a flowerpot. / We go in, we delete, we disappear.",
               "koLiteral": "오, 긴장 풀어 애들아 / 이건 식은 죽 먹기일 거야 / 열쇠는 화분 밑에 있어 / 들어가서, 지우고, 사라지는 거야.",
               "vocab": [
                 {
@@ -7187,15 +7187,15 @@
             {
               "id": 12,
               "speaker": "Jason",
-              "en": "What if there's, like, a password on the e-mail? Hmm?",
-              "koLiteral": "이메일에 비밀번호가 걸려 있으면 어떡해요? 응?",
+              "en": "What if there's, like, a password on the e-mail? / Hmm?",
+              "koLiteral": "이메일에 비밀번호 같은 게 걸려 있으면 어떡해요? / 응?",
               "vocab": []
             },
             {
               "id": 13,
               "speaker": "Ben",
               "en": "Then we take the computer. / Jules said she'd buy her a new one, / so it's a win-win.",
-              "koLiteral": "그럼 컴퓨터를 통째로 들고 나오지 / 줄스가 새 걸로 사준다고 했으니 서로 좋은(윈윈인) 거야.",
+              "koLiteral": "그럼 컴퓨터를 들고 나오지 / 줄스가 새 걸로 사준다고 했어 / 그러니 서로 좋은(윈윈인) 거야.",
               "vocab": [
                 {
                   "term": "win-win",
@@ -7256,7 +7256,7 @@
               "id": 21,
               "speaker": "Lewis",
               "en": "You are Ben Affleck's brother.",
-              "koLiteral": "넌 벤 애플렉 동생(케이시 애플렉)이야.",
+              "koLiteral": "넌 벤 애플렉 동생이야.",
               "vocab": []
             },
             {
@@ -7295,8 +7295,8 @@
             {
               "id": 26,
               "speaker": "Ben",
-              "en": "You're behind the wheel. / Park on the street. / Keep the engine running, your eyes open. / Damon, Affleck's Brother / you're with me.",
-              "koLiteral": "넌 운전대를 잡아 / 길가에 주차하고 / 시동 켜 둔 채로 망 잘 봐 / 데이먼, 애플렉 동생, 나 따라와.",
+              "en": "You're behind the wheel. / Park on the street. / Keep the engine running, your eyes open. / Damon, Affleck's Brother, you're with me.",
+              "koLiteral": "넌 운전대를 잡아 / 길가에 주차하고 / 시동 켜 두고, 눈 크게 뜨고 있어 / 데이먼, 애플렉 동생, 나 따라와.",
               "vocab": [
                 {
                   "term": "behind the wheel",
@@ -7348,8 +7348,8 @@
             {
               "id": 5,
               "speaker": "Lewis",
-              "en": "Well, if we don't know the code, this is gonna turn into an alarm in 60 seconds.",
-              "koLiteral": "음, 비밀번호 모르면 60초 뒤에 경보음으로 바뀔 거예요.",
+              "en": "Well, if we don't know the code, / this is gonna turn into an alarm in 60 seconds.",
+              "koLiteral": "음, 만약 우리가 비밀번호를 모르면 / 이건 60초 뒤에 경보음으로 바뀔 거예요.",
               "vocab": []
             },
             {
@@ -7368,7 +7368,7 @@
               "id": 7,
               "speaker": "Davis",
               "en": "This is so not good. / What are we supposed to do, Ben? / What are we supposed...",
-              "koLiteral": "이거 진짜 안 좋네요 / 우리 어떡해요, 벤? 어떡해야...",
+              "koLiteral": "이거 진짜 안 좋네요 / 우리 어떡해야 해요, 벤? / 어떡해야...",
               "vocab": []
             },
             {
@@ -7388,7 +7388,7 @@
             {
               "id": 10,
               "speaker": "Ben",
-              "en": "Go look for the computer. / Right now. / Go! / Go! / Go! / No! / Separately! / Separate...",
+              "en": "Go look for the computer. / Right now. / Go! Go! Go! / No! Separately! Separate...",
               "koLiteral": "컴퓨터 찾으러 가 / 지금 당장 / 가! 가! 가! / 아니, 따로따로! 흩어져서...",
               "vocab": []
             },
@@ -7402,8 +7402,8 @@
             {
               "id": 12,
               "speaker": "Ben",
-              "en": "Becky. / Don't screw around. / Put Jules on. / It's an emergency.",
-              "koLiteral": "베키, 장난치지 말고 줄스 바꿔줘 / 비상사태야.",
+              "en": "Becky. Don't screw around. / Put Jules on. / It's an emergency.",
+              "koLiteral": "베키, 장난치지 마 / 줄스 바꿔줘 / 비상사태야.",
               "vocab": [
                 {
                   "term": "screw around",
@@ -7422,7 +7422,7 @@
               "id": 14,
               "speaker": "Ben",
               "en": "Interrupt her.",
-              "koLiteral": "중간에 끼어들어서라도 바꿔.",
+              "koLiteral": "말을 끊어(끼어들어).",
               "vocab": []
             },
             {
@@ -7449,8 +7449,8 @@
             {
               "id": 18,
               "speaker": "Ben",
-              "en": "Yes / she does. / I'm in her kitchen. / It's about to go off. / What's her code?",
-              "koLiteral": "있어요 / 지금 부엌에 있는데 곧 울리려고 해요 / 비밀번호가 뭐예요?",
+              "en": "Yes, she does. / I'm in her kitchen. / It's about to go off. / What's her code?",
+              "koLiteral": "있어요 / 지금 부엌에 있어요 / 곧 울리려고 해요 / 비밀번호가 뭐예요?",
               "vocab": [
                 {
                   "term": "go off",
@@ -7461,8 +7461,8 @@
             {
               "id": 19,
               "speaker": "Jules",
-              "en": "I have no idea. / Ben, listen to me. / I know this woman. / That is a fake alarm that she bought off of some infomercial or something, okay? / It's not real. / It's not connected. / It's just to scare off burglars.",
-              "koLiteral": "전혀 몰라요 / 벤, 제 말 들어요 / 제가 그 여자를 잘 아는데요 / 그거 홈쇼핑 같은 데서 산 가짜 경보기예요 / 진짜 아니에요, 연결도 안 돼 있어요 / 도둑 겁주려는 거예요.",
+              "en": "I have no idea. / Ben, listen to me. / I know this woman. / That is a fake alarm / that she bought off of some infomercial or something, okay? / It's not real. / It's not connected. / It's just to scare off burglars.",
+              "koLiteral": "전혀 몰라요 / 벤, 제 말 들어요 / 저 이 여자를 알아요 / 그건 가짜 경보기예요 / 그녀가 홈쇼핑 광고 같은 데서 산, 알겠죠? / 진짜 아니에요 / 연결도 안 돼 있어요 / 그냥 도둑들을 겁주려는 거예요.",
               "vocab": [
                 {
                   "term": "infomercial",
@@ -7496,7 +7496,7 @@
               "id": 22,
               "speaker": "Jules",
               "en": "Listen, my parents would never pay for an alarm, okay? / They're the cheapest people in America.",
-              "koLiteral": "들어봐요, 저희 부모님은 경보기에 절대 돈 안 쓰실 분들이에요 / 미국에서 제일 구두쇠들이라고요.",
+              "koLiteral": "들어봐요, 저희 부모님은 경보기에 절대 돈 안 쓰실 거예요, 알았죠? / 미국에서 제일 구두쇠들이라고요.",
               "vocab": [
                 {
                   "term": "cheap",
@@ -7507,7 +7507,7 @@
             {
               "id": 23,
               "speaker": "Ben",
-              "en": "Okay, well / it hasn't turned into an alarm yet. / It's still beeping.",
+              "en": "Okay, well, it hasn't turned into an alarm yet. / It's still beeping.",
               "koLiteral": "알았어, 아직 경보음으로 바뀌진 않았어 / 여전히 삐삐거리고 있어.",
               "vocab": []
             },
@@ -7550,7 +7550,7 @@
               "id": 29,
               "speaker": "Ben",
               "en": "We found two. / Which one is hers? / The white one or the silver one?",
-              "koLiteral": "두 개를 찾았어요 / 어느 게 어머니 거예요? 흰색이에요, 은색이에요?",
+              "koLiteral": "두 개를 찾았어요 / 어느 게 어머니 거예요? / 흰색이에요, 은색이에요?",
               "vocab": []
             },
             {
@@ -7577,8 +7577,8 @@
             {
               "id": 33,
               "speaker": "Becky",
-              "en": "It's white. / I got it fixed for her / once. / I am positive.",
-              "koLiteral": "흰색이에요 / 제가 예전에 수리 맡겨드렸거든요 / 확실해요.",
+              "en": "It's white. / I got it fixed for her once. / I am positive.",
+              "koLiteral": "흰색이에요 / 제가 예전에 그녀를 위해 수리 맡겼거든요 / 확실해요.",
               "vocab": [
                 {
                   "term": "positive",
@@ -7611,7 +7611,7 @@
               "id": 37,
               "speaker": "Davis",
               "en": "I knew there was no such thing as a fake alarm! / We're gonna get arrested! / I knew it! / That's it! / We're done! / Our fingerprints are all over this place!",
-              "koLiteral": "가짜 경보기 같은 건 없을 줄 알았어! / 우리 체포될 거야! / 그럴 줄 알았다고! 이제 끝장났어! / 우리 지문이 온 집안에 다 묻었다고!",
+              "koLiteral": "가짜 경보기 같은 건 없을 줄 알았어! / 우리 체포될 거야! / 그럴 줄 알았다고! / 끝장났어! / 우린 끝이야! / 우리 지문이 여기 온통 다 묻어 있다고!",
               "vocab": [
                 {
                   "term": "get arrested",
@@ -7652,8 +7652,8 @@
             {
               "id": 41,
               "speaker": "Lewis",
-              "en": "Here, let me. / Found it! / \"Why is my mother always such a raging bitch?\" Subject, \"She's a terrorist.\"",
-              "koLiteral": "이리 줘봐 / 찾았다! / '왜 우리 엄마는 맨날 저렇게 미친년처럼 화를 낼까?' / 제목: '그녀는 테러리스트야.'",
+              "en": "Here, let me. / Found it! / \"Why is my mother always such a raging bitch?\" / Subject, \"She's a terrorist.\"",
+              "koLiteral": "이리 줘봐 / 찾았다! / '왜 우리 엄마는 맨날 저렇게 미친년처럼 화를 낼까?' / 제목, '그녀는 테러리스트야.'",
               "vocab": [
                 {
                   "term": "raging",
@@ -7714,7 +7714,7 @@
               "id": 49,
               "speaker": "Davis",
               "en": "Right side facing the bed! / Oh, my God! / My life is over! / I'm gonna be a felon / and I have not committed a crime!",
-              "koLiteral": "침대를 바라봤을 때 오른쪽! / 오 맙소사, 내 인생 끝났어! / 죄도 안 짓고 중범죄자가 되게 생겼네!",
+              "koLiteral": "침대를 바라봤을 때 오른쪽! / 오, 맙소사! / 내 인생 끝났어! / 난 중범죄자가 될 거야 / 죄도 안 지었는데!",
               "vocab": [
                 {
                   "term": "felon",
@@ -7730,7 +7730,7 @@
               "id": 50,
               "speaker": "Ben",
               "en": "Davis, pull it together. / Can't you hear how far away that is? / We've got at least 30 seconds / until they're here.",
-              "koLiteral": "데이비스, 정신 차려 / 얼마나 멀리 있는지 안 들리니? / 여기 오려면 적어도 30초는 남았어.",
+              "koLiteral": "데이비스, 정신 차려 / 그게 얼마나 멀리 있는지 안 들리니? / 우린 적어도 30초는 있어 / 그들이 여기 올 때까지.",
               "vocab": [
                 {
                   "term": "pull it together",
@@ -7742,7 +7742,7 @@
               "id": 51,
               "speaker": "Davis",
               "en": "How am I gonna explain this to my parents? / Oh, my God. / My lisp is back!",
-              "koLiteral": "부모님께 이걸 어떻게 설명해요? / 오 맙소사, 혀 짧은 소리까지 다시 나와!",
+              "koLiteral": "부모님께 이걸 어떻게 설명해요? / 오, 맙소사 / 혀 짧은 소리가 다시 나와요!",
               "vocab": [
                 {
                   "term": "lisp",
@@ -7774,7 +7774,7 @@
             {
               "id": 55,
               "speaker": "Ben",
-              "en": "Open the door! / Jason! / Open the door!",
+              "en": "Open the door! / Jason! Open the door!",
               "koLiteral": "문 열어! / 제이슨! 문 열라고!",
               "vocab": []
             },
@@ -7796,7 +7796,7 @@
               "id": 58,
               "speaker": "Davis",
               "en": "Hold on! I'm not in! I'm not in! I'm not in! I'm in.",
-              "koLiteral": "잠깐만! 아직 안 탔어! 아직 안 탔다고! 탔다!",
+              "koLiteral": "잠깐만! 아직 안 탔어! 아직 안 탔어! 아직 안 탔다고! 탔다.",
               "vocab": []
             }
           ]
@@ -7823,7 +7823,7 @@
               "id": 3,
               "speaker": "Ben",
               "en": "I didn't, actually. / I'm sure my blood pressure was through the roof. / But it was worth it. / Good times!",
-              "koLiteral": "사실 몰랐어 / 혈압이 천장을 뚫었을 게 분명하지만 / 그럴 가치가 있었지 / 즐거운 시간이었어!",
+              "koLiteral": "사실 몰랐어 / 내 혈압이 천장을 뚫었을 게 분명해 / 하지만 그럴 가치가 있었지 / 즐거운 시간이었어!",
               "vocab": [
                 {
                   "term": "through the roof",
@@ -7834,8 +7834,8 @@
             {
               "id": 4,
               "speaker": "Jules",
-              "en": "Guys / I can't. / I literally can't thank you enough for what you just did. / It was... / So above and beyond and brave and loyal / I am indebted to you forever.",
-              "koLiteral": "얘들아, 정말... / 방금 해준 일에 대해 말로 다 고맙다고 못 하겠어 / 정말 기대 이상이었고 용감하고 충직했어 / 평생 빚진 기분이야.",
+              "en": "Guys, I can't. / I literally can't thank you enough / for what you just did. / It was... So above and beyond and brave and loyal, / I am indebted to you forever.",
+              "koLiteral": "얘들아, 정말... / 난 문자 그대로 충분히 감사할 수가 없어 / 너희가 방금 한 일에 대해 / 그건... 정말 기대 이상이고 용감하고 충직했어 / 난 너희한테 평생 빚졌어.",
               "vocab": [
                 {
                   "term": "above and beyond",
@@ -7857,8 +7857,8 @@
             {
               "id": 6,
               "speaker": "Davis",
-              "en": "Well / you're very welcome. / You know. / Takes a team, / but it's done. / All taken care of.",
-              "koLiteral": "음, 천만에요 / 팀워크가 필요했지만 해냈죠 / 다 깔끔하게 처리됐어요.",
+              "en": "Well, you're very welcome. / You know. Takes a team, but it's done. / All taken care of.",
+              "koLiteral": "음, 천만에요 / 팀워크가 필요하지만 해냈죠 / 다 깔끔하게 처리됐어요.",
               "vocab": [
                 {
                   "term": "take care of",
@@ -7898,21 +7898,21 @@
               "id": 11,
               "speaker": "Davis",
               "en": "But could I just get a half this time? / I'll take his half.",
-              "koLiteral": "이번엔 반 잔만 주실 수 있나요? / 제가 쟤 남은 반 잔 마실게요.",
+              "koLiteral": "이번엔 반 잔만 주실 수 있나요? / 제가 그의 반 잔 마실게요.",
               "vocab": []
             },
             {
               "id": 12,
               "speaker": "Jules",
-              "en": "We'll all have doubles. / No, no, no / it's okay. / I can drink. / It's a thing about me. / Now, what are your names, again? / I never wanna not know you.",
-              "koLiteral": "다들 더블로 마시자 / 아니 괜찮아, 나 술 잘 마셔 / 그게 내 특징이야 / 자, 너희 이름 다시 알려줄래? 이제 절대 잊고 싶지 않아.",
+              "en": "We'll all have doubles. / No, no, no, it's okay. / I can drink. / It's a thing about me. / Now, what are your names, again? / I never wanna not know you.",
+              "koLiteral": "다들 더블로 마시자 / 아니, 아니, 괜찮아 / 나 술 잘 마셔 / 그게 내 특징이야 / 자, 너희 이름이 다시 뭐지? / 이제 절대 너희를 모르고 싶지 않아.",
               "vocab": []
             },
             {
               "id": 13,
               "speaker": "Jason",
-              "en": "I'm Jason. / I've worked for you for, like, a year. / I've delivered things to your home. / I met Matt a bunch of times. / I've tied your daughter's shoe / before.",
-              "koLiteral": "전 제이슨이에요 / 일한 지 1년쯤 됐고 / 집에 물건도 배달했었어요 / 맷도 여러 번 만났고 / 딸 신발 끈도 묶어줬었어요.",
+              "en": "I'm Jason. / I've worked for you for, like, a year. / I've delivered things to your home. / I met Matt a bunch of times. / I've tied your daughter's shoe before.",
+              "koLiteral": "전 제이슨이에요 / 당신을 위해 한 1년 일했어요 / 집에 물건도 배달했었어요 / 맷도 여러 번 만났고요 / 전에 딸 신발 끈도 묶어줬었어요.",
               "vocab": [
                 {
                   "term": "a bunch of times",
@@ -7944,8 +7944,8 @@
             {
               "id": 17,
               "speaker": "Davis",
-              "en": "Yeah. / I'm Davis. / I started work the same day as Ben. / We're pretty much besties, / and I'm his mentee.",
-              "koLiteral": "네, 데이비스예요 / 벤이랑 같은 날에 입사했어요 / 거의 절친이고 제가 벤의 멘티예요.",
+              "en": "Yeah. I'm Davis. / I started work the same day as Ben. / We're pretty much besties, / and I'm his mentee.",
+              "koLiteral": "네, 데이비스예요 / 벤이랑 같은 날에 일을 시작했어요 / 우린 거의 절친이고 / 제가 그의 멘티예요.",
               "vocab": [
                 {
                   "term": "bestie",
@@ -7968,7 +7968,7 @@
               "id": 19,
               "speaker": "Davis",
               "en": "He gave me this tie, for example. / It was his. / It's vintage.",
-              "koLiteral": "예를 들어 이 넥타이도 주셨어요 / 벤 건데 빈티지예요.",
+              "koLiteral": "예를 들어 이 넥타이를 주셨어요 / 벤 건데 / 빈티지예요.",
               "vocab": []
             },
             {
@@ -7995,7 +7995,7 @@
             {
               "id": 23,
               "speaker": "Jules",
-              "en": "Yeah / I could hear a little bit over the phone. / You were very cool under pressure.",
+              "en": "Yeah, I could hear a little bit over the phone. / You were very cool under pressure.",
               "koLiteral": "응, 전화 너머로 조금 들었어 / 압박감 속에서도 아주 침착하더라.",
               "vocab": [
                 {
@@ -8007,7 +8007,7 @@
             {
               "id": 24,
               "speaker": "Lewis",
-              "en": "Well / it was my first heist. / I tried to be chill. / Thanks for noticing.",
+              "en": "Well, it was my first heist. / I tried to be chill. / Thanks for noticing.",
               "koLiteral": "음, 첫 번째 절도 작전이었거든요 / 침착하려고 노력했어요 / 알아주셔서 감사해요.",
               "vocab": [
                 {
@@ -8034,8 +8034,8 @@
             {
               "id": 1,
               "speaker": "Jules",
-              "en": "Salud! / Mmm. / Whoo! / Boys, what can I say... / I'm sorry. / I didn't mean to call you \"boys.\" Nobody calls men \"men\" anymore. / Have you noticed? / Women went from \"girls\" to \"women.\" Men went from \"men\" to \"boys\"? / This is a problem in the big picture. / Do you know what I mean?",
-              "koLiteral": "건배! 음, 우! / 얘들아 뭐라고 해야 할지... 미안, '소년들(boys)'이라고 부를 생각은 없었어 / 요즘엔 아무도 남자를 '남자(men)'라고 안 부르더라, 눈치챘어? / 여자는 '소녀'에서 '여성'으로 갔는데, 남자는 '남자'에서 '소년'으로 간 거야? / 큰 그림에서 보면 이게 문제야 / 내 말 무슨 뜻인지 알아?",
+              "en": "Salud! Mmm. Whoo! / Boys, what can I say... / I'm sorry. / I didn't mean to call you \"boys.\" / Nobody calls men \"men\" anymore. / Have you noticed? / Women went from \"girls\" to \"women.\" / Men went from \"men\" to \"boys\"? / This is a problem in the big picture. / Do you know what I mean?",
+              "koLiteral": "건배! 음, 우! / 얘들아, 뭐라고 해야 할지... / 미안해 / 너희를 '소년들(boys)'이라고 부를 의도는 없었어 / 아무도 남자를 더 이상 '남자(men)'라고 안 불러 / 눈치챘어? / 여자들은 '소녀'에서 '여성'으로 갔는데 / 남자들은 '남자'에서 '소년'으로 갔어? / 큰 그림에서 이건 문제야 / 내 말 무슨 뜻인지 알아?",
               "vocab": [
                 {
                   "term": "salud",
@@ -8064,15 +8064,15 @@
             {
               "id": 4,
               "speaker": "Ben",
-              "en": "Another? You sure about that?",
-              "koLiteral": "한 잔 더요? 괜찮으시겠어요?",
+              "en": "Another? / You sure about that?",
+              "koLiteral": "한 잔 더요? / 그거 확실해요(괜찮으시겠어요)?",
               "vocab": []
             },
             {
               "id": 5,
               "speaker": "Jules",
-              "en": "Yep. / Okay. / Here's my theory about this. / We all grew up during the \"Take Your Daughter to Work Day\" thing, right? / Mmm-hmm. / So we were always told we could be anything, do anything. / And I think guys got, maybe not left behind, / but not quite as nurtured / you know? / I mean, like / we were the generation of, \"You go, girl.\" We had Oprah. / And I wonder sometimes how guys fit in / you know? / They still seem to be trying to figure it out. / They're still dressing like little boys. / They're still playing video games.",
-              "koLiteral": "응 / 자, 내 이론은 이거야 / 우리 다 '딸을 직장에 데려가는 날' 같은 분위기 속에서 자랐잖아, 그치? / 늘 뭐든 될 수 있고 뭐든 할 수 있다는 말을 들었지 / 그래서 남자애들이 뒤처졌다기보단 그만큼 보살핌을 못 받은 것 같아 / 우리는 '잘한다, 아가씨' 세대였고 오프라 윈프리가 있었잖아 / 가끔 남자들은 어디에 끼어야 하나 궁금해 / 아직도 방법을 찾는 중인 것 같아 / 여전히 어린애처럼 입고 다니고 비디오 게임만 하잖아.",
+              "en": "Yep. Okay. / Here's my theory about this. / We all grew up / during the \"Take Your Daughter to Work Day\" thing, right? / Mmm-hmm. / So we were always told / we could be anything, do anything. / And I think guys got, / maybe not left behind, / but not quite as nurtured, you know? / I mean, like, we were the generation of, \"You go, girl.\" / We had Oprah. / And I wonder sometimes / how guys fit in, you know? / They still seem to be trying to figure it out. / They're still dressing like little boys. / They're still playing video games.",
+              "koLiteral": "응, 좋아 / 여기에 대한 내 이론은 이거야 / 우리 모두 자랐잖아 / '딸을 직장에 데려가는 날' 같은 시기에, 그치? / 음-흠 / 그래서 우린 늘 들었지 / 뭐든 될 수 있고, 뭐든 할 수 있다고 / 그리고 내 생각엔 남자들은 / 어쩌면 뒤처진 건 아니지만 / 그만큼 잘 보살핌받지 못한 것 같아, 알지? / 제 말은, 우리는 '잘한다, 아가씨' 세대였잖아 / 우리한텐 오프라가 있었고 / 그리고 가끔 궁금해 / 남자들이 어떻게 어울리는지(자리를 잡는지), 알지? / 그들은 여전히 그걸 알아내려 애쓰는 것 같아 / 여전히 어린애들처럼 입고 있고 / 여전히 비디오 게임을 하고 있어.",
               "vocab": [
                 {
                   "term": "left behind",
@@ -8091,8 +8091,8 @@
             {
               "id": 6,
               "speaker": "Jason",
-              "en": "Well / they've gotten great. / So... / There you go.",
-              "koLiteral": "음, 요즘 게임이 엄청 좋아졌거든요 / 그러니까 뭐...",
+              "en": "Well, they've gotten great. / So... There you go.",
+              "koLiteral": "음, 게임들이 엄청 좋아졌거든요 / 그러니까... 뭐 그렇죠.",
               "vocab": []
             },
             {
@@ -8105,8 +8105,8 @@
             {
               "id": 8,
               "speaker": "Jules",
-              "en": "Mmm. / Oh, boy. / How, in one generation, have men gone from guys like Jack Nicholson and Harrison Ford to... / Take Ben, here. / A dying breed. / You know? / Look and learn, boys, / because / if you ask me / this is what cool is.",
-              "koLiteral": "음, 오 맙소사 / 어떻게 한 세대 만에 잭 니콜슨이나 해리슨 포드 같은 남자에서... / 여기 벤 좀 봐 / 사라져 가는 종족이야 / 보고 배워라 얘들아, 내 생각엔 이게 진짜 멋진 거거든.",
+              "en": "Mmm. Oh, boy. / How, in one generation, / have men gone / from guys like Jack Nicholson and Harrison Ford to... / Take Ben, here. / A dying breed. You know? / Look and learn, boys, / because if you ask me, / this is what cool is.",
+              "koLiteral": "음, 오 맙소사 / 어떻게, 한 세대 만에 / 남자들이 변해버렸을까 / 잭 니콜슨이나 해리슨 포드 같은 남자들에서... / 여기 벤을 봐 / 사라져 가는 종족이야, 알지? / 보고 배워라, 얘들아 / 내게 묻는다면(내 생각엔) / 이게 바로 멋짐이라는 거니까.",
               "vocab": [
                 {
                   "term": "a dying breed",
@@ -8129,8 +8129,8 @@
             {
               "id": 10,
               "speaker": "Jules",
-              "en": "Callin' me \"Ace\"? That's just super cool, right?",
-              "koLiteral": "날 '에이스'라고 부르시는 거예요? 진짜 엄청 멋지죠, 그치?",
+              "en": "Callin' me \"Ace\"? / That's just super cool, right?",
+              "koLiteral": "날 '에이스'라고 부르는 거예요? / 그냥 엄청 멋지죠, 그치?",
               "vocab": []
             },
             {
@@ -8150,8 +8150,8 @@
             {
               "id": 13,
               "speaker": "Jules",
-              "en": "Okay / I am officially a little dizzy. / I apologize for the tirade. / I am gonna go. / But I am forever in your debt, gentlemen. / Another word which is never used anymore. / Let's bring it back, shall we?",
-              "koLiteral": "좋아, 나 공식적으로 좀 어지럽다 / 장황하게 떠들어서 미안해 / 이제 가볼게 / 하지만 여러분께 평생 빚진 마음이야, 신사 여러분 / 이것도 요즘엔 절대 안 쓰는 단어지 / 다시 유행시켜 볼까?",
+              "en": "Okay, I am officially a little dizzy. / I apologize for the tirade. / I am gonna go. / But I am forever in your debt, gentlemen. / Another word / which is never used anymore. / Let's bring it back, shall we?",
+              "koLiteral": "좋아, 나 공식적으로 좀 어지럽다 / 장황하게 떠든 거 사과할게 / 이제 갈 거야 / 하지만 여러분께 평생 빚졌어, 신사 여러분 / 또 다른 단어네 / 이제는 절대 안 쓰이는 / 다시 가져와(유행시켜) 볼까, 어때?",
               "vocab": [
                 {
                   "term": "tirade",
@@ -8173,7 +8173,7 @@
             {
               "id": 15,
               "speaker": "Jules",
-              "en": "Ben / I'll be Ubering home. / Thanks again.",
+              "en": "Ben, I'll be Ubering home. / Thanks again.",
               "koLiteral": "벤, 우버 타고 집에 갈게요 / 다시 한번 고마워요.",
               "vocab": []
             },
@@ -8201,15 +8201,15 @@
             {
               "id": 19,
               "speaker": "Ben",
-              "en": "Okay. It's okay, it's okay.",
-              "koLiteral": "괜찮아요, 괜찮아요.",
+              "en": "Okay. / It's okay, it's okay.",
+              "koLiteral": "알겠어요 / 괜찮아요, 괜찮아요.",
               "vocab": []
             },
             {
               "id": 20,
               "speaker": "Jules",
-              "en": "Oh / I haven't done that / since college. / Thank you. / Oh, man. / Very sorry you had to see that. / Humiliating.",
-              "koLiteral": "오, 대학생 때 이후로 이런 적 없었는데 / 고마워요 / 이런 모습 보여드려서 정말 죄송해요, 창피하네요.",
+              "en": "Oh, I haven't done that since college. / Thank you. Oh, man. / Very sorry you had to see that. / Humiliating.",
+              "koLiteral": "오, 대학생 때 이후로 저런 적 없었는데 / 고마워요, 오 이런 / 그걸 보게 해서 정말 죄송해요 / 창피하네요.",
               "vocab": [
                 {
                   "term": "humiliating",
@@ -8227,8 +8227,8 @@
             {
               "id": 22,
               "speaker": "Jules",
-              "en": "Yeah. / Yeah / I forgot you gotta eat / before you drink. / I'm good now. / Thank you. / I'll be leaving in a minute. / Just working on making this the worst possible day for you.",
-              "koLiteral": "네, 술 마시기 전에 밥 먹어야 한다는 걸 깜빡했어요 / 이제 괜찮아요, 고마워요 / 곧 갈게요 / 오늘 하루를 벤한테 최악의 날로 만들려고 애쓰고 있네요.",
+              "en": "Yeah. Yeah, I forgot / you gotta eat before you drink. / I'm good now. Thank you. / I'll be leaving in a minute. / Just working on making this / the worst possible day for you.",
+              "koLiteral": "네, 네, 제가 깜빡했어요 / 술 마시기 전에 먹어야 한다는 걸 / 이제 괜찮아요, 고마워요 / 곧 떠날게요 / 그냥 이걸 만들려고 애쓰고 있네요 / 당신에게 가능한 최악의 날로.",
               "vocab": []
             },
             {
@@ -8241,8 +8241,8 @@
             {
               "id": 24,
               "speaker": "Jules",
-              "en": "How is it that you always manage to say the right thing, do the right thing, be the right thing? / It's uncanny.",
-              "koLiteral": "어떻게 항상 맞는 말만 하고, 맞는 행동만 하고, 완벽한 사람이실 수 있어요? / 믿기지가 않아요.",
+              "en": "How is it / that you always manage to say the right thing, / do the right thing, / be the right thing? / It's uncanny.",
+              "koLiteral": "어떻게 가능한 거예요 / 당신은 늘 맞는 말을 해내고 / 맞는 행동을 하고 / 맞는 존재(사람)로 있는 게? / 믿기지가 않아요.",
               "vocab": [
                 {
                   "term": "uncanny",
@@ -8260,8 +8260,8 @@
             {
               "id": 26,
               "speaker": "Jules",
-              "en": "I will. / Thanks for everything. / Oh. / And, uh...",
-              "koLiteral": "그럴게요 / 모든 게 고마워요 / 아, 그리고...",
+              "en": "I will. / Thanks for everything. / Oh. And, uh...",
+              "koLiteral": "그럴게요 / 모든 게 고마워요 / 오, 그리고, 어...",
               "vocab": []
             },
             {
@@ -8288,7 +8288,7 @@
               "id": 1,
               "speaker": "Ben",
               "en": "Really so nice of you to do this. / Most women would have just rescheduled.",
-              "koLiteral": "이렇게 같이 와줘서 정말 고마워요 / 대부분 여자분들은 그냥 약속을 미뤘을 텐데요.",
+              "koLiteral": "이렇게 해줘서 정말 고마워요 / 대부분 여자들은 그냥 일정을 바꿨을 텐데요.",
               "vocab": [
                 {
                   "term": "reschedule",
@@ -8334,35 +8334,35 @@
             {
               "id": 7,
               "speaker": "Fiona",
-              "en": "I'll go in / after you. / All right.",
-              "koLiteral": "먼저 들어가세요 / 좋아요.",
+              "en": "I'll go in after you. / All right.",
+              "koLiteral": "당신 뒤로 들어갈게요 / 좋아요.",
               "vocab": []
             },
             {
               "id": 8,
               "speaker": "Miles",
-              "en": "Benji / you brought a date to a funeral. / Unreal.",
-              "koLiteral": "벤지, 장례식에 데이트 상대를 데려오다니 / 대단하네.",
+              "en": "Benji, you brought a date to a funeral. / Unreal.",
+              "koLiteral": "벤지, 장례식에 데이트 상대를 데려오다니 / 말도 안 되네.",
               "vocab": []
             },
             {
               "id": 9,
               "speaker": "Ben",
-              "en": "We had plans. / Who knew this was gonna happen?",
-              "koLiteral": "원래 약속이 있었거든 / 이런 일이 생길 줄 누가 알았겠어?",
+              "en": "We had plans. / Who knew / this was gonna happen?",
+              "koLiteral": "우린 계획이 있었거든 / 누가 알았겠어 / 이런 일이 생길 줄?",
               "vocab": []
             },
             {
               "id": 10,
               "speaker": "Miles",
-              "en": "Well, how do you do? I'm Miles.",
-              "koLiteral": "안녕하세요, 마일스입니다.",
+              "en": "Well, how do you do? / I'm Miles.",
+              "koLiteral": "안녕하세요 / 마일스입니다.",
               "vocab": []
             },
             {
               "id": 11,
               "speaker": "Fiona",
-              "en": "Hello. / Fiona. / I'm so sorry for your loss.",
+              "en": "Hello. Fiona. / I'm so sorry for your loss.",
               "koLiteral": "안녕하세요, 피오나예요 / 삼가 고인의 명복을 빕니다.",
               "vocab": [
                 {
@@ -8381,8 +8381,8 @@
             {
               "id": 13,
               "speaker": "Fiona",
-              "en": "I never went to a Shiva / before. / The laughter was wonderful. / I don't think I've ever eaten more. / I'm not even sure how I left with a box of cookies.",
-              "koLiteral": "시바(유대교 장례 후 애도 기간 모임)는 처음 가봤어요 / 다들 웃는 모습이 참 좋았어요 / 살면서 그렇게 많이 먹어본 적이 없는 것 같아요 / 어쩌다 쿠키 한 상자까지 들고 나왔는지 모르겠네요.",
+              "en": "I never went to a Shiva before. / The laughter was wonderful. / I don't think / I've ever eaten more. / I'm not even sure / how I left with a box of cookies.",
+              "koLiteral": "전에 시바(유대교 장례 애도 모임)에 가본 적 없어요 / 그 웃음소리가 정말 좋았어요 / 아닌 것 같아요 / 제가 더 많이 먹어본 적은(가장 많이 먹었어요) / 확실하지도 않아요 / 어떻게 쿠키 한 상자를 들고 나왔는지.",
               "vocab": [
                 {
                   "term": "Shiva",
@@ -8393,8 +8393,8 @@
             {
               "id": 14,
               "speaker": "Ben",
-              "en": "Well / you were a big hit. / Giving the widow that back massage, winning move.",
-              "koLiteral": "음, 아주 인기가 많았어요 / 미망인께 등 마사지해 드린 건 신의 한 수였고요.",
+              "en": "Well, you were a big hit. / Giving the widow that back massage, / winning move.",
+              "koLiteral": "음, 당신은 대박 인기였어요 / 미망인께 그 등 마사지를 해드린 건 / 이기는 한 수(신의 한 수)였어요.",
               "vocab": [
                 {
                   "term": "big hit",
@@ -8410,14 +8410,14 @@
               "id": 15,
               "speaker": "Fiona",
               "en": "Oh, yeah. / She needed it.",
-              "koLiteral": "오, 맞아요 / 그분께 꼭 필요해 보였어요.",
+              "koLiteral": "오, 맞아요 / 그녀는 그게 필요했어요.",
               "vocab": []
             },
             {
               "id": 16,
               "speaker": "Ben",
-              "en": "I definitely think it's a good idea to take all first dates to a funeral. / Yeah. / A real icebreaker, don't ya think?",
-              "koLiteral": "첫 데이트는 전부 장례식장으로 가는 게 확실히 좋은 생각 같아요 / 아주 훌륭한 아이스브레이커죠, 안 그래요?",
+              "en": "I definitely think / it's a good idea / to take all first dates to a funeral. / Yeah. A real icebreaker, don't ya think?",
+              "koLiteral": "전 확실히 생각해요 / 좋은 생각이라고 / 모든 첫 데이트를 장례식장으로 데려가는 게 / 네, 진짜 아이스브레이커죠, 안 그래요?",
               "vocab": [
                 {
                   "term": "icebreaker",
@@ -8428,8 +8428,8 @@
             {
               "id": 17,
               "speaker": "Fiona",
-              "en": "I know you're kidding, / but, honestly / who needs the strain of the dinner date? / And the \"Why aren't you married?\" conversation. / At our age / it's not even possible to catch up.",
-              "koLiteral": "농담인 건 알지만 솔직히 저녁 식사 데이트의 부담감이 뭐가 필요하겠어요? / '왜 결혼 안 하셨어요?' 같은 대화도요 / 우리 나이면 지나온 얘기를 다 따라잡는 것도 불가능해요.",
+              "en": "I know you're kidding, / but, honestly, who needs the strain of the dinner date? / And the \"Why aren't you married?\" conversation. / At our age, / it's not even possible to catch up.",
+              "koLiteral": "농담인 건 알지만 / 솔직히 누가 저녁 식사 데이트의 부담감을 필요로 하겠어요? / 그리고 '왜 결혼 안 하셨어요?' 대화도요 / 우리 나이에는 / 지나온 얘기를 다 따라잡는 것조차 불가능해요.",
               "vocab": [
                 {
                   "term": "strain",
@@ -8444,7 +8444,7 @@
             {
               "id": 18,
               "speaker": "Ben",
-              "en": "Well / I can do me in 10 seconds. / You ready?",
+              "en": "Well, I can do me in 10 seconds. / You ready?",
               "koLiteral": "음, 제 소개는 10초면 끝낼 수 있어요 / 준비됐어요?",
               "vocab": []
             },
@@ -8458,8 +8458,8 @@
             {
               "id": 20,
               "speaker": "Ben",
-              "en": "Widower, one son, two grandkids. / Spent my life manufacturing phone books / which no longer serve a purpose. / I'm currently working as an intern, having a ball. / And the best news is / I have a crush on a girl I met at work.",
-              "koLiteral": "홀아비, 아들 하나, 손주 둘 / 평생 전화번호부 만드는 일을 했는데 이제는 쓸모가 없어졌죠 / 지금은 인턴으로 일하면서 아주 즐겁게 지내고 있고요 / 그리고 가장 좋은 소식은, 직장에서 만난 여자분께 반했다는 거예요.",
+              "en": "Widower, one son, two grandkids. / Spent my life manufacturing phone books, / which no longer serve a purpose. / I'm currently working as an intern, / having a ball. / And the best news is, / I have a crush on a girl / I met at work.",
+              "koLiteral": "홀아비, 아들 하나, 손주 둘 / 평생을 전화번호부 제조하는 데 썼어요 / 더 이상 쓸모가 없는 / 지금은 인턴으로 일하고 있고 / 아주 즐겁게 지내고 있어요 / 그리고 가장 좋은 소식은 / 제가 여자분께 반했다는 거예요 / 직장에서 만난.",
               "vocab": [
                 {
                   "term": "widower",
@@ -8478,8 +8478,8 @@
             {
               "id": 21,
               "speaker": "Fiona",
-              "en": "I'm sorry you lost your wife. / Okay. / Divorced. / Three beautiful daughters. / One grandchild, a boy, on the way. / I was sick a few years back. / I'm not anymore. / I'm an in-house e-commerce masseuse. / Love my job. / And I finally met a man I actually wanna hang out with.",
-              "koLiteral": "아내분을 잃으신 건 유감이에요 / 좋아요 / 이혼녀, 예쁜 딸 셋 / 곧 태어날 남자 손주 한 명 / 몇 년 전에 좀 아팠지만 이젠 괜찮아요 / 전자상거래 회사 사내 마사지사예요 / 제 일을 사랑해요 / 그리고 마침내 정말 같이 어울리고 싶은 남자를 만났어요.",
+              "en": "I'm sorry you lost your wife. / Okay. Divorced. / Three beautiful daughters. / One grandchild, a boy, on the way. / I was sick a few years back. / I'm not anymore. / I'm an in-house e-commerce masseuse. / Love my job. / And I finally met a man / I actually wanna hang out with.",
+              "koLiteral": "아내분을 잃으신 건 유감이에요 / 좋아요, 이혼녀 / 예쁜 딸 셋 / 곧 태어날 손주 하나, 남자아이 / 몇 년 전에 좀 아팠지만 / 더 이상은 아니에요 / 전 사내 전자상거래 회사 마사지사예요 / 제 일을 사랑해요 / 그리고 마침내 남자를 만났어요 / 제가 정말 같이 어울리고 싶은.",
               "vocab": [
                 {
                   "term": "on the way",
@@ -8521,8 +8521,8 @@
             {
               "id": 3,
               "speaker": "Matt",
-              "en": "Yeah / I know. / But believe me / I look better than I feel.",
-              "koLiteral": "네, 알아요 / 근데 믿어주세요, 실제 컨디션은 보이는 것보다 더 안 좋아요.",
+              "en": "Yeah, I know. / But believe me, / I look better than I feel.",
+              "koLiteral": "네, 알아요 / 하지만 저를 믿으세요 / 제가 느끼는 것보다 보이는 게 더 나은 거예요.",
               "vocab": []
             },
             {
@@ -8554,8 +8554,8 @@
             {
               "id": 7,
               "speaker": "Jules",
-              "en": "Gotta get somethin' in your stomach. / Honey, honey, honey. / Can you please take one bite / before school? / Please? / Just one bite?",
-              "koLiteral": "속에 뭐라도 좀 넣어야 해 / 아가, 학교 가기 전에 한 입만 먹어줄래? 응? 딱 한 입만?",
+              "en": "Gotta get somethin' in your stomach. / Honey, honey, honey. / Can you please take one bite before school? / Please? Just one bite?",
+              "koLiteral": "속에 뭐라도 좀 넣어야 해 / 아가, 아가, 아가 / 학교 가기 전에 한 입만 먹어줄래? / 제발? 딱 한 입만?",
               "vocab": []
             },
             {
@@ -8573,15 +8573,15 @@
             {
               "id": 9,
               "speaker": "Jules",
-              "en": "I just told her that the sitter's gonna have to take her to Maddie's birthday party because Matt's feeling sick.",
-              "koLiteral": "맷이 아파서 베이비시터가 매디 생일 파티에 데려다줘야 한다고 방금 말했거든요.",
+              "en": "I just told her / that the sitter's gonna have to take her / to Maddie's birthday party / because Matt's feeling sick.",
+              "koLiteral": "방금 그녀한테 말했어요 / 시터가 그녀를 데려다줘야 한다고 / 매디 생일 파티에 / 맷이 몸이 안 좋아서요.",
               "vocab": []
             },
             {
               "id": 10,
               "speaker": "Paige",
-              "en": "But I don't wanna go with the sitter. / Ben? / Can you take me? / Please?",
-              "koLiteral": "근데 시터랑 가기 싫어요 / 벤이 데려다주시면 안 돼요? 네?",
+              "en": "But I don't wanna go with the sitter. / Ben? Can you take me? / Please?",
+              "koLiteral": "근데 시터랑 가기 싫어요 / 벤? 저를 데려다주실 수 있어요? / 제발요?",
               "vocab": []
             },
             {
@@ -8594,22 +8594,22 @@
             {
               "id": 12,
               "speaker": "Ben",
-              "en": "Jules. / Come on. / It will take an hour. / Let me take her. / I can't believe we're still going through this. / I'm going the right way. / Please have a little trust.",
-              "koLiteral": "줄스, 괜찮아요 / 한 시간이면 돼요, 제가 데려다줄게요 / 아직도 이런 걸로 실랑이라니 / 맞는 길로 가고 있으니까 제발 조금만 믿어줘.",
+              "en": "Jules. Come on. / It will take an hour. / Let me take her. / I can't believe / we're still going through this. / I'm going the right way. / Please have a little trust.",
+              "koLiteral": "줄스, 괜찮아요 / 한 시간 걸릴 거예요 / 제가 그녀를 데려다줄게요 / 믿을 수가 없구나 / 우리가 아직도 이걸 겪고 있다니 / 맞는 길로 가고 있어 / 제발 조금만 믿어줘.",
               "vocab": []
             },
             {
               "id": 13,
               "speaker": "Paige",
-              "en": "But the park where the party is... / Oh, sorry, Ben. / Actually / this is it.",
-              "koLiteral": "근데 파티하는 공원이... / 아, 죄송해요 벤 / 여기가 맞네요.",
+              "en": "But the park where the party is... / Oh, sorry, Ben. / Actually, this is it.",
+              "koLiteral": "근데 파티하는 공원이... / 오, 죄송해요, 벤 / 사실 여기가 맞네요.",
               "vocab": []
             },
             {
               "id": 14,
               "speaker": "Ben",
               "en": "You're like a clone. / Oh, boy. / This looks like a nice party.",
-              "koLiteral": "엄마 판박이구나 / 오, 멋진 파티 같네.",
+              "koLiteral": "넌 복제품(판박이) 같구나 / 오, 이런 / 이거 멋진 파티 같네.",
               "vocab": []
             },
             {
@@ -8636,8 +8636,8 @@
             {
               "id": 18,
               "speaker": "Ben",
-              "en": "Okay. The one in the pink.",
-              "koLiteral": "그래, 분홍색 입은 애.",
+              "en": "Okay. / The one in the pink.",
+              "koLiteral": "그래 / 분홍색 입은 애.",
               "vocab": []
             },
             {
@@ -8664,15 +8664,15 @@
             {
               "id": 22,
               "speaker": "Ben",
-              "en": "Okay. / Have fun. / The other moms.",
+              "en": "Okay. Have fun. / The other moms.",
               "koLiteral": "그래, 재밌게 놀아 / '다른 엄마들'이라...",
               "vocab": []
             },
             {
               "id": 23,
               "speaker": "Jane",
-              "en": "Yeah / I know. / I don't know any of them.",
-              "koLiteral": "응, 알아 / 나도 그중 아무도 몰라.",
+              "en": "Yeah, I know. / I don't know any of them.",
+              "koLiteral": "응, 알아 / 나도 그들 중 아무도 몰라.",
               "vocab": []
             },
             {
@@ -8714,13 +8714,13 @@
               "id": 29,
               "speaker": "Ben",
               "en": "No, no. / I work for Jules.",
-              "koLiteral": "아뇨, 아뇨 / 줄스 회사에서 일해요.",
+              "koLiteral": "아뇨, 아뇨 / 줄스 밑에서(줄스를 위해) 일해요.",
               "vocab": []
             },
             {
               "id": 30,
               "speaker": "Jane",
-              "en": "Oh. / I've just heard she's / you know, kinda tough.",
+              "en": "Oh. / I've just heard she's, you know, kinda tough.",
               "koLiteral": "아 / 그녀가 좀 까다롭고 세다고 들었거든요.",
               "vocab": [
                 {
@@ -8732,8 +8732,8 @@
             {
               "id": 31,
               "speaker": "Ben",
-              "en": "Tough? / Jules? / Sure. / She's a total badass. / I guess that's how she became an Internet sensation. / Must make you guys proud, huh? / One of your own out there every day, crashing the glass ceiling of the tech world. / So, bravo, good for her. / Right?",
-              "koLiteral": "세다고요? 줄스가요? 물론이죠, 완전히 멋진 여장부예요 / 그래서 인터넷에서 화제가 됐나 봐요 / 여러분도 자랑스럽지 않으세요? / 같은 엄마들 중 한 명이 매일 테크 업계의 유리천장을 깨고 있잖아요 / 브라보, 정말 대단하죠, 그렇죠?",
+              "en": "Tough? Jules? Sure. / She's a total badass. / I guess that's how / she became an Internet sensation. / Must make you guys proud, huh? / One of your own out there every day, / crashing the glass ceiling / of the tech world. / So, bravo, good for her. Right?",
+              "koLiteral": "세다고요? 줄스가요? 물론이죠 / 완전히 멋진 사람(여장부)이에요 / 그래서 그렇게 된 것 같아요 / 그녀가 인터넷 화제의 인물이 / 여러분도 자랑스럽게 만들겠죠, 그쵸? / 여러분과 같은 사람 중 한 명이 매일 저 밖에서 / 유리천장을 깨고 있잖아요 / 테크 업계의 / 그러니 브라보, 그녀에게 잘된 일이죠, 그렇죠?",
               "vocab": [
                 {
                   "term": "badass",
@@ -8769,8 +8769,8 @@
             {
               "id": 35,
               "speaker": "Ben",
-              "en": "You don't? Do you wanna sit on my lap?",
-              "koLiteral": "그래? 내 무릎에 앉을래?",
+              "en": "You don't? / Do you wanna sit on my lap?",
+              "koLiteral": "그래? / 내 무릎에 앉을래?",
               "vocab": []
             },
             {
@@ -8784,7 +8784,7 @@
               "id": 37,
               "speaker": "Ben",
               "en": "Tough crowd, Paigey. / You wanna hit the road?",
-              "koLiteral": "분위기가 싸하구나, 페이지 / 이제 갈까?",
+              "koLiteral": "분위기가 싸하구나(만만찮은 관객이구나), 페이지 / 이제 떠날까(갈까)?",
               "vocab": [
                 {
                   "term": "tough crowd",
@@ -8871,15 +8871,15 @@
             {
               "id": 7,
               "speaker": "Paige",
-              "en": "Yes! / You got one. / Your turn, Ben.",
+              "en": "Yes! You got one. / Your turn, Ben.",
               "koLiteral": "네! 맞췄어요 / 벤 차례예요.",
               "vocab": []
             },
             {
               "id": 8,
               "speaker": "Ben",
-              "en": "Okay. / Oh / I have a good one. / I spy with my little eye something green.",
-              "koLiteral": "좋아, 좋은 거 찾았다 / 내 작은 눈으로 찾았다... 초록색!",
+              "en": "Okay. Oh, I have a good one. / I spy with my little eye something green.",
+              "koLiteral": "좋아, 오, 좋은 게 하나 있어 / 내 작은 눈으로 찾았다... 초록색.",
               "vocab": []
             },
             {
@@ -8899,22 +8899,22 @@
             {
               "id": 11,
               "speaker": "Paige",
-              "en": "Is it that front door? / Well / it's kinda green. / Is it, Ben? / Is it that front door?",
-              "koLiteral": "저 현관문이에요? 좀 초록색 같긴 한데 / 맞죠, 벤? 저 현관문 맞죠?",
+              "en": "Is it that front door? / Well, it's kinda green. / Is it, Ben? / Is it that front door?",
+              "koLiteral": "저 현관문이에요? / 음, 좀 초록색 같긴 한데 / 맞아요, 벤? / 저 현관문이에요?",
               "vocab": []
             },
             {
               "id": 12,
               "speaker": "Ben",
-              "en": "Yeah / it is, honey. / Good girl.",
+              "en": "Yeah, it is, honey. / Good girl.",
               "koLiteral": "그래, 맞아 아가 / 잘했어.",
               "vocab": []
             },
             {
               "id": 13,
               "speaker": "Matt",
-              "en": "Thanks so much, Ben. / Hey, come on in the kitchen. / Can I get you something / before you hit the road? / Want a cup of coffee or a bite to eat?",
-              "koLiteral": "정말 고마워요, 벤 / 부엌으로 들어오세요 / 가시기 전에 뭐 좀 드릴까요? 커피 한 잔이나 간단한 요깃거리라도요?",
+              "en": "Thanks so much, Ben. / Hey, come on in the kitchen. / Can I get you something / before you hit the road? / Want a cup of coffee / or a bite to eat?",
+              "koLiteral": "정말 고마워요, 벤 / 이봐요, 부엌으로 들어오세요 / 뭐 좀 갖다드릴까요 / 가시기 전에? / 커피 한 잔 원하세요 / 아니면 간단히 먹을 것(한 입)이라도요?",
               "vocab": []
             },
             {
@@ -8927,7 +8927,7 @@
             {
               "id": 15,
               "speaker": "Matt",
-              "en": "Okay. / How was she? / She give you any trouble?",
+              "en": "Okay. How was she? / She give you any trouble?",
               "koLiteral": "알겠어요 / 어땠어요? 말썽 부리진 않았나요?",
               "vocab": []
             },
@@ -8935,7 +8935,7 @@
               "id": 16,
               "speaker": "Ben",
               "en": "She was perfect. / She wasn't feeling so great at the party, / so we left early, / and she just fell asleep in the car, / so I let her get a nap in.",
-              "koLiteral": "완벽했어요 / 파티에서 몸이 안 좋아 보여서 일찍 나왔는데 / 차에서 잠들길래 낮잠 좀 자게 뒀어요.",
+              "koLiteral": "완벽했어요 / 파티에서 몸이 그렇게 안 좋아 보였어요 / 그래서 일찍 떠났고 / 차에서 그냥 잠이 들었어요 / 그래서 낮잠 좀 자게 뒀어요.",
               "vocab": [
                 {
                   "term": "get a nap in",
@@ -8946,8 +8946,8 @@
             {
               "id": 17,
               "speaker": "Matt",
-              "en": "So nice of you. / Thank you. / Sorry.",
-              "koLiteral": "정말 감사해요 / 죄송해요.",
+              "en": "So nice of you. / Thank you. Sorry.",
+              "koLiteral": "정말 친절하시네요 / 감사해요, 죄송해요.",
               "vocab": []
             },
             {
@@ -8965,8 +8965,8 @@
             {
               "id": 19,
               "speaker": "Matt",
-              "en": "Oh, yeah, yeah. / Um / I guess I just needed a little downtime. / You know, or maybe I wasn't even that sick / I don't know. / Hey, Ben / I got somethin' I wanted to ask. / What's your whole take on the CEO thing? / I mean / you're more on the inside than I am.",
-              "koLiteral": "오 네, 그냥 좀 쉬는 시간이 필요했나 봐요 / 아니면 그렇게까지 아픈 건 아니었는지도 모르겠고요 / 벤, 여쭤보고 싶은 게 있어요 / CEO 영입 건에 대해 어떻게 생각하세요? 저보다 회사 안 사정을 더 잘 아시잖아요.",
+              "en": "Oh, yeah, yeah. / Um, I guess I just needed a little downtime. / You know, or maybe I wasn't even that sick, I don't know. / Hey, Ben, I got somethin' I wanted to ask. / What's your whole take on the CEO thing? / I mean, you're more on the inside / than I am.",
+              "koLiteral": "오, 네, 네 / 음, 그냥 약간의 휴식 시간이 필요했나 봐요 / 아니면 그렇게까지 아픈 것도 아니었는지 모르겠네요 / 이봐요 벤, 물어보고 싶은 게 있었어요 / CEO 건에 대한 전체적인 생각은 어떠세요? / 제 말은, 당신이 더 내부에 있잖아요 / 저보다.",
               "vocab": [
                 {
                   "term": "downtime",
@@ -8981,8 +8981,8 @@
             {
               "id": 20,
               "speaker": "Ben",
-              "en": "I know Jules is tryin' to do right by everybody, the investors, the company. / You. / She's got a lot on her shoulders. / The pressure is unbelievable.",
-              "koLiteral": "줄스가 투자자들, 회사, 그리고 맷까지 모두에게 최선으로 하려고 애쓰는 건 알아요 / 어깨에 짊어진 게 많아요 / 압박감이 믿기 힘들 정도죠.",
+              "en": "I know / Jules is tryin' to do right by everybody, / the investors, the company. You. / She's got a lot on her shoulders. / The pressure is unbelievable.",
+              "koLiteral": "저도 알아요 / 줄스가 모두에게 옳게 하려고 애쓰고 있다는 걸 / 투자자들, 회사, 그리고 당신까지 / 그녀는 어깨에 많은 걸 짊어지고 있어요 / 그 압박감은 믿기 힘들 정도죠.",
               "vocab": [
                 {
                   "term": "do right by ~",
@@ -8993,15 +8993,15 @@
             {
               "id": 21,
               "speaker": "Matt",
-              "en": "Am I wrong that I want it to happen? / I mean / I want what she wants, / but you know what it's like around here. / We don't see her enough / and maybe this can fix that.",
-              "koLiteral": "제가 그게 성사되길 바라는 게 잘못인가요? / 물론 줄스가 원하는 걸 바라지만 여기가 어떤지 아시잖아요 / 얼굴을 너무 못 보는데, 이걸로 좀 나아질 수 있지 않을까요.",
+              "en": "Am I wrong / that I want it to happen? / I mean, I want what she wants, / but you know what it's like around here. / We don't see her enough, / and maybe this can fix that.",
+              "koLiteral": "제가 잘못된 건가요 / 그게 일어나길 바라는 게? / 제 말은, 그녀가 원하는 걸 저도 원하지만 / 여기 분위기가 어떤지 아시잖아요 / 우린 그녀를 충분히 못 봐요 / 그리고 어쩌면 이게 그걸 고칠 수 있을지도요.",
               "vocab": []
             },
             {
               "id": 22,
               "speaker": "Ben",
-              "en": "The CEO's gonna fix what's going on here, Matt? / Whatever she decides / I just... / I want it to be good for her. / I want her to be happy.",
-              "koLiteral": "CEO가 지금 여기서 벌어지는 일을 해결해 줄 수 있을까요, 맷? / 무엇을 결정하든 저는 그저... 줄스한테 좋기를 바랄 뿐이에요 / 행복했으면 좋겠어요.",
+              "en": "The CEO's gonna fix what's going on here, Matt? / Whatever she decides, I just... / I want it to be good for her. / I want her to be happy.",
+              "koLiteral": "CEO가 여기서 벌어지고 있는 일을 고쳐줄까요, 맷? / 그녀가 무엇을 결정하든, 저는 그저... / 그게 그녀에게 좋길 바라요 / 그녀가 행복하길 바라요.",
               "vocab": []
             },
             {
@@ -9084,7 +9084,7 @@
             {
               "id": 6,
               "speaker": "Ben",
-              "en": "Well / you have a great kid, Jules. / She's adorable.",
+              "en": "Well, you have a great kid, Jules. / She's adorable.",
               "koLiteral": "음, 멋진 아이를 두셨어요, 줄스 / 정말 사랑스러워요.",
               "vocab": [
                 {
@@ -9096,8 +9096,8 @@
             {
               "id": 7,
               "speaker": "Jules",
-              "en": "Aw. / Thank you so much for doing that. / So you excited about our trip to San Francisco tomorrow? / Are you okay?",
-              "koLiteral": "아, 그렇게 해줘서 정말 고마워요 / 그래서 내일 샌프란시스코 출장 기대돼요? / 괜찮아요?",
+              "en": "Aw. Thank you so much for doing that. / So you excited about our trip to San Francisco tomorrow? / Are you okay?",
+              "koLiteral": "아, 그렇게 해줘서 정말 고마워요 / 그래서 내일 샌프란시스코 여행(출장) 기대돼요? / 괜찮아요?",
               "vocab": []
             },
             {
@@ -9176,8 +9176,8 @@
             {
               "id": 17,
               "speaker": "Jules",
-              "en": "You don't look like you. / You're all flushed. / Why don't you go see Fiona, the masseuse / and just chill a little.",
-              "koLiteral": "평소 같지 않아 보여요 / 얼굴이 온통 빨갛네요 / 마사지사 피오나한테 가서 좀 쉬다 오는 게 어때요.",
+              "en": "You don't look like you. / You're all flushed. / Why don't you go see Fiona, the masseuse, / and just chill a little.",
+              "koLiteral": "평소 당신 같지 않아 보여요 / 온통 빨갛네요(상기됐네요) / 마사지사 피오나한테 가보는 게 어때요 / 그리고 그냥 좀 쉬세요.",
               "vocab": [
                 {
                   "term": "flushed",
@@ -9196,7 +9196,7 @@
             {
               "id": 18,
               "speaker": "Jason",
-              "en": "What's up? / Whoa, Ben / you okay? / You seem to be slightly malfunctioning.",
+              "en": "What's up? / Whoa, Ben, you okay? / You seem to be slightly malfunctioning.",
               "koLiteral": "무슨 일이에요? / 와, 벤, 괜찮아요? / 살짝 오작동하는 것처럼 보이는데요.",
               "vocab": [
                 {
@@ -9219,7 +9219,7 @@
             {
               "id": 20,
               "speaker": "Ben",
-              "en": "Okay. / Thank you. / I think we're good here. / Got a lot of work to do. / It's all good.",
+              "en": "Okay. Thank you. / I think we're good here. / Got a lot of work to do. / It's all good.",
               "koLiteral": "알겠어요, 고마워요 / 여기선 괜찮은 것 같아요 / 할 일이 많아요 / 다 괜찮아요.",
               "vocab": []
             },
@@ -9238,8 +9238,8 @@
             {
               "id": 22,
               "speaker": "Ben",
-              "en": "Oh, my God / you're all nuts. / I'm 100% Let's move on, kids. / Big day. / Lots to do.",
-              "koLiteral": "오 맙소사, 너희 다 유난이구나 / 난 100% 멀쩡해 / 이제 넘어가자, 얘들아 / 중요한 날이야, 할 일이 많아.",
+              "en": "Oh, my God, you're all nuts. / I'm 100% / Let's move on, kids. / Big day. Lots to do.",
+              "koLiteral": "오 맙소사, 너희 다 미쳤구나(유난이구나) / 난 100% 멀쩡해 / 이제 넘어가자, 얘들아 / 중요한 날이야, 할 일이 많아.",
               "vocab": [
                 {
                   "term": "nuts",
@@ -9254,8 +9254,8 @@
             {
               "id": 23,
               "speaker": "Jules",
-              "en": "Okay. / Ben, / if I am giving you too much to do or working you too hard, please do not feel that you have to go with me to San Francisco.",
-              "koLiteral": "알겠어요, 벤 / 만약 제가 일을 너무 많이 시키거나 혹사시키고 있다면 / 꼭 저랑 샌프란시스코에 가야 한다고 생각하지 마세요.",
+              "en": "Okay. Ben, / if I am giving you too much to do / or working you too hard, / please do not feel / that you have to go with me to San Francisco.",
+              "koLiteral": "알겠어요, 벤 / 만약 제가 할 일을 너무 많이 주고 있거나 / 너무 혹사시키고 있다면 / 제발 느끼지(생각하지) 마세요 / 꼭 저랑 샌프란시스코에 가야 한다고.",
               "vocab": [
                 {
                   "term": "work someone too hard",
@@ -9273,8 +9273,8 @@
             {
               "id": 25,
               "speaker": "Jules",
-              "en": "You're tired? / That's why you haven't looked at me / once / since I came over here?",
-              "koLiteral": "피곤하다고요? / 그래서 제가 여기 온 뒤로 한 번도 날 안 쳐다본 거예요?",
+              "en": "You're tired? / That's why you haven't looked at me once / since I came over here?",
+              "koLiteral": "피곤하다고요? / 그래서 저를 한 번도 안 쳐다본 거예요 / 제가 여기로 온 뒤로?",
               "vocab": []
             },
             {
@@ -9294,8 +9294,8 @@
             {
               "id": 28,
               "speaker": "Jules",
-              "en": "Okay. / Like, / if you don't feel better tonight or late... / I'm just saying I can go by myself. / Okay? / I'm a big girl. / I'll be fine.",
-              "koLiteral": "알겠어요 / 오늘 밤이나 늦게까지도 컨디션이 안 돌아오면... / 그냥 나 혼자 갈 수 있다는 말이에요 / 나도 다 컸어요, 괜찮을 거예요.",
+              "en": "Okay. Like, if you don't feel better tonight or late... / I'm just saying I can go by myself. Okay? / I'm a big girl. / I'll be fine.",
+              "koLiteral": "알겠어요, 오늘 밤이나 늦게 컨디션이 안 좋아지면... / 그냥 나 혼자 갈 수 있다는 말이에요, 알았죠? / 나도 다 컸어요 / 괜찮을 거예요.",
               "vocab": [
                 {
                   "term": "by oneself",
@@ -9312,7 +9312,7 @@
             {
               "id": 1,
               "speaker": "Jules",
-              "en": "Okay, seriously, Ben, what is it?",
+              "en": "Okay, seriously, Ben, / what is it?",
               "koLiteral": "좋아요, 진지하게 말해줘요, 벤 / 무슨 일이에요?",
               "vocab": [
                 {
@@ -9324,8 +9324,8 @@
             {
               "id": 2,
               "speaker": "Ben",
-              "en": "You know / I'm a sensitive man. / People don't think that about me. / I don't look it, / but I am. / Under all this man stuff that you so admire...",
-              "koLiteral": "있잖아요, 저는 감수성이 예민한 사람이에요 / 사람들은 날 그렇게 안 보죠 / 그래 보이지 않지만 맞아요 / 당신이 감탄하는 이 모든 남자다운 겉모습 아래에...",
+              "en": "You know, I'm a sensitive man. / People don't think that about me. / I don't look it, but I am. / Under all this man stuff / that you so admire...",
+              "koLiteral": "있잖아요, 저는 감수성이 예민한 남자예요 / 사람들은 저에 대해 그렇게 생각 안 하죠 / 그래 보이지 않지만, 맞아요 / 이 모든 남자다운 것들 아래에 / 당신이 그렇게 감탄하는...",
               "vocab": [
                 {
                   "term": "sensitive",
@@ -9374,7 +9374,7 @@
               "id": 7,
               "speaker": "Jules",
               "en": "That's it? / That's what 24 hours of crazy comes to? / That you're a sensitive bowl of mush?",
-              "koLiteral": "그게 다예요? / 24시간 동안 이상했던 게 결국 그거였다고요? / 감수성 예민한 순둥이라는 거요?",
+              "koLiteral": "그게 다예요? / 24시간 동안 미친 듯 이상했던 게 결론이 그거예요? / 감수성 예민한 순둥이(죽 한 그릇)라는 거요?",
               "vocab": [
                 {
                   "term": "come to",
@@ -9425,7 +9425,7 @@
               "id": 1,
               "speaker": "Voice",
               "en": "I can't believe I'm saying that, / but that's what happened the last time.",
-              "koLiteral": "내가 이런 말을 하고 있다니 믿기지 않지만 / 지난번에 그런 일이 있었어.",
+              "koLiteral": "내가 이런 말을 하고 있다니 믿기지 않지만 / 그게 지난번에 있었던 일이야.",
               "vocab": []
             },
             {
@@ -9444,7 +9444,7 @@
               "id": 3,
               "speaker": "Voice",
               "en": "Full on!",
-              "koLiteral": "완전 정면으로! / 제대로!",
+              "koLiteral": "완전 정면으로(제대로)!",
               "vocab": [
                 {
                   "term": "full on",
@@ -9486,8 +9486,8 @@
             {
               "id": 7,
               "speaker": "Voice",
-              "en": "Catch them. / And with that, the wedding planner turns to me and goes, \"Hey, do you have the rings?\"",
-              "koLiteral": "잡아! / 그리고 그 말과 함께 웨딩 플래너가 내 쪽을 돌아보며 말하더군 / \"저기요, 반지 가지고 계세요?\"",
+              "en": "Catch them. / And with that, / the wedding planner turns to me and goes, / \"Hey, do you have the rings?\"",
+              "koLiteral": "잡아! / 그리고 그 말과 함께 / 웨딩 플래너가 내 쪽을 돌아보며 말하더군 / \"저기요, 반지 가지고 계세요?\"",
               "vocab": [
                 {
                   "term": "with that",
@@ -9502,8 +9502,8 @@
             {
               "id": 8,
               "speaker": "Voice",
-              "en": "Ladies and gentlemen / as we start our descent, please make sure your seat backs and tray tables are in their full, upright positions / and all carry-on luggage is stowed under the seat in front of you.",
-              "koLiteral": "신사 숙녀 여러분, 하강을 시작하오니 / 등받이와 테이블을 완전히 똑바로 세워 주시고 / 모든 기내 수하물은 앞 좌석 아래에 보관해 주시기 바랍니다.",
+              "en": "Ladies and gentlemen, / as we start our descent, / please make sure / your seat backs and tray tables / are in their full, upright positions, / and all carry-on luggage is stowed / under the seat in front of you.",
+              "koLiteral": "신사 숙녀 여러분 / 우리가 하강을 시작하오니 / 확실히 해 주시기 바랍니다 / 등받이와 테이블을 / 완전히 똑바로 세운 위치에 있도록 / 그리고 모든 기내 수하물이 보관되도록 / 앞 좌석 아래에.",
               "vocab": [
                 {
                   "term": "descent",
@@ -9539,8 +9539,8 @@
             {
               "id": 2,
               "speaker": "Jules",
-              "en": "Yeah. / Just thinking, tomorrow I meet the guy who may become my boss kinda. / I mean, a lot of people have bosses, right? / Most people have bosses.",
-              "koLiteral": "네 / 그냥 생각 중이었어요, 내일 내 상사 비슷한 사람이 될지도 모르는 남자를 만나잖아요 / 내 말은, 많은 사람들이 상사가 있죠, 맞죠? / 대부분의 사람들에겐 상사가 있어요.",
+              "en": "Yeah. Just thinking, / tomorrow I meet the guy / who may become my boss kinda. / I mean, a lot of people have bosses, right? / Most people have bosses.",
+              "koLiteral": "네, 그냥 생각 중이었어요 / 내일 그 남자를 만나잖아요 / 제 상사 비슷한 게 될지도 모르는 / 제 말은, 많은 사람들이 상사가 있죠, 맞죠? / 대부분의 사람들에겐 상사가 있어요.",
               "vocab": [
                 {
                   "term": "kinda",
@@ -9551,14 +9551,14 @@
             {
               "id": 3,
               "speaker": "Ben",
-              "en": "Jules / it's simple. / If you think Townsend is gonna be good for you and good for the company, then do it. / And / if not...",
-              "koLiteral": "줄스, 간단해요 / 타운젠드가 당신에게 좋고 회사에도 좋을 것 같으면 하세요 / 그리고 아니라면...",
+              "en": "Jules, it's simple. / If you think / Townsend is gonna be good for you / and good for the company, / then do it. / And if not...",
+              "koLiteral": "줄스, 간단해요 / 만약 생각하신다면 / 타운젠드가 당신에게 좋을 거라고 / 그리고 회사에도 좋을 거라고 / 그럼 하세요 / 그리고 아니라면...",
               "vocab": []
             },
             {
               "id": 4,
               "speaker": "Jules",
-              "en": "Exactly. / Just / because I came all the way here...",
+              "en": "Exactly. / Just because I came all the way here...",
               "koLiteral": "맞아요 / 단지 여기까지 멀리 왔다는 이유만으로...",
               "vocab": [
                 {
@@ -9578,7 +9578,7 @@
               "id": 6,
               "speaker": "Jules",
               "en": "I agree. / Do you think I can take a Xanax / if I had two glasses of wine an hour ago?",
-              "koLiteral": "동의해요 / 한 시간 전에 와인 두 잔을 마셨는데 자낙스를 먹어도 될까요?",
+              "koLiteral": "동의해요 / 제가 자낙스를 먹어도 될 것 같나요 / 한 시간 전에 와인 두 잔을 마셨는데?",
               "vocab": [
                 {
                   "term": "Xanax",
@@ -9601,7 +9601,7 @@
             {
               "id": 8,
               "speaker": "Jules",
-              "en": "It's a thing I do / before I land. / We're good now.",
+              "en": "It's a thing I do before I land. / We're good now.",
               "koLiteral": "착륙하기 전에 내가 하는 습관이에요 / 이제 괜찮아요.",
               "vocab": [
                 {
@@ -9631,7 +9631,7 @@
             {
               "id": 2,
               "speaker": "Jules",
-              "en": "Yeah. / Uh-huh. / I hear it. / I'm up.",
+              "en": "Yeah. / Uh-huh. I hear it. / I'm up.",
               "koLiteral": "네 / 어, 들려요 / 일어났어요.",
               "vocab": []
             },
@@ -9661,7 +9661,7 @@
             {
               "id": 5,
               "speaker": "Ben",
-              "en": "Oh / I'm pretty sure it's not. / So you haven't taken a Xanax, yet?",
+              "en": "Oh, I'm pretty sure it's not. / So you haven't taken a Xanax, yet?",
               "koLiteral": "오, 확실히 아닐 거예요 / 그래서 자낙스는 아직 안 먹었나요?",
               "vocab": []
             },
@@ -9707,8 +9707,8 @@
             {
               "id": 9,
               "speaker": "Jules",
-              "en": "Oh, yeah. 100 people, two elevators. / Definitely a sign. / Well, thanks for escorting me back. / Mmm-hmm. / You wanna see my room?",
-              "koLiteral": "오, 네 / 사람 100명에 엘리베이터 두 대 / 확실히 신호네요 / 음, 다시 데려다줘서 고마워요 / 내 방 구경할래요?",
+              "en": "Oh, yeah. / 100 people, two elevators. / Definitely a sign. / Well, thanks for escorting me back. / Mmm-hmm. / You wanna see my room?",
+              "koLiteral": "오, 네 / 사람 100명에 엘리베이터 두 대 / 확실히 신호네요 / 음, 다시 데려다줘서 고마워요 / 음-흠 / 내 방 구경할래요?",
               "vocab": [
                 {
                   "term": "escort",
@@ -9727,7 +9727,7 @@
               "id": 11,
               "speaker": "Jules",
               "en": "I mean, do you actually wanna come in? / I have a tea kettle. / We could have tea or... / I'm ridiculously nervous about tomorrow. / You can lie down. / I know you're tired. / I'll sit in the chair. / Here you go.",
-              "koLiteral": "내 말은, 진짜 들어올래요? / 전기포트도 있어요 / 차를 마셔도 되고... / 내일 일 때문에 말도 안 되게 긴장돼요 / 누워 계셔도 돼요, 피곤하신 거 알아요 / 저는 의자에 앉을게요 / 자, 여기요.",
+              "koLiteral": "내 말은, 진짜 들어올래요? / 전기포트도 있어요 / 차를 마셔도 되고... / 내일 일 때문에 말도 안 되게 긴장돼요 / 누워 계셔도 돼요 / 피곤하신 거 알아요 / 저는 의자에 앉을게요 / 자, 여기요.",
               "vocab": [
                 {
                   "term": "tea kettle",
@@ -9770,7 +9770,7 @@
               "id": 1,
               "speaker": "Jules",
               "en": "Marriage? / Will you tell me about your wife? / She was great, right? / She was. / Molly was her name.",
-              "koLiteral": "결혼? / 아내분 얘기 좀 해줄래요? / 멋진 분이었죠? / 맞아요, 이름이 몰리였죠.",
+              "koLiteral": "결혼? / 아내분 얘기 좀 해줄래요? / 멋진 분이었죠, 그렇죠? / 그랬죠 / 몰리가 그녀의 이름이었죠.",
               "vocab": []
             },
             {
@@ -9799,7 +9799,7 @@
             {
               "id": 4,
               "speaker": "Ben",
-              "en": "Not long enough. 42 years.",
+              "en": "Not long enough. / 42 years.",
               "koLiteral": "충분히 길진 않았어요 / 42년이요.",
               "vocab": []
             },
@@ -9832,8 +9832,8 @@
             {
               "id": 8,
               "speaker": "Ben",
-              "en": "Well / we did that. / We met / when we were 20. / Well / I was 20. / She was 19. / And what was amazing is / she never really changed. / That's a hard thing to pull off. / She handled life like it was easy. / Always. / Even / when it wasn't.",
-              "koLiteral": "음, 우린 그렇게 했어요 / 스무 살 때 만났죠 / 내가 스무 살, 아내가 열아홉 살 / 놀라운 건, 아내는 정말 한 번도 변하지 않았다는 거예요 / 해내기 힘든 일이죠 / 삶을 마치 쉬운 일인 것처럼 다뤘어요, 항상 / 그렇지 않을 때조차도요.",
+              "en": "Well, we did that. / We met when we were 20. / Well, I was 20. / She was 19. / And what was amazing is, she never really changed. / That's a hard thing to pull off. / She handled life like it was easy. / Always. / Even when it wasn't.",
+              "koLiteral": "음, 우린 그렇게 했어요 / 스무 살 때 만났죠 / 음, 내가 스무 살이었어요 / 아내가 열아홉 살이었죠 / 그리고 놀라운 건, 아내는 정말로 변하지 않았다는 거예요 / 해내기 힘든 일이죠 / 삶을 마치 쉬운 일인 것처럼 다뤘어요 / 항상 / 그렇지 않을 때조차도요.",
               "vocab": [
                 {
                   "term": "pull off",
@@ -9848,8 +9848,8 @@
             {
               "id": 9,
               "speaker": "Jules",
-              "en": "God / I envy that. / Are you hungry? / We have gummy bears, chocolate chips, Pringles. / Yup. / I'm just gonna bring the whole thing.",
-              "koLiteral": "세상에, 정말 부럽네요 / 배고파요? / 곰 젤리, 초콜릿 칩, 프링글스가 있어요 / 네, 그냥 통째로 다 가져올래요.",
+              "en": "God, I envy that. / Are you hungry? / We have gummy bears, chocolate chips, Pringles. / Yup. / I'm just gonna bring the whole thing.",
+              "koLiteral": "세상에, 정말 부럽네요 / 배고파요? / 곰 젤리, 초콜릿 칩, 프링글스가 있어요 / 네 / 그냥 통째로 다 가져올래요.",
               "vocab": [
                 {
                   "term": "envy",
@@ -9872,7 +9872,7 @@
             {
               "id": 11,
               "speaker": "Jules",
-              "en": "Benjamin / I run a very big Internet company. / Let's go crazy.",
+              "en": "Benjamin, I run a very big Internet company. / Let's go crazy.",
               "koLiteral": "벤자민, 나 아주 큰 인터넷 회사 운영하잖아요 / 한번 펑펑 써보자고요.",
               "vocab": [
                 {
@@ -9911,7 +9911,7 @@
             {
               "id": 3,
               "speaker": "Jules",
-              "en": "Yeah / So... / I got a weird one for you. / Matt is cheating on me.",
+              "en": "Yeah, So... I got a weird one for you. / Matt is cheating on me.",
               "koLiteral": "네, 그래서... 좀 이상한 얘기가 하나 있어요 / 맷이 바람을 피우고 있어요.",
               "vocab": [
                 {
@@ -9930,7 +9930,7 @@
             {
               "id": 5,
               "speaker": "Jules",
-              "en": "What does that mean? / Wait / you know about this?",
+              "en": "What does that mean? / Wait, you know about this?",
               "koLiteral": "그게 무슨 말이에요? / 잠깐, 당신도 이걸 알고 있었어요?",
               "vocab": []
             },
@@ -9951,8 +9951,8 @@
             {
               "id": 8,
               "speaker": "Ben",
-              "en": "Yesterday. / I'm sorry. / I mean / it was an accident that I saw them, / but I did.",
-              "koLiteral": "어제요 / 미안해요 / 우연히 본 거였지만, 봤어요.",
+              "en": "Yesterday. / I'm sorry. / I mean, it was an accident that I saw them, but I did.",
+              "koLiteral": "어제요 / 미안해요 / 제 말은, 그들을 본 건 우연이었지만, 봤어요.",
               "vocab": []
             },
             {
@@ -9977,8 +9977,8 @@
             {
               "id": 11,
               "speaker": "Jules",
-              "en": "For, like, 18 days. / She's a mom at Paige's school. / It's still so hard for me to grasp. / I was in the kitchen making sandwiches / and his phone was there. / He was upstairs with Paige, / and he was getting all these text messages. / And I don't know why, / but I read them. / It was not good.",
-              "koLiteral": "한 18일쯤 됐어요 / 페이지 학교 엄마예요 / 아직도 이해하기가 너무 어려워요 / 부엌에서 샌드위치를 만들고 있었는데 그 사람 휴대폰이 거기 있었어요 / 위층에서 페이지랑 있었고 문자가 계속 왔어요 / 왜 그랬는지 모르겠지만 읽어봤는데, 좋지 않았어요.",
+              "en": "For, like, 18 days. / She's a mom at Paige's school. / It's still so hard for me to grasp. / I was in the kitchen making sandwiches, / and his phone was there. / He was upstairs with Paige, / and he was getting all these text messages. / And I don't know why, but I read them. / It was not good.",
+              "koLiteral": "한 18일쯤 됐어요 / 페이지 학교 엄마예요 / 여전히 제가 이해하기가 너무 어려워요 / 부엌에서 샌드위치를 만들고 있었는데 / 그 사람 휴대폰이 거기 있었어요 / 그는 위층에 페이지랑 있었고 / 이 모든 문자 메시지들을 받고 있었어요 / 그리고 왜 그랬는지 모르겠지만, 읽어봤어요 / 좋지 않았어요.",
               "vocab": [
                 {
                   "term": "grasp",
@@ -9996,8 +9996,8 @@
             {
               "id": 13,
               "speaker": "Jules",
-              "en": "No. 'Cause, honestly / I'm not ready to deal with it. / I would like to be a little less devastated, / if that is possible. / It's classic, / though, isn't it? / The successful wife. / The husband feels like his manhood is threatened, / so he acts out. / Girlfriend / I guess, makes him feel more like a man. / Sometimes I'm not sure I know how to do that.",
-              "koLiteral": "아니요 / 솔직히 감당할 준비가 안 됐거든요 / 가능하다면 조금 덜 무너진 상태이고 싶어요 / 전형적인 얘기죠, 그쵸? / 성공한 아내, 남편은 남성성이 위협받는다고 느껴서 일탈하는 거예요 / 여자친구가 더 남자답게 느끼게 해주나 보죠 / 가끔은 내가 그걸 어떻게 하는지 모르겠어요.",
+              "en": "No. / 'Cause, honestly, I'm not ready to deal with it. / I would like to be a little less devastated, / if that is possible. / It's classic, though, isn't it? / The successful wife. / The husband feels like his manhood is threatened, / so he acts out. / Girlfriend, I guess, makes him feel more like a man. / Sometimes I'm not sure I know how to do that.",
+              "koLiteral": "아니요 / 솔직히 이걸 감당할 준비가 안 됐거든요 / 조금 덜 무너진 상태이고 싶어요 / 그게 가능하다면요 / 그래도 전형적이죠, 그쵸? / 성공한 아내 / 남편은 자기 남성성이 위협받는다고 느끼고 / 그래서 일탈하는 거예요 / 여자친구가, 내 생각엔, 그를 더 남자처럼 느끼게 해주나 보죠 / 가끔은 내가 그걸 어떻게 하는지 잘 모르겠어요.",
               "vocab": [
                 {
                   "term": "deal with",
@@ -10021,7 +10021,7 @@
               "id": 14,
               "speaker": "Ben",
               "en": "Hold on, hold on, hold on. / Wait, wait, wait. / You're not actually taking the rap for any of this, are you?",
-              "koLiteral": "잠깐만요, 잠깐, 잠깐 / 지금 이 일에 대해 본인 탓으로 돌리고 있는 건 아니죠?",
+              "koLiteral": "잠깐만요, 잠깐만요, 잠깐만요 / 기다려요, 기다려요, 기다려요 / 이 일 중 어느 것이라도 실제로 본인 탓으로 뒤집어쓰고 계신 건 아니죠?",
               "vocab": [
                 {
                   "term": "take the rap for ~",
@@ -10032,8 +10032,8 @@
             {
               "id": 15,
               "speaker": "Jules",
-              "en": "No! / No, no. / He is the one doing something wrong. / I get that. / Monogam-ish is not what I'm / after. / I'm just... / I'm taking a sec, / and I'm hoping that it's just a horrible lapse in judgment and not, like, love. / And / once he moves through this / we will eventually be able to be okay again. / What do you think about that? / Clearly you don't think that's a possible thing.",
-              "koLiteral": "아니요! 잘못한 건 그 사람이에요, 알아요 / '어느 정도만 일부일처' 같은 건 내가 원하는 게 아니에요 / 그냥 잠깐 시간을 가지면서 이게 사랑이 아니라 끔찍한 판단 착오이길 바라는 거예요 / 이걸 지나고 나면 결국 다시 괜찮아질 수 있을 거라고요 / 어떻게 생각해요? / 분명히 가능한 일이라고 생각 안 하시는군요.",
+              "en": "No! No, no. / He is the one doing something wrong. / I get that. / Monogam-ish is not what I'm after. / I'm just... I'm taking a sec, / and I'm hoping that it's just a horrible lapse in judgment and not, like, love. / And once he moves through this, / we will eventually be able to be okay again. / What do you think about that? / Clearly you don't think that's a possible thing.",
+              "koLiteral": "아니요! 아니, 아니요 / 잘못을 저지른 건 그 사람이에요 / 그건 알아요 / '어느 정도만 일부일처'는 내가 추구하는 게 아니에요 / 그냥... 잠깐 시간을 갖고 있어요 / 그리고 이게 사랑 같은 게 아니라 그저 끔찍한 판단 착오이길 바라고 있어요 / 일단 그가 이걸 지나고 나면 / 우린 결국 다시 괜찮아질 수 있을 거예요 / 거기에 대해 어떻게 생각해요? / 분명히 그게 가능한 일이라고 생각 안 하시는군요.",
               "vocab": [
                 {
                   "term": "be after",
@@ -10064,8 +10064,8 @@
             {
               "id": 17,
               "speaker": "Jules",
-              "en": "I get that. / I get not everybody could do that, / but everybody's not us. / I have faith in us / because I believe he still loves me. / And / you know / we've been going through so much that... / God / I wish your expressions weren't so transparent. / Some couples do survive these things / you know. / I Googled it, \"Staying together / after the affair\" / And a lot of couples / I mean, a lot stay together. / And anyway / there is something to be said about moving through it and focusing on us and not on the affair. / I don't wanna give up on him. / I know him, / and I know he knows better. / But I am only human, / and I am so mad at him. / You know / so much has happened to us so fast. / I think part of me was even expecting this. / Like / you know / he was the more successful one / when we started out.",
-              "koLiteral": "알아요 / 다들 그렇게 할 수 있는 건 아니지만, 모두가 우리 같진 않잖아요 / 그 사람이 여전히 날 사랑한다고 믿으니까 우리에 대한 믿음이 있어요 / 우리 너무 많은 일을 겪어와서... 세상에, 당신 표정이 그렇게 투명하지 않았으면 좋겠어요 / 어떤 부부들은 이런 걸 이겨내요 / 검색해 봤어요, '외도 후에도 함께 사는 법' / 정말 많은 부부가 계속 같이 살더라고요 / 어쨌든 이걸 넘겨서 외도가 아닌 우리에게 집중하는 것에도 의미가 있어요 / 그 사람을 포기하고 싶지 않아요 / 난 그를 알고, 그게 잘못이란 걸 아는 사람이란 것도 알아요 / 하지만 나도 사람이라서 정말 화가 나요 / 우리에게 너무 많은 일이 너무 빨리 일어났어요 / 어느 정도는 이걸 예상하고 있었는지도 몰라요 / 처음 시작할 때는 그 사람이 더 성공한 쪽이었거든요.",
+              "en": "I get that. / I get not everybody could do that, / but everybody's not us. / I have faith in / us because I believe he still loves me. / And, you know, we've been going through so much that... / God, I wish your expressions weren't so transparent. / Some couples do survive these things, you know. / I Googled it, \"Staying together after the affair\" / And a lot of couples, I mean, a lot stay together. / And anyway, there is something to be said about moving through it and focusing on us and not on the affair. / I don't wanna give up on him. / I know him, / and I know he knows better. / But I am only human, / and I am so mad at him. / You know, so much has happened to us so fast. / I think part of me was even expecting this. / Like, you know, he was the more successful one when we started out.",
+              "koLiteral": "알아요 / 모두가 그렇게 할 수 있는 건 아니라는 거 알지만 / 모두가 우리 같진 않잖아요 / 우리에 대한 믿음이 있어요 / 그 사람이 여전히 날 사랑한다고 믿으니까 / 우리 너무 많은 일을 겪어와서... / 세상에, 당신 표정이 그렇게 투명하지 않았으면 좋겠어요 / 어떤 부부들은 이런 걸 이겨내요 / 검색해 봤어요, '외도 후에도 함께 사는 법' / 정말 많은 부부가 계속 같이 살더라고요 / 어쨌든 이걸 넘겨서 외도가 아닌 우리에게 집중하는 것에도 의미가 있어요 / 그 사람을 포기하고 싶지 않아요 / 난 그를 알고 / 그게 잘못이란 걸 아는 사람이란 것도 알아요 / 하지만 나도 사람이라서 / 정말 화가 나요 / 우리에게 너무 많은 일이 너무 빨리 일어났어요 / 어느 정도는 이걸 예상하고 있었는지도 몰라요 / 처음 시작할 때는 그 사람이 더 성공한 쪽이었거든요.",
               "vocab": [
                 {
                   "term": "transparent",
@@ -10091,8 +10091,8 @@
             {
               "id": 19,
               "speaker": "Jules",
-              "en": "Yeah / he was. / He was a rising star. / And he bowed out / so that I could do this. / He was amazing. / It was all his idea. / I'm sure that's why I'm even considering this whole CEO thing, thinking maybe someone else coming in will help me get my life back on track.",
-              "koLiteral": "네, 그랬어요 / 떠오르는 유망주였죠 / 그리고 내가 이 일을 할 수 있도록 물러나 줬어요 / 정말 멋졌어요, 다 그 사람 아이디어였죠 / 내가 이 CEO 문제를 고민하는 것도 그래서일 거예요 / 다른 사람이 들어오면 내 삶을 제자리로 돌리는 데 도움이 될까 싶어서요.",
+              "en": "Yeah, he was. / He was a rising star. / And he bowed out so that I could do this. / He was amazing. / It was all his idea. / I'm sure that's why I'm even considering this whole CEO thing, / thinking maybe someone else coming in will help me get my life back on track.",
+              "koLiteral": "네, 그랬어요 / 떠오르는 유망주였죠 / 그리고 내가 이 일을 할 수 있도록 물러나 줬어요 / 정말 멋졌어요 / 다 그 사람 아이디어였죠 / 내가 이 CEO 문제를 고민하는 것도 그래서일 거예요 / 다른 사람이 들어오면 내 삶을 제자리로 돌리는 데 도움이 될까 싶어서요.",
               "vocab": [
                 {
                   "term": "rising star",
@@ -10111,8 +10111,8 @@
             {
               "id": 20,
               "speaker": "Ben",
-              "en": "Okay / that's it. / I hate to be the feminist here, between the two of us, / but you should be able to have a huge career and be who you are without having to accept that your husband is having an affair as some kinda payback.",
-              "koLiteral": "좋아요, 여기까지요 / 우리 둘 사이에 제가 페미니스트 역할을 하긴 싫지만 / 당신은 남편의 외도를 일종의 대가처럼 받아들이지 않고도 / 큰 커리어를 쌓고 자기 자신으로 살 수 있어야 해요.",
+              "en": "Okay, that's it. / I hate to be the feminist here, between the two of us, / but you should be able to have a huge career and be who you are / without having to accept that your husband is having an affair as some kinda payback.",
+              "koLiteral": "좋아요, 여기까지요 / 우리 둘 사이에 제가 페미니스트 역할을 하긴 싫지만 / 하지만 당신은 큰 커리어를 쌓고 자기 자신으로 살 수 있어야 해요 / 남편이 외도를 하고 있다는 걸 일종의 대가처럼 받아들일 필요 없이.",
               "vocab": [
                 {
                   "term": "payback",
@@ -10124,7 +10124,7 @@
               "id": 21,
               "speaker": "Jules",
               "en": "Right on.",
-              "koLiteral": "정확해요 / 맞아요.",
+              "koLiteral": "정확해요(맞아요).",
               "vocab": [
                 {
                   "term": "right on",
@@ -10154,7 +10154,7 @@
             {
               "id": 24,
               "speaker": "Ben",
-              "en": "No / it isn't. / Not always. / And I'm not so sure I'd be so forgiving.",
+              "en": "No, it isn't. / Not always. / And I'm not so sure I'd be so forgiving.",
               "koLiteral": "아뇨, 그렇지 않아요 / 항상 그렇진 않아요 / 그리고 저라면 그렇게 너그럽게 용서할 수 있을지 모르겠네요.",
               "vocab": [
                 {
@@ -10166,7 +10166,7 @@
             {
               "id": 25,
               "speaker": "Jules",
-              "en": "I am not so forgiving. / I'm saying that I could potentially be forgiving. / But don't think that I don't feel what's going on here. / It's crushing. / And / when I think of Paige...",
+              "en": "I am not so forgiving. / I'm saying that I could potentially be forgiving. / But don't think that I don't feel what's going on here. / It's crushing. / And when I think of Paige...",
               "koLiteral": "나도 그렇게 잘 용서하는 사람 아니에요 / 잠재적으로 용서할 수도 있다는 말이에요 / 지금 여기서 벌어지는 일을 내가 못 느끼는 줄 알지 마세요 / 무너질 것 같아요 / 그리고 페이지를 생각하면...",
               "vocab": [
                 {
@@ -10195,7 +10195,7 @@
             {
               "id": 1,
               "speaker": "Jules",
-              "en": "Also, / if we got divorced / he'd remarry. / Maybe not to this girl, / but someone. / And we both know I'm not easy. / So I could be, like, single forever / which means that... / Forgive me, / but this does keep me up in the middle of the night.",
+              "en": "Also, if we got divorced, he'd remarry. / Maybe not to this girl, but someone. / And we both know I'm not easy. / So I could be, like, single forever, which means that... / Forgive me, but this does keep me up in the middle of the night.",
               "koLiteral": "그리고 이혼하면 그 사람은 재혼할 거예요 / 이 여자는 아닐지 몰라도 누군가와요 / 그리고 우리 둘 다 내가 쉬운 사람이 아니란 걸 알잖아요 / 그래서 평생 혼자일 수도 있는데, 그 말은... / 이해해 줘요, 근데 이 생각이 한밤중에 날 잠 못 들게 해요.",
               "vocab": [
                 {
@@ -10218,8 +10218,8 @@
             {
               "id": 3,
               "speaker": "Jules",
-              "en": "That I don't wanna be buried alone. / Paige'll be with her husband / and Matt'll be with his new family, / and I will be buried with strangers. / I will be buried in the strangers singles section of the cemetery. / Not that / that is a reason to stay together. / But it's just / you know, a scary sidebar.",
-              "koLiteral": "혼자 묻히기 싫다는 거요 / 페이지는 남편이랑, 맷은 새 가족이랑 있을 텐데 / 나는 모르는 사람들이랑 묻히겠죠 / 묘지의 '모르는 독신자 구역'에 묻힐 거예요 / 그게 같이 있어야 할 이유라는 건 아니지만 / 그냥 무서운 곁가지 생각이랄까요.",
+              "en": "That I don't wanna be buried alone. / Paige'll be with her husband, / and Matt'll be with his new family, / and I will be buried with strangers. / I will be buried in the strangers singles section of the cemetery. / Not that, that is a reason to stay together. / But it's just, you know, a scary sidebar.",
+              "koLiteral": "혼자 묻히기 싫다는 거요 / 페이지는 남편이랑 있을 거고 / 맷은 새 가족이랑 있을 텐데 / 나는 모르는 사람들이랑 묻힐 거예요 / 묘지의 '모르는 독신자 구역'에 묻힐 거예요 / 그게 같이 있어야 할 이유라는 건 아니지만 / 그냥 무서운 곁가지 생각이랄까요.",
               "vocab": [
                 {
                   "term": "be buried",
@@ -10250,7 +10250,7 @@
             {
               "id": 5,
               "speaker": "Jules",
-              "en": "Oh. / Thank you so much. / That is... / And to think I didn't even wanna hire you.",
+              "en": "Oh. Thank you so much. / That is... / And to think I didn't even wanna hire you.",
               "koLiteral": "오, 정말 고마워요 / 그건 정말... / 심지어 내가 당신을 고용하고 싶어 하지도 않았었다니.",
               "vocab": [
                 {
@@ -10274,7 +10274,7 @@
             {
               "id": 7,
               "speaker": "Jules",
-              "en": "You wanna watch TV? / Just for a few minutes?",
+              "en": "You wanna watch TV? Just / for a few minutes?",
               "koLiteral": "TV 볼래요? / 잠깐 몇 분만요?",
               "vocab": []
             },
@@ -10314,7 +10314,7 @@
               "id": 3,
               "speaker": "Jules",
               "en": "He said all the right things. / He said that no one knows About The Fit like me. / That he doesn't wanna remove the soul of the company. / He said that he doesn't have a plan. / He wants to watch us and see what works. / He was polite and respectful and super smart. / And I hired him.",
-              "koLiteral": "딱 듣기 좋은 말들만 하더군요 / 나만큼 About The Fit을 잘 아는 사람은 없다고 했어요 / 회사의 영혼을 없애고 싶지 않다고요 / 계획 같은 건 없고, 우릴 지켜보면서 뭐가 먹히는지 보고 싶다고 했어요 / 예의 바르고 존중할 줄 알고 엄청 똑똑했어요 / 그래서 채용했어요.",
+              "koLiteral": "딱 듣기 좋은 말들만 하더군요 / 나만큼 About The Fit을 잘 아는 사람은 없다고 했어요 / 회사의 영혼을 없애고 싶지 않다고요 / 계획 같은 건 없다고 했어요 / 우릴 지켜보면서 뭐가 먹히는지 보고 싶다고 했어요 / 예의 바르고 존중할 줄 알고 엄청 똑똑했어요 / 그래서 채용했어요.",
               "vocab": [
                 {
                   "term": "say all the right things",
@@ -10350,8 +10350,8 @@
             {
               "id": 7,
               "speaker": "Jules",
-              "en": "He told me to sleep on it / and that we'd talk tomorrow, / but I said the job was his. / We shook hands on it. / You know, / if we disagree / he's the tiebreaker?",
-              "koLiteral": "하룻밤 자며 고민해 보고 내일 얘기하자고 했지만, 그 자리는 당신 거라고 했어요 / 악수까지 했죠 / 있잖아요, 의견이 갈리면 그 사람이 최종 결정권자가 되는 거겠죠?",
+              "en": "He told me to sleep on it and that we'd talk tomorrow, / but I said the job was his. / We shook hands on it. / You know, if we disagree, he's the tiebreaker?",
+              "koLiteral": "하룻밤 자며 고민해 보고 내일 얘기하자고 했지만 / 그 자리는 당신 거라고 했어요 / 악수까지 했죠 / 있잖아요, 의견이 갈리면 그 사람이 최종 결정권자가 되는 거겠죠?",
               "vocab": [
                 {
                   "term": "sleep on it",
@@ -10403,14 +10403,14 @@
             {
               "id": 12,
               "speaker": "Matt",
-              "en": "I just made mint tea. / Ah. / So... / Yes? / No?",
+              "en": "I just made mint tea. / Ah. So... Yes? No?",
               "koLiteral": "방금 민트 차를 끓였거든 / 아, 그래서... 예스야, 노야?",
               "vocab": []
             },
             {
               "id": 13,
               "speaker": "Jules",
-              "en": "I did it. / I liked him. / And, uh / I offered him the job.",
+              "en": "I did it. / I liked him. And, uh, I offered him the job.",
               "koLiteral": "했어 / 마음에 들었고, 어, 그 사람한테 자리를 제안했어.",
               "vocab": []
             },
@@ -10438,7 +10438,7 @@
             {
               "id": 17,
               "speaker": "Jules",
-              "en": "Yeah. / I think it'll be good for us. / Do we have any, like, real booze, like vodka or something?",
+              "en": "Yeah. I think it'll be good for us. / Do we have any, like, real booze, like vodka or something?",
               "koLiteral": "응, 우리한테 좋을 것 같아 / 집에 보드카 같은 진짜 독한 술 좀 있어?",
               "vocab": [
                 {
@@ -10457,8 +10457,8 @@
             {
               "id": 19,
               "speaker": "Jules",
-              "en": "You and me, us. / I figure / if someone else can call some of the shots at work, then maybe we can get back to where we were 18 months ago. / They say you can't put a genie back in the bottle, / but we can try, right?",
-              "koLiteral": "너랑 나, 우리 / 다른 사람이 회사에서 결정권을 좀 나눠 가지면, 어쩌면 18개월 전으로 돌아갈 수 있을지도 모르잖아 / 병에서 나온 지니를 다시 집어넣을 순 없다고들 하지만, 노력은 해볼 수 있잖아, 그치?",
+              "en": "You and me, us. / I figure if someone else can call some of the shots at work, / then maybe we can get back to where we were 18 months ago. / They say you can't put a genie back in the bottle, / but we can try, right?",
+              "koLiteral": "너랑 나, 우리 / 다른 사람이 회사에서 결정권을 좀 나눠 가지면 / 어쩌면 18개월 전으로 돌아갈 수 있을지도 모르잖아 / 병에서 나온 지니를 다시 집어넣을 순 없다고들 하지만 / 노력은 해볼 수 있잖아, 그치?",
               "vocab": [
                 {
                   "term": "call the shots",
@@ -10486,14 +10486,14 @@
             {
               "id": 2,
               "speaker": "Jules",
-              "en": "Hi. / Wait / you live here?",
+              "en": "Hi. / Wait, you live here?",
               "koLiteral": "안녕 / 잠깐, 너 여기 살아?",
               "vocab": []
             },
             {
               "id": 3,
               "speaker": "Davis",
-              "en": "Yeah, Ben's been putting me up / until I can find a place. / Oh, should I let him know that you're here?",
+              "en": "Yeah, Ben's been putting me up until I can find a place. / Oh, should I let him know that you're here?",
               "koLiteral": "네, 집 구할 때까지 벤이 저를 재워주고 계세요 / 오, 오셨다고 벤에게 알려드릴까요?",
               "vocab": [
                 {
@@ -10527,7 +10527,7 @@
               "id": 7,
               "speaker": "Fiona",
               "en": "Jules! / Come on in. / I'm just on my way to work. / Ben's right in here. / I'll let you two talk. / See ya.",
-              "koLiteral": "줄스! 들어와요 / 난 막 출근하던 길이었어요 / 벤은 바로 여기 안에 있어요 / 둘이 얘기해요, 이따 봐요.",
+              "koLiteral": "줄스! / 들어와요 / 난 막 출근하던 길이었어요 / 벤은 바로 여기 안에 있어요 / 둘이 얘기하게 둘게요 / 이따 봐요.",
               "vocab": [
                 {
                   "term": "on one's way to ~",
@@ -10565,7 +10565,7 @@
               "id": 11,
               "speaker": "Ben",
               "en": "She's a great gal. / She surprised me last night. / She brought over dinner. / It's brand-new.",
-              "koLiteral": "멋진 여성분이에요 / 어젯밤에 깜짝 방문해서 저녁을 가져오셨어요 / 이제 막 시작된 거예요.",
+              "koLiteral": "멋진 여성분이에요 / 어젯밤에 깜짝 방문했어요 / 저녁을 가져오셨어요 / 이제 막 시작된 거예요.",
               "vocab": [
                 {
                   "term": "gal",
@@ -10594,7 +10594,7 @@
             {
               "id": 14,
               "speaker": "Jules",
-              "en": "So I was ready kinda early this morning, / since about 4:00. / And Matt and Paige left an hour ago for a field trip, / so I thought I'd come by. / I hope that's okay.",
+              "en": "So I was ready kinda early this morning, since about 4:00. / And Matt and Paige left an hour ago for a field trip, so I thought I'd come by. / I hope that's okay.",
               "koLiteral": "오늘 아침에 좀 일찍 준비가 끝났어요, 4시쯤부터요 / 그리고 맷이랑 페이지가 한 시간 전에 현장 학습으로 떠나서 들러봤어요 / 괜찮길 바라요.",
               "vocab": [
                 {
@@ -10618,7 +10618,7 @@
               "id": 16,
               "speaker": "Jules",
               "en": "I just wanted to say I slept on it. / I haven't called Townsend yet, / but I still feel like it's the right thing to do.",
-              "koLiteral": "그냥 하룻밤 자며 고민해 봤다고 말하고 싶었어요 / 타운센드한테 아직 전화는 안 했지만, 여전히 맞는 결정인 것 같아요.",
+              "koLiteral": "그냥 하룻밤 자며 고민해 봤다고 말하고 싶었어요 / 타운젠드한테 아직 전화는 안 했지만 / 여전히 맞는 결정인 것 같아요.",
               "vocab": []
             },
             {
@@ -10657,8 +10657,8 @@
             {
               "id": 21,
               "speaker": "Ben",
-              "en": "Yeah. / Okay, well / I stood in the back, / and I watched you show the workers how to fold and box the clothes. / I knew then that was why ATF was a success. / No one else is ever gonna have that kind of commitment to your company, Jules. / To me / it's pretty simple. / About The Fit needs you / and / if you don't mind me saying / you need it. / Someone may come in with more experience than you, / but they're never gonna know what you know. / I never had anything like this in my life. / Not many people do. / This big, beautiful, exciting thing that you created. / It's a dream, isn't it? / And you're gonna give that up in the hopes that your husband will stop having an affair? / I don't see how that adds up. / You should feel nothing / but great about what you've done. / And I'd hate to see you let anyone take that away from you. / I guess you came over here / because you wanted to hear some of this.",
-              "koLiteral": "음, 그때 제가 뒤에 서서 당신이 직원들에게 옷을 접고 상자에 넣는 법을 가르치는 걸 지켜봤어요 / 그때 알았죠, 그게 ATF가 성공한 이유라는 걸요 / 줄스, 다른 누구도 당신만큼 회사에 그런 헌신을 갖지 못할 거예요 / 저한텐 꽤 단순해요 / About The Fit은 당신이 필요하고, 실례가 안 된다면 당신도 회사가 필요해요 / 당신보다 경험 많은 사람이 올 순 있어도, 당신이 아는 걸 알 수는 없을 거예요 / 저는 제 평생 이런 걸 가져본 적이 없어요 / 그런 사람은 많지 않아요 / 당신이 만든 이 크고 아름답고 신나는 것 / 꿈만 같지 않나요? / 그런데 남편이 바람을 멈출지도 모른다는 희망 때문에 그걸 포기하겠다고요? / 그게 어떻게 앞뒤가 맞는지 모르겠네요 / 당신은 자신이 해낸 일에 대해 자부심만 느껴야 해요 / 누구든 당신에게서 그걸 앗아가게 두는 걸 보고 싶지 않아요 / 아마 이런 말을 좀 듣고 싶어서 여기 온 거겠죠.",
+              "en": "Yeah. Okay, well, I stood in the back, and I watched you show the workers how to fold and box the clothes. / I knew then that was why ATF was a success. / No one else is ever gonna have that kind of commitment to your company, Jules. / To me, it's pretty simple. / About The Fit needs you, and if you don't mind me saying, you need it. / Someone may come in with more experience than you, / but they're never gonna know what you know. / I never had anything like this in my life. / Not many people do. / This big, beautiful, exciting thing that you created. / It's a dream, isn't it? / And you're gonna give that up in the hopes that your husband will stop having an affair? / I don't see how that adds up. / You should feel nothing but great about what you've done. / And I'd hate to see you let anyone take that away from you. / I guess you came over here because you wanted to hear some of this.",
+              "koLiteral": "음, 그때 제가 뒤에 서서 당신이 직원들에게 옷을 접고 상자에 넣는 법을 가르치는 걸 지켜봤어요 / 그때 알았죠, 그게 ATF가 성공한 이유라는 걸요 / 줄스, 다른 누구도 당신만큼 회사에 그런 헌신을 갖지 못할 거예요 / 저한텐 꽤 단순해요 / About The Fit은 당신이 필요하고, 실례가 안 된다면 당신도 회사가 필요해요 / 당신보다 경험 많은 사람이 올 순 있어도 / 당신이 아는 걸 알 수는 없을 거예요 / 저는 제 평생 이런 걸 가져본 적이 없어요 / 그런 사람은 많지 않아요 / 당신이 만든 이 크고 아름답고 신나는 것 / 꿈만 같지 않나요? / 그런데 남편이 바람을 멈출지도 모른다는 희망 때문에 그걸 포기하겠다고요? / 그게 어떻게 앞뒤가 맞는지 모르겠네요 / 당신은 자신이 해낸 일에 대해 자부심만 느껴야 해요 / 누구든 당신에게서 그걸 앗아가게 두는 걸 보고 싶지 않아요 / 아마 이런 말을 좀 듣고 싶어서 여기 온 거겠죠.",
               "vocab": [
                 {
                   "term": "commitment",
@@ -10681,7 +10681,7 @@
             {
               "id": 22,
               "speaker": "Jules",
-              "en": "Yes. / And maybe also / because you're my...",
+              "en": "Yes. / And maybe also because you're my...",
               "koLiteral": "네 / 그리고 아마 당신이 나의...",
               "vocab": []
             },
@@ -10695,8 +10695,8 @@
             {
               "id": 24,
               "speaker": "Jules",
-              "en": "Well, I was gonna say intern/best friend. But there's no need to get all sentimental about it, even though we could potentially be buried together. Can't get closer than that. It's moments like this when you need someone you know you can count on. So thank you. I like your house so much, by the way.",
-              "koLiteral": "음, 인턴 겸 베스트 프렌드라고 하려 했어요 / 그렇다고 너무 감상적이 될 필요는 없지만, 어쩌면 우리가 같이 묻힐 수도 있는 사이긴 하죠 / 그보다 더 가까워질 순 없잖아요 / 이럴 때야말로 의지할 수 있는 누군가가 필요한 순간이죠 / 그래서 고마워요 / 그나저나 집이 정말 마음에 드네요.",
+              "en": "Well, I was gonna say intern/best friend. / But there's no need to get all sentimental about it, / even though we could potentially be buried together. / Can't get closer than that. / It's moments like this when you need someone you know you can count on. / So thank you. / I like your house so much, by the way.",
+              "koLiteral": "음, 인턴 겸 베스트 프렌드라고 하려 했어요 / 그렇다고 너무 감상적이 될 필요는 없지만 / 어쩌면 우리가 같이 묻힐 수도 있는 사이긴 하죠 / 그보다 더 가까워질 순 없잖아요 / 이럴 때야말로 의지할 수 있는 누군가가 필요한 순간이죠 / 그래서 고마워요 / 그나저나 집이 정말 마음에 드네요.",
               "vocab": [
                 {
                   "term": "sentimental",
@@ -10711,7 +10711,7 @@
             {
               "id": 25,
               "speaker": "Ben",
-              "en": "Thanks. / So... / Shall we?",
+              "en": "Thanks. / So... Shall we?",
               "koLiteral": "고마워요 / 그럼... 갈까요?",
               "vocab": []
             },
@@ -10731,7 +10731,7 @@
             {
               "id": 1,
               "speaker": "Becky",
-              "en": "Welcome back / you two. / Jules / I have something cool to show you. / Do you remember taking a customer service call about a bride whose bridesmaids' dresses showed up in gray, / and we had the vendor remake them overnight and put them on a plane?",
+              "en": "Welcome back, you two. / Jules, I have something cool to show you. / Do you remember taking a customer service call about a bride whose bridesmaids' dresses showed up in gray, / and we had the vendor remake them overnight and put them on a plane?",
               "koLiteral": "두 분, 어서 오세요 / 줄스, 보여드릴 멋진 게 있어요 / 들러리 드레스가 회색으로 배송된 신부의 고객 상담 전화를 받으셨던 거 기억해요? / 업체에 시켜서 밤새 새로 만들어 비행기로 보냈던 거요?",
               "vocab": [
                 {
@@ -10747,7 +10747,7 @@
             {
               "id": 2,
               "speaker": "Jules",
-              "en": "Yeah. / Yeah. / Rachel.",
+              "en": "Yeah. Yeah. / Rachel.",
               "koLiteral": "응, 응 / 레이첼.",
               "vocab": []
             },
@@ -10768,7 +10768,7 @@
             {
               "id": 5,
               "speaker": "Becky",
-              "en": "Oh / and these just arrived from Mark Townsend. / Here.",
+              "en": "Oh, and these just arrived from Mark Townsend. / Here.",
               "koLiteral": "아, 그리고 이것들이 방금 마크 타운젠드에게서 도착했어요 / 여기요.",
               "vocab": []
             },
@@ -10776,7 +10776,7 @@
               "id": 6,
               "speaker": "Jules",
               "en": "Thanks. / Becky? / Give me Townsend's number, will you?",
-              "koLiteral": "고마워요 / 베키? 타운젠드 번호 좀 줄래요?",
+              "koLiteral": "고마워요 / 베키? / 타운젠드 번호 좀 줄래요?",
               "vocab": []
             },
             {
@@ -10797,7 +10797,7 @@
               "id": 9,
               "speaker": "Matt",
               "en": "I hope I'm not too late. / Don't do this for me, Jules. / Please? / Just do what feels right for you.",
-              "koLiteral": "내가 너무 늦지 않았길 바라 / 날 위해서 이러지 마, 줄스, 제발 / 그냥 네 마음에 옳다고 느껴지는 대로 해.",
+              "koLiteral": "내가 너무 늦지 않았길 바라 / 날 위해서 이러지 마, 줄스 / 제발? / 그냥 네 마음에 옳다고 느껴지는 대로 해.",
               "vocab": []
             },
             {
@@ -10838,8 +10838,8 @@
             {
               "id": 15,
               "speaker": "Matt",
-              "en": "No / it's over. / I can't tell you how sorry and ashamed I am. / I thought I could do it. / I thought I could be the guy that I told you I was going to be. / And then somewhere along the way... / I thought I was losing you. / But it was actually me. / I got lost. / It's a confusing world out there / and who I am got messed up for a minute. / And now I'm watching you ready to give all this up for me. / I will not let that happen. / I love you, / and I will do so much better / if you'll let me. / Please, Jules. / Let me make it right again.",
-              "koLiteral": "아니, 완전히 끝났어 / 내가 얼마나 미안하고 부끄러운지 말로 다 할 수 없어 / 할 수 있을 줄 알았어 / 너한테 약속했던 그런 남자가 될 수 있을 줄 알았지 / 그런데 가다 보니 어느 순간... 널 잃고 있다고 생각했어 / 하지만 사실은 나였어, 내가 길을 잃은 거였지 / 바깥세상은 혼란스럽고, 내가 누군지가 잠깐 엉망이 됐어 / 그런데 이제 네가 날 위해 이 모든 걸 포기하려는 걸 보고 있잖아 / 절대 그렇게 두지 않을 거야 / 사랑해, 허락해 준다면 훨씬 더 잘할게 / 제발, 줄스 / 내가 다시 바로잡게 해줘.",
+              "en": "No, it's over. / I can't tell you how sorry and ashamed I am. / I thought I could do it. / I thought I could be the guy that I told you I was going to be. / And then somewhere along the way... I thought I was losing you. / But it was actually me. I got lost. / It's a confusing world out there, / and who I am got messed up for a minute. / And now I'm watching you ready to give all this up for me. / I will not let that happen. / I love you, and I will do so much better if you'll let me. / Please, Jules. / Let me make it right again.",
+              "koLiteral": "아니, 완전히 끝났어 / 내가 얼마나 미안하고 부끄러운지 말로 다 할 수 없어 / 할 수 있을 줄 알았어 / 너한테 약속했던 그런 남자가 될 수 있을 줄 알았지 / 그런데 가다 보니 어느 순간... 널 잃고 있다고 생각했어 / 하지만 사실은 나였어, 내가 길을 잃은 거였지 / 바깥세상은 혼란스럽고 / 내가 누군지가 잠깐 엉망이 됐어 / 그런데 이제 네가 날 위해 이 모든 걸 포기하려는 걸 보고 있잖아 / 절대 그렇게 두지 않을 거야 / 사랑해, 허락해 준다면 훨씬 더 잘할게 / 제발, 줄스 / 내가 다시 바로잡게 해줘.",
               "vocab": [
                 {
                   "term": "ashamed",
@@ -10874,14 +10874,14 @@
             {
               "id": 17,
               "speaker": "Matt",
-              "en": "Have you called Townsend yet? / Because / if I've ever met anyone who doesn't need a boss that was you.",
+              "en": "Have you called Townsend yet? / Because if I've ever met anyone who doesn't need a boss that was you.",
               "koLiteral": "타운젠드한테 벌써 전화했어? / 왜냐면 내가 본 사람 중에 상사가 필요 없는 사람이 있다면 바로 너니까.",
               "vocab": []
             },
             {
               "id": 18,
               "speaker": "Jules",
-              "en": "I was just about to call him and tell him I changed my mind. / I mean / we're good here. / We're gonna make it. / I'm gonna make sure we make it.",
+              "en": "I was just about to call him and tell him I changed my mind. / I mean, we're good here. / We're gonna make it. / I'm gonna make sure we make it.",
               "koLiteral": "방금 전화해서 마음이 바뀌었다고 말하려던 참이었어 / 내 말은, 우리 여긴 괜찮아 / 우린 해낼 거야 / 내가 꼭 해내도록 만들 거야.",
               "vocab": [
                 {
@@ -10910,7 +10910,7 @@
             {
               "id": 1,
               "speaker": "Jules",
-              "en": "Oh. / Becky / where's Ben?",
+              "en": "Oh. / Becky, where's Ben?",
               "koLiteral": "오 / 베키, 벤은 어디 있어요?",
               "vocab": []
             },
@@ -10948,7 +10948,7 @@
             {
               "id": 5,
               "speaker": "Ben",
-              "en": "That's okay. / Here. / Extend your left arm, Jules. / Left knee up. / Mmm-hmm. / Breathe and relax for inner balance.",
+              "en": "That's okay. / Here. Extend your left arm, Jules. / Left knee up. / Mmm-hmm. / Breathe and relax for inner balance.",
               "koLiteral": "괜찮아요 / 자, 왼팔을 쭉 뻗어요, 줄스 / 왼쪽 무릎을 올리고요 / 음 / 내면의 균형을 위해 숨 쉬고 힘을 빼요.",
               "vocab": [
                 {
@@ -10985,7 +10985,7 @@
             {
               "id": 9,
               "speaker": "Ben",
-              "en": "Great. / Tell me / when we're done. / Breathe deeply, Jules. / That's it, out there. / This up.",
+              "en": "Great. / Tell me when we're done. / Breathe deeply, Jules. / That's it, out there. / This up.",
               "koLiteral": "좋아요 / 끝나면 얘기해 줘요 / 깊게 숨 쉬어요, 줄스 / 바로 그거예요, 저쪽으로 뻗고 / 이걸 올리고.",
               "vocab": [
                 {
