@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no" />
   <title>영화 스크립트 영어 학습</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -24,6 +24,9 @@
     };
   </script>
   <style>
+    html, body {
+      touch-action: pan-x pan-y;
+    }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Segoe UI", Roboto, sans-serif;
       -webkit-tap-highlight-color: transparent;
@@ -83,7 +86,7 @@
       </div>
       <div id="scriptList" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
       <p class="text-xs text-slate-500 dark:text-slate-400 pt-2">
-        - <code>index.html</code>과 같은 폴더의 JSON 파일을 자동으로 불러옵니다. 로컬에서 직접 열면 브라우저 보안 정책으로 불러오기가 제한될 수 있으니 웹 서버에서 실행해 주세요.
+- <code>index.html</code>과 같은 폴더의 JSON 파일을 자동으로 불러옵니다. 로컬에서 직접 열면 브라우저 보안 정책으로 불러오기가 제한될 수 있으니 웹 서버에서 실행해 주세요.
       </p>
     </section>
 
@@ -122,7 +125,7 @@
       <!-- 본문(원문/해석/단어) + 우측 컨트롤 바 레이아웃 -->
       <div class="flex flex-col-reverse sm:flex-row items-stretch sm:items-start gap-3">
         <!-- 학습 카드: 원문, 해석, 단어 설명에 집중 -->
-        <div id="studyCard" class="flex-1 min-w-0 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-8 shadow-sm space-y-6 select-text">
+        <div class="flex-1 min-w-0 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-8 shadow-sm space-y-6 select-text">
           <div class="flex items-center justify-between gap-2">
             <span id="lineSpeaker" class="inline-flex items-center px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-semibold text-sm"></span>
             <button id="btnMastered" class="text-xs sm:text-sm font-semibold px-3 py-1.5 rounded-full border transition">
@@ -255,8 +258,7 @@
       enFontIdx: Number.isNaN(savedFontIdx)
         ? DEFAULT_EN_FONT_IDX
         : Math.max(0, Math.min(EN_FONT_SIZES.length - 1, savedFontIdx)),
-      isSpeaking: false,
-      voices: []
+      isSpeaking: false
     };
 
     // 영어 원문 폰트 크기 적용
@@ -383,17 +385,6 @@
       return chunks
         .map(c => escapeHtml(c))
         .join('<span class="slash-mark">/</span>');
-    }
-
-    // 음성 목록 갱신
-    function updateVoices() {
-      if (!('speechSynthesis' in window)) return;
-      state.voices = window.speechSynthesis.getVoices();
-    }
-
-    if ('speechSynthesis' in window) {
-      updateVoices();
-      window.speechSynthesis.onvoiceschanged = updateVoices;
     }
 
     function setTtsUi(speaking) {
@@ -758,19 +749,11 @@
       }
     });
 
-    // 모바일 스와이프
-    let touchStartX = 0;
-    const studyCard = document.getElementById('studyCard');
-    studyCard.addEventListener('touchstart', (e) => {
-      touchStartX = e.changedTouches[0].screenX;
-    }, { passive: true });
-    studyCard.addEventListener('touchend', (e) => {
-      const diff = e.changedTouches[0].screenX - touchStartX;
-      if (Math.abs(diff) > 65) {
-        if (diff > 0) document.getElementById('btnPrev').click();
-        else document.getElementById('btnNext').click();
-      }
-    }, { passive: true });
+    // iOS Safari 핀치 확대/축소 차단
+    document.addEventListener('gesturestart', (e) => e.preventDefault(), { passive: false });
+    document.addEventListener('touchmove', (e) => {
+      if (e.touches.length > 1) e.preventDefault();
+    }, { passive: false });
 
     // 초기 실행
     renderScriptList();
