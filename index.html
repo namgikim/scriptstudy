@@ -101,11 +101,15 @@
 
     <!-- 2. Volume 목록 화면 -->
     <section id="viewVolumes" class="hidden space-y-4">
-      <div class="flex items-center justify-between">
+      <div class="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h2 id="volScriptTitle" class="text-xl font-bold"></h2>
           <p id="volScriptMeta" class="text-sm text-slate-500 dark:text-slate-400"></p>
         </div>
+        <button id="btnResumeVol" type="button" hidden class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold shadow-sm transition shrink-0">
+          <span>▶</span>
+          <span id="btnResumeVolLabel">이어보기</span>
+        </button>
       </div>
       <div id="volumeList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
     </section>
@@ -349,8 +353,43 @@
     });
 
     // 유틸: localStorage 키
+    const LAST_SCRIPT_KEY = 'study_lastScript';
     const getMasteredKey = (scriptId, vol) => `study_mastered_${scriptId}_v${vol}`;
     const getLastIdxKey = (scriptId, vol) => `study_lastIdx_${scriptId}_v${vol}`;
+    const getLastVolKey = (scriptId) => `study_lastVol_${scriptId}`;
+
+    function getLastScript() {
+      return localStorage.getItem(LAST_SCRIPT_KEY);
+    }
+
+    function saveLastScript(scriptId) {
+      if (!scriptId) return;
+      const val = String(scriptId);
+      if (localStorage.getItem(LAST_SCRIPT_KEY) !== val) {
+        localStorage.setItem(LAST_SCRIPT_KEY, val);
+        window.fbPushStudy?.();
+      }
+    }
+
+    function getLastVol(scriptId) {
+      return localStorage.getItem(getLastVolKey(scriptId));
+    }
+
+    function saveLastVol(scriptId, vol) {
+      const volKey = getLastVolKey(scriptId);
+      const scriptVal = String(scriptId);
+      const volVal = String(vol);
+      let changed = false;
+      if (localStorage.getItem(LAST_SCRIPT_KEY) !== scriptVal) {
+        localStorage.setItem(LAST_SCRIPT_KEY, scriptVal);
+        changed = true;
+      }
+      if (localStorage.getItem(volKey) !== volVal) {
+        localStorage.setItem(volKey, volVal);
+        changed = true;
+      }
+      if (changed) window.fbPushStudy?.();
+    }
 
     function getMasteredSet(scriptId, vol) {
       try {
@@ -367,8 +406,25 @@
 
     function saveLastIdx() {
       if (!state.currentScriptMeta || !state.currentVolObj) return;
-      localStorage.setItem(getLastIdxKey(state.currentScriptMeta.id, state.currentVolObj.vol), String(state.currentIndex));
-      window.fbPushStudy?.();
+      const scriptVal = String(state.currentScriptMeta.id);
+      const volVal = String(state.currentVolObj.vol);
+      const idxVal = String(state.currentIndex);
+      const idxKey = getLastIdxKey(scriptVal, volVal);
+      const volKey = getLastVolKey(scriptVal);
+      let changed = false;
+      if (localStorage.getItem(LAST_SCRIPT_KEY) !== scriptVal) {
+        localStorage.setItem(LAST_SCRIPT_KEY, scriptVal);
+        changed = true;
+      }
+      if (localStorage.getItem(volKey) !== volVal) {
+        localStorage.setItem(volKey, volVal);
+        changed = true;
+      }
+      if (localStorage.getItem(idxKey) !== idxVal) {
+        localStorage.setItem(idxKey, idxVal);
+        changed = true;
+      }
+      if (changed) window.fbPushStudy?.();
     }
 
     // 다크 모드 초기화
@@ -559,6 +615,7 @@
         renderVolumes();
       } else if (!document.getElementById('viewVolumes').classList.contains('hidden')) {
         showView('viewScripts', '스크립트 영어 학습', false);
+        renderScriptList();
       }
     });
 
@@ -566,20 +623,28 @@
     function renderScriptList() {
       const container = document.getElementById('scriptList');
       container.innerHTML = '';
+      const lastScriptId = getLastScript();
+
       SCRIPT_CATALOG.forEach(item => {
+        const isLast = lastScriptId !== null && item.id === lastScriptId;
         const card = document.createElement('button');
-        card.className = 'w-full text-left bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-brand-500 dark:hover:border-brand-500 rounded-2xl p-4 shadow-sm transition group';
+        card.className = `w-full text-left bg-white dark:bg-slate-900 border rounded-2xl p-4 shadow-sm transition group ${
+          isLast
+            ? 'border-brand-500 ring-1 ring-brand-500/20'
+            : 'border-slate-200 dark:border-slate-800 hover:border-brand-500 dark:hover:border-brand-500'
+        }`;
         card.innerHTML = `
           <div class="flex items-start gap-4">
             <img src="${escapeHtml(item.id)}.jpg" alt="${escapeHtml(item.title)} 포스터" class="w-20 aspect-[358/512] rounded-lg object-cover shrink-0 shadow-sm" />
-            <div class="min-w-0 flex-1">
+            <div class="min-w-0 flex-1 space-y-2">
               <div class="flex items-start justify-between gap-2">
                 <div class="min-w-0">
-                  <h3 class="text-lg font-bold group-hover:text-brand-600 dark:group-hover:text-brand-400 transition">${escapeHtml(item.title)}</h3>
+                  <h3 class="text-lg font-bold group-hover:text-brand-600 dark:group-hover:text-brand-100 transition">${escapeHtml(item.title)}</h3>
                   <p class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">${escapeHtml(item.subtitle)}</p>
                 </div>
                 <span class="text-xs px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium shrink-0">${escapeHtml(item.file)}</span>
               </div>
+              ${isLast ? '<div class="flex flex-wrap items-center gap-1.5"><span class="inline-flex items-center text-[11px] font-semibold px-2 py-0.5 rounded-full bg-brand-50 text-brand-700 dark:bg-brand-500/20 dark:text-brand-100">최근 본 스크립트</span></div>' : ''}
             </div>
           </div>
         `;
@@ -598,6 +663,7 @@
         const data = await res.json();
         state.currentScriptMeta = meta;
         state.scriptData = data;
+        saveLastScript(meta.id);
         renderVolumes();
       } catch (err) {
         showAlert(`"${meta.file}" 파일을 불러오지 못했습니다.\nJSON 파일이 index.html과 같은 폴더에 있는지 확인하고, 웹 서버에서 실행해 주세요.`);
@@ -611,23 +677,50 @@
       showView('viewVolumes', meta.title, true);
 
       document.getElementById('volScriptTitle').textContent = meta.title;
-      const totalVols = data.volumes?.length || 0;
-      document.getElementById('volScriptMeta').textContent = `${data.title || ''} · 총 ${totalVols}개 Volume`;
+      const vols = data.volumes || [];
+      document.getElementById('volScriptMeta').textContent = `${data.title || ''} · 총 ${vols.length}개 Volume`;
+
+      const lastVol = getLastVol(meta.id);
+      const lastVolObj = lastVol !== null ? vols.find(v => String(v.vol) === lastVol) : null;
+
+      // 상단 이어보기 버튼
+      const btnResume = document.getElementById('btnResumeVol');
+      if (lastVolObj) {
+        const lastLineCount = (lastVolObj.scenes || []).reduce((acc, sc) => acc + (sc.lines?.length || 0), 0);
+        const rawIdx = parseInt(localStorage.getItem(getLastIdxKey(meta.id, lastVolObj.vol)) || '0', 10);
+        const safeIdx = Number.isNaN(rawIdx) ? 0 : Math.max(0, Math.min(rawIdx, Math.max(0, lastLineCount - 1)));
+        document.getElementById('btnResumeVolLabel').textContent = lastLineCount
+          ? `Vol. ${lastVolObj.vol} 이어보기 (${safeIdx + 1}/${lastLineCount})`
+          : `Vol. ${lastVolObj.vol} 이어보기`;
+        btnResume.onclick = () => openVolume(lastVolObj);
+        btnResume.hidden = false;
+      } else {
+        btnResume.onclick = null;
+        btnResume.hidden = true;
+      }
 
       const container = document.getElementById('volumeList');
       container.innerHTML = '';
 
-      (data.volumes || []).forEach(v => {
+      vols.forEach(v => {
         const lineCount = (v.scenes || []).reduce((acc, sc) => acc + (sc.lines?.length || 0), 0);
         const mastered = getMasteredSet(meta.id, v.vol).size;
         const pct = lineCount ? Math.round((mastered / lineCount) * 100) : 0;
+        const isLast = lastVolObj && String(v.vol) === String(lastVolObj.vol);
 
         const btn = document.createElement('button');
-        btn.className = 'text-left bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-brand-500 rounded-2xl p-4 shadow-sm transition space-y-3';
+        btn.className = `text-left bg-white dark:bg-slate-900 border rounded-2xl p-4 shadow-sm transition space-y-3 ${
+          isLast
+            ? 'border-brand-500 ring-1 ring-brand-500/20'
+            : 'border-slate-200 dark:border-slate-800 hover:border-brand-500'
+        }`;
         btn.innerHTML = `
-          <div class="flex items-center justify-between">
-            <span class="font-bold text-base">Vol. ${v.vol}</span>
-            <span class="text-xs font-semibold text-brand-600 dark:text-brand-400">${pct}%</span>
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="font-bold text-base shrink-0">Vol. ${escapeHtml(v.vol)}</span>
+              ${isLast ? '<span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-brand-50 text-brand-700 dark:bg-brand-500/20 dark:text-brand-100 whitespace-nowrap shrink-0">최근 본 볼륨</span>' : ''}
+            </div>
+            <span class="text-xs font-semibold text-brand-600 dark:text-brand-100 shrink-0">${pct}%</span>
           </div>
           <div class="text-xs text-slate-500 dark:text-slate-400">
             Scene ${(v.scenes || []).length}개 · 문장 ${lineCount}개 (완료 ${mastered})
@@ -644,6 +737,7 @@
     // 3. Volume 학습 시작
     function openVolume(volObj) {
       state.currentVolObj = volObj;
+      saveLastVol(state.currentScriptMeta.id, volObj.vol);
       state.flatLines = [];
       (volObj.scenes || []).forEach(sc => {
         (sc.lines || []).forEach(line => {
@@ -752,7 +846,9 @@
       applyTheme(localStorage.getItem('study_dark') === '1', false);
       updateRateButtons();
 
-      if (!document.getElementById('viewVolumes').classList.contains('hidden') && state.scriptData && state.currentScriptMeta) {
+      if (!document.getElementById('viewScripts').classList.contains('hidden')) {
+        renderScriptList();
+      } else if (!document.getElementById('viewVolumes').classList.contains('hidden') && state.scriptData && state.currentScriptMeta) {
         renderVolumes();
       } else if (!document.getElementById('viewStudy').classList.contains('hidden') && state.currentVolObj && state.flatLines.length) {
         const savedIdx = parseInt(localStorage.getItem(getLastIdxKey(state.currentScriptMeta.id, state.currentVolObj.vol)) || '0', 10);
