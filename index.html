@@ -31,6 +31,9 @@
       font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Segoe UI", Roboto, sans-serif;
       -webkit-tap-highlight-color: transparent;
     }
+    [hidden] {
+      display: none !important;
+    }
     .slash-mark {
       color: #6366f1;
       font-weight: 600;
@@ -68,10 +71,19 @@
         <img id="headerPoster" class="hidden w-7 h-10 rounded object-cover shrink-0" alt="" />
         <h1 id="headerTitle" class="font-bold text-base sm:text-lg truncate">스크립트 영어 학습</h1>
       </div>
-      <div class="flex items-center gap-1.5 shrink-0">
+      <div class="flex items-center gap-1 shrink-0 relative">
         <button id="btnTheme" class="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300" title="다크 모드 전환">
           <span id="themeIcon">🌙</span>
         </button>
+        <button id="moreBtn" type="button" aria-expanded="false" aria-haspopup="menu" aria-controls="moreMenu" class="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300" title="계정 연동">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg>
+        </button>
+        <div id="moreMenu" hidden role="menu" class="absolute right-0 top-12 w-52 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl shadow-lg p-1.5 z-40">
+          <button id="mmEmail" type="button" role="menuitem" class="w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center gap-2 transition">
+            <span id="mmDot" class="w-2 h-2 rounded-full bg-slate-300 dark:bg-slate-600 shrink-0"></span>
+            <span id="mmLoginT" class="truncate">계정 연동</span>
+          </button>
+        </div>
       </div>
     </div>
   </header>
@@ -219,7 +231,41 @@
     </div>
   </div>
 
+  <!-- Firebase 계정 연동 로그인 모달 -->
+  <div id="emM" hidden class="fixed inset-0 z-[70] bg-black/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl w-full max-w-sm p-5 shadow-xl space-y-4">
+      <div class="space-y-1">
+        <h3 class="font-bold text-base">계정 연동</h3>
+        <p class="text-xs text-slate-500 dark:text-slate-400">로그인하면 학습 진도와 설정이 클라우드에 자동 동기화됩니다.</p>
+      </div>
+      <div class="space-y-2.5">
+        <input id="emE" type="email" autocomplete="username" placeholder="이메일" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-base sm:text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+        <input id="emP" type="password" autocomplete="current-password" placeholder="비밀번호" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-base sm:text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+        <p id="emX" hidden class="text-xs text-rose-600 dark:text-rose-400"></p>
+      </div>
+      <div class="flex justify-end gap-2 pt-1">
+        <button id="emC" type="button" class="px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-sm font-semibold transition">취소</button>
+        <button id="emA" type="button" class="px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 disabled:opacity-50 text-white text-sm font-semibold transition">로그인</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 토스트 알림 -->
+  <div id="toast" hidden class="fixed bottom-24 left-1/2 -translate-x-1/2 z-[80] px-4 py-2 rounded-full bg-slate-900/90 dark:bg-slate-100/95 text-white dark:text-slate-900 text-xs sm:text-sm font-medium shadow-lg whitespace-nowrap pointer-events-none"></div>
+
   <script>
+    const $ = id => document.getElementById(id);
+
+    let toastT = 0;
+    function toast(msg) {
+      const el = $('toast');
+      if (!el) return;
+      el.textContent = msg;
+      el.hidden = false;
+      clearTimeout(toastT);
+      toastT = setTimeout(() => { el.hidden = true; }, 2600);
+    }
+
     // 스크립트 목록 (추후 script-02.json 등 추가 가능)
     const SCRIPT_CATALOG = [
       {
@@ -262,28 +308,31 @@
     };
 
     // 영어 원문 폰트 크기 적용
-    function applyEnFontSize() {
+    function applyEnFontSize(sync = false) {
       const sizeClass = EN_FONT_SIZES[state.enFontIdx] || EN_FONT_SIZES[DEFAULT_EN_FONT_IDX];
       const lineEn = document.getElementById('lineEn');
       lineEn.className = `${sizeClass} font-semibold leading-relaxed tracking-tight text-slate-900 dark:text-white break-words`;
       document.getElementById('btnFontDec').disabled = state.enFontIdx <= 0;
       document.getElementById('btnFontInc').disabled = state.enFontIdx >= EN_FONT_SIZES.length - 1;
-      localStorage.setItem('study_enFontIdx', String(state.enFontIdx));
+      if (sync) {
+        localStorage.setItem('study_enFontIdx', String(state.enFontIdx));
+        window.fbPushStudy?.();
+      }
     }
 
     document.getElementById('btnFontDec').addEventListener('click', () => {
       if (state.enFontIdx > 0) {
         state.enFontIdx--;
-        applyEnFontSize();
+        applyEnFontSize(true);
       }
     });
     document.getElementById('btnFontInc').addEventListener('click', () => {
       if (state.enFontIdx < EN_FONT_SIZES.length - 1) {
         state.enFontIdx++;
-        applyEnFontSize();
+        applyEnFontSize(true);
       }
     });
-    applyEnFontSize();
+    applyEnFontSize(false);
 
     // 크롬 GC로 인해 음성이 중간에 끊기는 현상 방지용 참조 유지
     let activeUtterance = null;
@@ -316,18 +365,28 @@
 
     function saveMasteredSet(scriptId, vol, set) {
       localStorage.setItem(getMasteredKey(scriptId, vol), JSON.stringify([...set]));
+      window.fbPushStudy?.();
+    }
+
+    function saveLastIdx() {
+      if (!state.currentScriptMeta || !state.currentVolObj) return;
+      localStorage.setItem(getLastIdxKey(state.currentScriptMeta.id, state.currentVolObj.vol), String(state.currentIndex));
+      window.fbPushStudy?.();
     }
 
     // 다크 모드 초기화
-    function applyTheme(isDark) {
+    function applyTheme(isDark, sync = false) {
       document.documentElement.classList.toggle('dark', isDark);
       document.getElementById('themeIcon').textContent = isDark ? '☀️' : '🌙';
-      localStorage.setItem('study_dark', isDark ? '1' : '0');
+      if (sync) {
+        localStorage.setItem('study_dark', isDark ? '1' : '0');
+        window.fbPushStudy?.();
+      }
     }
     const savedTheme = localStorage.getItem('study_dark');
-    applyTheme(savedTheme === '1');
+    applyTheme(savedTheme === '1', false);
     document.getElementById('btnTheme').addEventListener('click', () => {
-      applyTheme(!document.documentElement.classList.contains('dark'));
+      applyTheme(!document.documentElement.classList.contains('dark'), true);
     });
 
     // HTML 이스케이프
@@ -468,6 +527,7 @@
       btn.addEventListener('click', () => {
         state.ttsRate = parseFloat(btn.dataset.rate);
         localStorage.setItem('study_ttsRate', String(state.ttsRate));
+        window.fbPushStudy?.();
         updateRateButtons();
         if (state.isSpeaking) {
           playTts();
@@ -599,7 +659,7 @@
       });
 
       const savedIdx = parseInt(localStorage.getItem(getLastIdxKey(state.currentScriptMeta.id, volObj.vol)) || '0', 10);
-      state.currentIndex = Math.max(0, Math.min(savedIdx, Math.max(0, state.flatLines.length - 1)));
+      state.currentIndex = Number.isNaN(savedIdx) ? 0 : Math.max(0, Math.min(savedIdx, Math.max(0, state.flatLines.length - 1)));
 
       showView('viewStudy', `${state.currentScriptMeta.title} · Vol. ${volObj.vol}`, true);
       renderLine();
@@ -616,12 +676,11 @@
       }
     }
 
-    function renderLine() {
+    function renderLine(preserveTts = false) {
       const line = state.flatLines[state.currentIndex];
       if (!line) return;
 
-      stopTts();
-      localStorage.setItem(getLastIdxKey(state.currentScriptMeta.id, state.currentVolObj.vol), String(state.currentIndex));
+      if (!preserveTts) stopTts();
 
       const total = state.flatLines.length;
       document.getElementById('studySceneBadge').textContent = line.sceneId || '';
@@ -674,16 +733,51 @@
       document.getElementById('btnNext').disabled = state.currentIndex >= total - 1;
     }
 
+    // 클라우드에서 받은 study_* 값을 앱 상태와 화면에 반영
+    window.reloadStudyFromStorage = () => {
+      try {
+        const ko = localStorage.getItem('study_showKo');
+        if (ko !== null) state.showKo = JSON.parse(ko);
+      } catch {}
+      try {
+        const sl = localStorage.getItem('study_showSlash');
+        if (sl !== null) state.showSlash = JSON.parse(sl);
+      } catch {}
+      const rate = parseFloat(localStorage.getItem('study_ttsRate') || '1.0');
+      if (!Number.isNaN(rate)) state.ttsRate = rate;
+
+      const fi = parseInt(localStorage.getItem('study_enFontIdx') ?? String(DEFAULT_EN_FONT_IDX), 10);
+      state.enFontIdx = Number.isNaN(fi)
+        ? DEFAULT_EN_FONT_IDX
+        : Math.max(0, Math.min(EN_FONT_SIZES.length - 1, fi));
+
+      applyEnFontSize(false);
+      applyTheme(localStorage.getItem('study_dark') === '1', false);
+      updateRateButtons();
+
+      if (!document.getElementById('viewVolumes').classList.contains('hidden') && state.scriptData && state.currentScriptMeta) {
+        renderVolumes();
+      } else if (!document.getElementById('viewStudy').classList.contains('hidden') && state.currentVolObj && state.flatLines.length) {
+        const savedIdx = parseInt(localStorage.getItem(getLastIdxKey(state.currentScriptMeta.id, state.currentVolObj.vol)) || '0', 10);
+        const clamped = Number.isNaN(savedIdx) ? 0 : Math.max(0, Math.min(savedIdx, state.flatLines.length - 1));
+        const idxChanged = clamped !== state.currentIndex;
+        state.currentIndex = clamped;
+        renderLine(!idxChanged);
+      }
+    };
+
     // 버튼 이벤트
     document.getElementById('btnPrev').addEventListener('click', () => {
       if (state.currentIndex > 0) {
         state.currentIndex--;
+        saveLastIdx();
         renderLine();
       }
     });
     document.getElementById('btnNext').addEventListener('click', () => {
       if (state.currentIndex < state.flatLines.length - 1) {
         state.currentIndex++;
+        saveLastIdx();
         renderLine();
       }
     });
@@ -691,12 +785,14 @@
     document.getElementById('btnToggleKo').addEventListener('click', () => {
       state.showKo = !state.showKo;
       localStorage.setItem('study_showKo', JSON.stringify(state.showKo));
+      window.fbPushStudy?.();
       renderLine();
     });
 
     document.getElementById('btnToggleSlash').addEventListener('click', () => {
       state.showSlash = !state.showSlash;
       localStorage.setItem('study_showSlash', JSON.stringify(state.showSlash));
+      window.fbPushStudy?.();
       renderLine();
     });
 
@@ -732,6 +828,7 @@
         `;
         btn.addEventListener('click', () => {
           state.currentIndex = idx;
+          saveLastIdx();
           document.getElementById('sceneModal').classList.add('hidden');
           renderLine();
         });
@@ -757,6 +854,209 @@
 
     // 초기 실행
     renderScriptList();
+
+    // ── 클라우드 동기화(Firebase): our-home-stocks 공용 문서(apps/scriptstudy) ──
+    (function () {
+      const DOC_PATH = ['apps', 'scriptstudy'];
+      const CFG = {
+        apiKey: 'AIzaSyBb9F-2cYmiTWDe2jGhUhcWYQLU7p8Yb_g',
+        authDomain: 'our-home-stocks.firebaseapp.com',
+        projectId: 'our-home-stocks',
+        storageBucket: 'our-home-stocks.firebasestorage.app',
+        messagingSenderId: '682855108801',
+        appId: '1:682855108801:web:96d9e0ef1a10e133010440'
+      };
+      const VER = '11.0.2', URL_ = n => `https://www.gstatic.com/firebasejs/${VER}/firebase-${n}.js`;
+      const META_KEYS = new Set(['study_fbl', 'study_dt', 'study_voiceURI']);
+      const ls = {
+        get: k => { try { return localStorage.getItem(k); } catch { return null; } },
+        set: (k, v) => { try { localStorage.setItem(k, v); } catch {} },
+        del: k => { try { localStorage.removeItem(k); } catch {} }
+      };
+
+      const exportStudy = () => {
+        const out = {};
+        try {
+          for (let i = 0; i < localStorage.length; i++) {
+            const k = localStorage.key(i);
+            if (k && k.startsWith('study_') && !META_KEYS.has(k)) {
+              out[k] = localStorage.getItem(k);
+            }
+          }
+        } catch {}
+        return out;
+      };
+
+      const stableStringify = obj => {
+        const sorted = {};
+        Object.keys(obj || {}).sort().forEach(k => { sorted[k] = obj[k]; });
+        return JSON.stringify(sorted);
+      };
+
+      const applyStudy = (obj, rdt) => {
+        if (!obj || typeof obj !== 'object') return;
+        Object.entries(obj).forEach(([k, v]) => {
+          if (k.startsWith('study_') && !META_KEYS.has(k) && v != null) ls.set(k, String(v));
+        });
+        ls.set('study_dt', String(rdt || Date.now()));
+        if (typeof window.reloadStudyFromStorage === 'function') window.reloadStudyFromStorage();
+      };
+
+      let M = null, auth = null, ref = null, user = null, unsub = null, pushT = 0, started = null, got = 0, tries = 0, first = 1, dirty = 0;
+      window.fbUser = () => !!user;
+
+      const ui = () => {
+        const t = $('mmLoginT'), dot = $('mmDot');
+        if (t) t.textContent = user ? '로그아웃 · ' + String(user.email || '').split('@')[0] : '계정 연동';
+        if (dot) dot.className = 'w-2 h-2 rounded-full shrink-0 ' + (user ? 'bg-emerald-500' : 'bg-slate-300 dark:bg-slate-600');
+      };
+
+      const push = async () => {
+        clearTimeout(pushT); pushT = 0;
+        if (!user || !ref) return;
+        if (!got) { if (tries++ < 10) pushT = setTimeout(push, 800); return; }
+        tries = 0; dirty = 0;
+        const ds = stableStringify(exportStudy()), dt = +ls.get('study_dt') || Date.now();
+        try {
+          await M.fs.setDoc(ref, { by: String(user.email || ''), ds, dt });
+        } catch (e) {
+          dirty = 1;
+          toast(e && e.code === 'permission-denied' ? '이 계정은 클라우드를 쓸 수 없어요' : '클라우드 저장에 실패했어요');
+        }
+      };
+
+      window.fbPushStudy = () => {
+        ls.set('study_dt', String(Date.now()));
+        if (!user) return;
+        dirty = 1; clearTimeout(pushT); pushT = setTimeout(push, 1200);
+      };
+
+      const onSnap = snap => {
+        if (snap.metadata && snap.metadata.hasPendingWrites) return;
+        const fst = first; first = 0; got = 1;
+        const dd = snap.exists() ? (snap.data() || {}) : {};
+        const rdt = +dd.dt || 0, ldt = +ls.get('study_dt') || 0;
+        const localObj = exportStudy();
+        const localStr = stableStringify(localObj);
+        let cloudObj = null;
+        if (dd.ds) {
+          try { cloudObj = JSON.parse(dd.ds); } catch { cloudObj = null; }
+        }
+        const cloudStr = cloudObj ? stableStringify(cloudObj) : '';
+
+        if (cloudObj && (rdt > ldt || (fst && ldt <= rdt && cloudStr !== localStr))) {
+          applyStudy(cloudObj, rdt);
+          if (!fst) toast('다른 기기의 학습 진도를 반영했어요');
+        } else if ((!cloudObj && Object.keys(localObj).length) || ldt > rdt) {
+          // 첫 연결 시 로컬이 더 최신이더라도 클라우드에만 있는 진도 키는 보존 후 병합 업로드
+          if (fst && cloudObj) {
+            let merged = false;
+            Object.entries(cloudObj).forEach(([k, v]) => {
+              if (k.startsWith('study_') && !META_KEYS.has(k) && v != null && !(k in localObj)) {
+                ls.set(k, String(v));
+                merged = true;
+              }
+            });
+            if (merged && typeof window.reloadStudyFromStorage === 'function') {
+              window.reloadStudyFromStorage();
+            }
+          }
+          if (Object.keys(exportStudy()).length) push();
+        }
+      };
+
+      const listen = () => {
+        got = 0; tries = 0; first = 1;
+        if (unsub) { try { unsub(); } catch {} unsub = null; }
+        unsub = M.fs.onSnapshot(ref, onSnap, e => {
+          if (e && e.code === 'permission-denied') {
+            toast('이 계정은 클라우드를 쓸 수 없어요');
+            try { M.au.signOut(auth); } catch {}
+          } else toast('클라우드에 연결하지 못했어요');
+        });
+      };
+
+      const start = () => started || (started = (async () => {
+        const [a, au, fs] = await Promise.all([import(URL_('app')), import(URL_('auth')), import(URL_('firestore'))]);
+        M = { au, fs };
+        const app = a.initializeApp(CFG);
+        auth = au.getAuth(app);
+        ref = fs.doc(fs.getFirestore(app), ...DOC_PATH);
+        au.onAuthStateChanged(auth, u => {
+          user = u; ui();
+          if (u) {
+            ls.set('study_fbl', '1');
+            listen();
+          } else {
+            got = 0; dirty = 0; clearTimeout(pushT); pushT = 0;
+            if (unsub) { try { unsub(); } catch {} unsub = null; }
+          }
+        });
+      })().catch(e => { started = null; throw e; }));
+
+      const closeMore = () => {
+        $('moreMenu').hidden = true;
+        $('moreBtn').setAttribute('aria-expanded', 'false');
+      };
+
+      const emClose = () => { $('emM').hidden = true; $('emP').value = ''; };
+      const emGo = () => {
+        const e = $('emE').value.trim(), p = $('emP').value, x = $('emX'); x.hidden = true;
+        if (!e || !p) { x.textContent = '이메일과 비밀번호를 입력해 주세요.'; x.hidden = false; return; }
+        if (!(M && auth)) { x.textContent = '연결하는 중이에요. 잠시 뒤 다시 눌러 주세요.'; x.hidden = false; start().catch(() => {}); return; }
+        $('emA').disabled = true;
+        M.au.signInWithEmailAndPassword(auth, e, p).then(() => { emClose(); toast('로그인했어요'); }).catch(er => {
+          const c = String(er && er.code || '').replace('auth/', '');
+          x.textContent = (c === 'invalid-credential' || c === 'wrong-password' || c === 'user-not-found' || c === 'invalid-email') ? '이메일이나 비밀번호가 맞지 않아요.' :
+            c === 'too-many-requests' ? '시도가 너무 많아요. 잠시 뒤 다시 해 주세요.' :
+            c === 'operation-not-allowed' ? '콘솔에서 이메일/비밀번호 로그인이 꺼져 있어요.' :
+            '로그인에 실패했어요' + (c ? ' (' + c + ')' : '');
+          x.hidden = false;
+        }).finally(() => { $('emA').disabled = false; });
+      };
+
+      const logout = async () => {
+        try {
+          if (dirty) await push();
+          await M.au.signOut(auth);
+          ls.del('study_fbl');
+          toast('로그아웃했어요');
+        } catch { toast('로그아웃에 실패했어요'); }
+      };
+
+      $('moreBtn').addEventListener('click', e => {
+        e.stopPropagation();
+        const willOpen = $('moreMenu').hidden;
+        $('moreMenu').hidden = !willOpen;
+        $('moreBtn').setAttribute('aria-expanded', String(willOpen));
+        if (willOpen && !user) start().catch(() => {});
+      });
+      $('moreMenu').addEventListener('click', e => e.stopPropagation());
+      document.addEventListener('click', closeMore);
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') {
+          closeMore();
+          if (!$('emM').hidden) emClose();
+        }
+      });
+
+      $('emC').onclick = emClose;
+      $('emA').onclick = emGo;
+      $('emM').onclick = e => { if (e.target === $('emM')) emClose(); };
+      $('emE').onkeydown = e => { if (e.key === 'Enter') $('emP').focus(); };
+      $('emP').onkeydown = e => { if (e.key === 'Enter') emGo(); };
+      $('mmEmail').onclick = () => {
+        closeMore();
+        if (user) { logout(); return; }
+        $('emX').hidden = true; $('emM').hidden = false;
+        start().catch(() => {}); setTimeout(() => $('emE').focus(), 50);
+      };
+
+      document.addEventListener('visibilitychange', () => { if (document.hidden && dirty && user) push(); });
+      window.addEventListener('pagehide', () => { if (dirty && user) push(); });
+      ui();
+      if (ls.get('study_fbl') === '1') setTimeout(() => start().catch(() => {}), 600);
+    })();
   </script>
 </body>
 </html>
